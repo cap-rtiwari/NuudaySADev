@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_should_be_within_the_hierarchy</fullName>
+    <active>true</active>
+    <description>SFT-2132: Contract selected should be part of account hierarchy.</description>
+    <errorConditionFormula>AND(
+ NOT($Permission.Circumvent_Validation_rules),
+ NOT(ISBLANK(ContractId__c)),
+ ContractId__r.Account.UltimateMotherKIS__c  &lt;&gt;  Account__r.UltimateMotherKIS__c 
+)</errorConditionFormula>
+    <errorDisplayField>ContractId__c</errorDisplayField>
+    <errorMessage>Contract selected should be part of account hierarchy.</errorMessage>
+</ValidationRule>

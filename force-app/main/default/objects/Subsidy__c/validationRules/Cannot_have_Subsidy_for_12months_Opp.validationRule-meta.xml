@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_have_Subsidy_for_12months_Opp</fullName>
+    <active>true</active>
+    <description>Cannot create Subsidy where Opportunity is of duration 12. Subsidy only for 24 and 36 months products.</description>
+    <errorConditionFormula>AND( RecordType.DeveloperName == &apos;Subsidy_SMB_Customers&apos;,OR(ISBLANK(Opportunity__r.Duration__c),AND(Opportunity__r.Duration__c != 24, Opportunity__r.Duration__c != 36)))</errorConditionFormula>
+    <errorMessage>You can only create subsidies, if there on the Opportunity is set duration for 24 months (2 Year) or 36 (3 Year) months.</errorMessage>
+</ValidationRule>

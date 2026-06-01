@@ -1,0 +1,74 @@
+<aura:documentation>
+	<aura:description>Service component that can be implemented into other components to provide API methods for: 
+        <br/>		- Calling server side controller
+        <br/>
+        <p>This is a generic and reusable Lightning component that calls server-side actions.
+		This is a service component so it has no user interface of it's own: it is meant to be called by other components.</p>
+        <p>Use the service by adding the component to a parent component's markup:</p>
+
+		<pre>&lt;c:LEXBase aura:id="lexbase"/&gt;</pre>
+
+		<p>Then, simply call a server-side action from the parent's component controller like this:</p>
+
+        <pre>
+        // Get server action service /LEXBase service
+        const server = component.find('lexbase');
+        // Get server-side action
+        const action = component.get('c.anAction');
+        // Call server-side action with no parameters
+        server.callServer(action);
+        </pre>
+
+		<p>Server-side actions can be called with parameters, custom callbacks and other options:</p>
+
+        <pre>
+        server.callServer(
+            controllerMethod, // Server-side action
+            actionParameters, // Action parameters
+            false, // Disable cache
+            $A.getCallback(function(response) { // Custom success callback
+                // Handle response
+            }),
+            $A.getCallback(function(errors) { // Custom error callback
+                // Handle errors
+            }),
+            false, // Disable built-in error notification
+            false, // Disable background
+            false // Not abortable
+        );
+        </pre>
+        
+        <br/>		- Calling server side controller using CallServerPromise
+        <br/>
+        <p>Alternatively, Server-side actions can be called as a JS promise (Not supported in IE11):</p>
+        <pre>
+        server.callServerPromise(
+            controllerMethod, // Server-side action
+            actionParameters, // Action parameters
+            false, // Disable cache
+            false, // Disable built-in error notification
+            false, // Disable background
+            false // Not abortable
+        ).then($A.getCallback(response => {
+            // Handle response
+        }))
+        .catch($A.getCallback(errors => {
+            // Handle errors
+        }));
+        </pre>
+        
+		<br/>		- Showing notifications/toasts, 
+		<br/>		- Showing/hiding spinners
+        <br/>
+        
+        LEXBase also has an apex controller called LEXBase.apxc, which can be invoked directly from the calling component.
+        LEXBase.apxc contains the following method(s): 
+        
+        <br/>		- fetchRecordTypeValues(string objectname) - which returns all available record types for a given object   
+		<br/>		- fetchRecordID(String objectName, String RecordType) - which returns the record type for a given recordid
+        
+    </aura:description>
+	<aura:example name="LEXBase" ref="c:LEXBaseExample" label="LEXBase example">
+		Use this example to see how to incorporate and use the functionality of LEXBase
+	</aura:example>
+</aura:documentation>

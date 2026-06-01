@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ES_Subsidies_for_Payout</fullName>
+    <columns>NAME</columns>
+    <columns>Status__c</columns>
+    <columns>Account_Name__c</columns>
+    <columns>CVR__c</columns>
+    <columns>Total_Subsidy_BA__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Subsidy__c.Subsidy_Large_Customers</value>
+    </filters>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Approved</value>
+    </filters>
+    <filters>
+        <field>Account_Head_Segment__c</field>
+        <operation>equals</operation>
+        <value>Enterprise Solutions</value>
+    </filters>
+    <filters>
+        <field>Subsidy_Type__c</field>
+        <operation>equals</operation>
+        <value>Pure payout</value>
+    </filters>
+    <label>ES Subsidies for Payout</label>
+    <language>en_US</language>
+    <sharedTo></sharedTo>
+</ListView>

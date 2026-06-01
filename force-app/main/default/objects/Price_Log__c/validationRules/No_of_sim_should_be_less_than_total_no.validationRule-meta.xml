@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_of_sim_should_be_less_than_total_no</fullName>
+    <active>true</active>
+    <description>SFT-2076, number of sim should be less than total no of sim.</description>
+    <errorConditionFormula>AND(  NOT($Permission.Circumvent_Validation_rules ), RecordType.DeveloperName = &apos;Mobile_Price_Log&apos;, Number_of_Sims__c &gt; Total_Number_of_Sims__c )</errorConditionFormula>
+    <errorDisplayField>Number_of_Sims__c</errorDisplayField>
+    <errorMessage>Number of sims should be less than Total number of sims.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salesforce_Account__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>salesforce account to which the billing account is related.</description>
+    <label>Salesforce Account</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Billing Accounts</relationshipLabel>
+    <relationshipName>Billing_Accounts</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

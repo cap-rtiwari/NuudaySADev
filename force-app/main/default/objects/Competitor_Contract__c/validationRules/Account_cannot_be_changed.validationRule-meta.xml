@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_cannot_be_changed</fullName>
+    <active>true</active>
+    <description>Implemented for SFT-3792</description>
+    <errorConditionFormula>AND(
+				ISCHANGED(Account__c),
+				NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorMessage>Account cannot be switched once the competitor contract is created. You will have to create the competitor contract once again from correct Account. Please remember to mark the status as inactive.</errorMessage>
+</ValidationRule>

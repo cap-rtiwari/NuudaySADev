@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="urn:metadata.tooling.soap.sforce.com" fqn="Full_NonStdTermsOnABSPlanCtrl">
+    <apiVersion>46.0</apiVersion>
+    <isExposed>true</isExposed>
+    <targets>
+        <target>lightning__AppPage</target>
+        <target>lightning__RecordPage</target>
+        <target>lightning__HomePage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__AppPage,lightning__HomePage,lightning__RecordPage">
+            <property name="headerText" type="String" default="" label="Please provide the section title(In English):"/>
+            <property name="headerTextDanish" type="String" default="" label="Please provide the section title(In Danish):"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

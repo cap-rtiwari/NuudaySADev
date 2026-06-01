@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ND_Sum_Of_Non_Standard_Percentage_As_100</fullName>
+    <active>true</active>
+    <description>Release: Wave 2</description>
+    <errorConditionFormula>AND(
+	RecordType.DeveloperName = &apos;Payment_Plan_Approval&apos;,
+	OR(
+		(BLANKVALUE(Equipment_Percentage__c,0)&lt;&gt;0),
+		(BLANKVALUE(Costumer_Approved_Design_Percentage__c,0)&lt;&gt;0),
+		(BLANKVALUE(Costumer_approved_delivery__c,0)&lt;&gt;0),
+		(BLANKVALUE(Non_Standard_Other_2__c,0)&lt;&gt;0)
+	),
+	(
+		((BLANKVALUE(Equipment_Percentage__c,0)) +
+		(BLANKVALUE(Costumer_Approved_Design_Percentage__c,0)) +
+		(BLANKVALUE(Costumer_approved_delivery__c,0)) +
+		(BLANKVALUE(Non_Standard_Other_2__c,0))) &lt;&gt; 1
+	),NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorMessage>Sum of all non - standard NetDesign percentages (if filled) should be 100</errorMessage>
+</ValidationRule>

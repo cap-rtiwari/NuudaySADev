@@ -1,0 +1,8 @@
+.THIS .slds-modal__container{
+    max-width: 70rem !important;
+    width: 90% !important;
+    /*height : auto;*/
+}
+.THIS .buttonIcon {
+    color: white;
+}

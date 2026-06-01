@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Either_Of_OP_or_ND_Can_Be_Filled</fullName>
+    <active>true</active>
+    <description>Release: Wave 2</description>
+    <errorConditionFormula>AND( 
+RecordType.DeveloperName = &apos;Payment_Plan_Approval&apos;, 
+OR(
+NOT(ISBLANK(Agreement_Is_signed_Off_Percentage__c)), 
+NOT(ISBLANK(Customer_Design_Approved_By_Customer__c)), 
+NOT(ISBLANK(Equipment_Delivery__c)), 
+NOT(ISBLANK(Operational_delivery_Percentage__c)), 
+NOT(ISBLANK(Customer_Approves_Delivery_percentage__c)), 
+NOT(ISBLANK(Non_Standard_Other_1__c)), 
+NOT(ISBLANK(DK_Agreement_Is_Signed_Off__c)), 
+NOT(ISBLANK(Customer_Approved_Design_DKK__c)), 
+NOT(ISBLANK(DDK_Equipment_Delivery__c)), 
+NOT(ISBLANK(DKK_Operational_delivery__c)), 
+NOT(ISBLANK(DKK_Customer_Approves_Deliv__c)), 
+NOT(ISBLANK(Non_Standard_DKK_Other_1__c)) 
+), 
+OR(
+NOT(ISBLANK(Equipment_Percentage__c)), 
+NOT(ISBLANK(Costumer_Approved_Design_Percentage__c)), 
+NOT(ISBLANK(Costumer_approved_delivery__c)), 
+NOT(ISBLANK(Non_Standard_Other_2__c)), 
+NOT(ISBLANK(Equipment_DKK__c)), 
+NOT(ISBLANK(Costumer_Approved_Design_DKK__c)), 
+NOT(ISBLANK(Costumer_approved_delivery_DKK__c)), 
+NOT(ISBLANK(Non_Standard_DKK_Other_2__c)) 
+),NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorMessage>Either of Payment Plan Operator OR NetDesign fields can be filled at a time</errorMessage>
+</ValidationRule>

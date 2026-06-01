@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Object_Field__c</fullName>
+    <description>which case object field Subject/suppliedEmail/description you are refereeing to</description>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>which case object field Subject/suppliedEmail/description you are refereeing to</inlineHelpText>
+    <label>Case Object Field</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Subject</fullName>
+                <default>true</default>
+                <label>Subject</label>
+            </value>
+            <value>
+                <fullName>SubjectStart</fullName>
+                <default>false</default>
+                <label>SubjectStart</label>
+            </value>
+            <value>
+                <fullName>SuppliedEmail</fullName>
+                <default>false</default>
+                <label>SuppliedEmail</label>
+            </value>
+            <value>
+                <fullName>Description</fullName>
+                <default>false</default>
+                <label>Description</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

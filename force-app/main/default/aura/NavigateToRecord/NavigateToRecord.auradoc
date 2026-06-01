@@ -1,0 +1,6 @@
+<aura:documentation>
+	<aura:description>Documentation</aura:description>
+	<aura:example name="NavigateToRecord" ref="NavigateToRecord" label="NavigateToRecord">
+		This component is used to open and navigate to a record, the ID of which is externally passed as input to this component.
+	</aura:example>
+</aura:documentation>

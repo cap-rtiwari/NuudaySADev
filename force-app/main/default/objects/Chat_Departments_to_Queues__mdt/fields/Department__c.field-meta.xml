@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Department__c</fullName>
+    <description>To hold identical values as the picklist for Chat Departments on Case and LiveChatTranscript.
+Current limitation of SFDC platform prevents this being a global value set, once this is possble the value set here should be updated to it.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Department</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Products &amp; Subscription</fullName>
+                <default>true</default>
+                <label>Products &amp; Subscription</label>
+            </value>
+            <value>
+                <fullName>Self-service Support</fullName>
+                <default>false</default>
+                <label>Self-service Support</label>
+            </value>
+            <value>
+                <fullName>Support &amp; Error</fullName>
+                <default>false</default>
+                <label>Support &amp; Error</label>
+            </value>
+            <value>
+                <fullName>Invoice and Payments</fullName>
+                <default>false</default>
+                <label>Invoice and Payments</label>
+            </value>
+            <value>
+                <fullName>Active Orders</fullName>
+                <default>false</default>
+                <label>Active Orders</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

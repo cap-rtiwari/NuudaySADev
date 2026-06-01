@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Scale_type__c</fullName>
+    <label>Scale type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Scale Standard</fullName>
+                <default>false</default>
+                <label>Scale Standard</label>
+            </value>
+            <value>
+                <fullName>Scale SKI</fullName>
+                <default>false</default>
+                <label>Scale SKI</label>
+            </value>
+            <value>
+                <fullName>Scale Enterprice</fullName>
+                <default>false</default>
+                <label>Scale Enterprice</label>
+            </value>
+            <value>
+                <fullName>TDC ONE</fullName>
+                <default>false</default>
+                <label>TDC ONE</label>
+            </value>
+            <value>
+                <fullName>Scale 2.0</fullName>
+                <default>false</default>
+                <label>Scale 2.0</label>
+            </value>
+            <value>
+                <fullName>TDC Omstilling</fullName>
+                <default>false</default>
+                <label>TDC Omstilling</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

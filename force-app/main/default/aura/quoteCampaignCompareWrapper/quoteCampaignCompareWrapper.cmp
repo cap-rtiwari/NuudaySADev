@@ -1,0 +1,10 @@
+<!--
+        * Author: Neelesh Bhargava
+		* Date: 17-11-2021
+		* Description: This is a wrapper component that is introduced to fix the bug to load and referesh the compare campaign page. 
+        * User Story :SFT-5861
+		*
+-->
+<aura:component implements="force:hasRecordId,force:lightningQuickAction,force:appHostable,flexipage:availableForAllPageTypes" access="global">
+    <c:quoteCompareToolContainer onlinked="{!c.refresh}"/>
+</aura:component>

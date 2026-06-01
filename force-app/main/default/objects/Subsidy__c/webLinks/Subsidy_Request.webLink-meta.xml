@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subsidy_Request</fullName>
+    <availability>online</availability>
+    <description>SFT-4275: Enterprise accounts will have the Subsidy Large Account Recordtype and SMB Customers will fall to Subsidy SMB Customers recordtype</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>One+ Subsidy Request</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <requireRowSelection>true</requireRowSelection>
+    <url>/lightning/o/Subsidy__c/new?recordTypeId={!$Label.Subsidy_SMB_Recordtype_Id}&amp;defaultFieldValues=Account_Name__c={!Opportunity.AccountId},Opportunity__c={!Opportunity.Id},Contact__c={!Opportunity.Primary_Contact_Id_on_Account__c},Contract_duration__c={!Opportunity.Contract_Duration_Years__c},Contract_Start_Date__c={!TEXT(Opportunity.Contract_Start_Date__c)}</url>
+</WebLink>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Other_Non_Standard_Term__c</fullName>
+    <description>SFT-2676</description>
+    <inlineHelpText>This field should be filled out if &quot;Other&quot; is checked.</inlineHelpText>
+    <label>Other Non Standard Term</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>TextArea</type>
+</CustomField>

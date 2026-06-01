@@ -1,0 +1,19 @@
+<template>
+        <div class="slds-box">
+            <!-- Header displaying the designer attribute v.headerText-->         
+            <div class="slds-page-header" role="banner"> {Accounts_Association}
+                
+            </div>
+            
+            <template  if:true={accountRecords}>
+                <div style="height: 300px;" class="slds-p-horizontal_small">
+                    <lightning-datatable
+                        key-field="id"
+                        data={accountRecords}
+                        columns={accountColumns}
+                        hide-checkbox-column="true" >
+                    </lightning-datatable>
+                </div>    
+            </template>
+        </div>
+    </template>

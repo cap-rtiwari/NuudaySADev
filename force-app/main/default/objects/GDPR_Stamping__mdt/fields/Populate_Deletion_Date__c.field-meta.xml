@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Populate_Deletion_Date__c</fullName>
+    <defaultValue>true</defaultValue>
+    <description>Indicates whether the APEX class should calculate a GDPR Deletion Date for this object. True means it should whereas False means it shouldn&apos;t.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Indicates whether the APEX class should calculate a GDPR Deletion Date for this object.</inlineHelpText>
+    <label>Populate Deletion Date</label>
+    <type>Checkbox</type>
+</CustomField>

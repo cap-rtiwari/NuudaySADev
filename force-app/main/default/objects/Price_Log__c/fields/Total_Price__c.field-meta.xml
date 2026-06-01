@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Price__c</fullName>
+    <description>SFT-2076</description>
+    <formula>Fiber_Price__c + CPE_Price__c + QoS_Price__c + Network_Solution_Price__c + Surveillance_Price__c + Read_Only_Edit_Price__c + Extra_IP_Addresses_Price__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Combination of price fields (except Service Manager cost)</inlineHelpText>
+    <label>Total Price</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

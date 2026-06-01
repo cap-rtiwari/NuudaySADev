@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_number_of_subscriptions__c</fullName>
+    <description>Request#: SFT-143 
+CreatedBy: Shravan Kumar Rachapalli 
+Build Team: Agile Squad# 1 
+Purpose: This field sums up all the number of subscriptions for each subscription of the subsidy request.</description>
+    <label>Total nr of subscriptions</label>
+    <summarizedField>Subsidy_Line_Item__c.Nr_of_Subscriptions__c</summarizedField>
+    <summaryFilterItems>
+        <field>Subsidy_Line_Item__c.ExcludefromSubscriptions__c</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Subsidy_Line_Item__c.Terminaltilskud__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Omni_Channel_Analytics_Queue_Casper</fullName>
+    <booleanFilter>(1 or 2) and 3</booleanFilter>
+    <columns>Request_Title__c</columns>
+    <columns>Deadline__c</columns>
+    <columns>Owner__c</columns>
+    <columns>Status__c</columns>
+    <columns>NAME</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Owner__c</field>
+        <operation>contains</operation>
+        <value>OMNI</value>
+    </filters>
+    <filters>
+        <field>Owner__c</field>
+        <operation>contains</operation>
+        <value>Casper</value>
+    </filters>
+    <filters>
+        <field>Status__c</field>
+        <operation>notEqual</operation>
+        <value>Rejected,Closed</value>
+    </filters>
+    <label>Omni-Channel Analytics Queue + Casper</label>
+    <language>da</language>
+    <sharedTo>
+        <group>Omni_Channel_Analytics_Group</group>
+    </sharedTo>
+</ListView>

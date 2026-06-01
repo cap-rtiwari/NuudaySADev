@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Non_Standard_Subsidy_Limit__c</fullName>
+    <description>The maximum subsidy that can be given with your manager&apos;s approval.</description>
+    <inlineHelpText>The maximum subsidy that can be given with your manager&apos;s approval.</inlineHelpText>
+    <label>Max subsidy with approval</label>
+    <summarizedField>Subsidy_Line_Item__c.Non_Standard_Subsidy_Limit__c</summarizedField>
+    <summaryForeignKey>Subsidy_Line_Item__c.Terminaltilskud__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RestrictStatusfromNewtoFulfilled</fullName>
+    <active>true</active>
+    <description>Request#: SFT-143 
+CreatedBy: Shravan Kumar Rachapalli 
+Purpose: Validation to restrict status from New to Fulfilled.</description>
+    <errorConditionFormula>NOT($Permission.Modify_All_Subsidies)&amp;&amp;((ISCHANGED(Status__c ) &amp;&amp; ISPICKVAL(PRIORVALUE(Status__c) , &quot;New&quot;) &amp;&amp; (ISPICKVAL(Status__c, &quot;Fulfilled&quot;) || ISPICKVAL(Status__c, &quot;Pending Approval&quot;) || ISPICKVAL(Status__c, &quot;Rejected&quot;))) || (ISNEW() &amp;&amp; (ISPICKVAL(Status__c, &quot;Fulfilled&quot;) || ISPICKVAL(Status__c, &quot;Approved&quot;))))</errorConditionFormula>
+    <errorMessage>You cannot change status from New</errorMessage>
+</ValidationRule>

@@ -1,0 +1,90 @@
+<!--
+- Author : Srinath Vallab (Accenture)
+- Squad: Sales Fulfillment
+- Date :  October, 2019.
+- Purpose : Component to show files on the non standard product agreement  
+-->
+<aura:component implements="flexipage:availableForAllPageTypes,force:hasRecordId"
+        access="global"
+        controller="Full_FilesRelatedListCtrl">
+        <c:LEXBase aura:id="LEXBase" />
+    <!--aura doInit handler--> 
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <aura:attribute name="absPlanId" type="string"/>
+    <!--aura attributes-->  
+    <aura:attribute name="selectedDocumentId" type="string"/>
+    <aura:attribute name="lstContentDoc" type="List"/>
+    <aura:attribute name="hasModalOpen" type="boolean" default="false"/>
+    <aura:if isTrue="{!not(empty(v.lstContentDoc))}">
+    <div class="slds-box whiteBackground">
+            <div class="slds-page-header" role="banner">
+                <p>{!$Label.c.Files}</p>
+            </div>
+            <div style="height: 300px;overflow-y:scroll" class="slds-p-horizontal_small">
+        <!-- Custom DataTable to Display List Of Available ContentDocuments Start-->  
+        
+        <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+        <thead>
+        <tr class="slds-line-height_reset">
+            <th  scope="col">
+                <div class="slds-truncate" title="Title">{!$Label.c.Title}</div>
+            </th>
+            <th  scope="col">
+                <div class="slds-truncate" title="File Type">{!$Label.c.File_Type}</div>
+            </th>
+            <th  scope="col">
+                <div class="slds-truncate" title="Created By">{!$Label.c.Created_By}</div>
+            </th>
+            <th scope="col">
+                <div class="slds-truncate" title="size">{!$Label.c.Size}</div>
+            </th>
+        </tr>
+        </thead>
+        <tbody>
+        <aura:iteration items="{!v.lstContentDoc}" var="CD">
+            <tr>
+                <th scope="row">
+                    <div class="slds-truncate" title="{!CD.title}">
+                        <!--store contentDocument Id in data-Id attribute-->
+                        <a onclick="{!c.getSelected}" data-Id="{!CD.cdId}">{!CD.title}</a>
+                    </div>
+                </th>
+                <th scope="row">
+                    <div class="slds-truncate" title="{!CD.filetype}">{!CD.filetype}</div>
+                </th>
+                <th scope="row">
+                    <div class="slds-truncate" title="{!CD.createdBy}">{!CD.createdBy}</div>
+                </th>
+                <th scope="row">
+                    <div class="slds-truncate" title="{!CD.size}">{!CD.size}</div>
+                </th>
+            </tr>  
+        </aura:iteration>
+        </tbody>
+        </table>
+        
+    
+        </div>
+    </div>
+</aura:if>
+    <!-- Custom DataTable to Display List Of Available ContentDocuments End-->  
+    <!--###### FILE PREVIEW MODAL BOX START ######--> 
+    <aura:if isTrue="{!v.hasModalOpen}">
+    <section onclick="{!c.closeModel}"
+            role="dialog"
+            aria-modal="true"
+            class="slds-modal slds-fade-in-open">
+    <div class="slds-modal__container">
+        <div class="slds-modal__content slds-p-around_medium slds-text-align_center"
+                style="background: transparent;">
+            <div style="width: 50%; margin: 0 auto; text-align: left">
+                <!--<lightning:fileCard> to preview file using content document Id -->
+                <lightning:fileCard fileId="{!v.selectedDocumentId}"/>
+            </div>
+        </div>
+    </div>
+    </section>
+    <div class="slds-backdrop slds-backdrop_open"></div>
+    </aura:if>
+    <!--###### FILE PREVIEW MODAL BOX END ######-->
+</aura:component>

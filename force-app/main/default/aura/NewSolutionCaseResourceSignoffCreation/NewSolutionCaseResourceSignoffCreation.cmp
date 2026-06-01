@@ -1,0 +1,13 @@
+<aura:component implements="force:lightningQuickActionWithoutHeader,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId">
+    <c:LEXBase aura:id="lexbase" />
+    <aura:handler name="change" value="{!v.simpleRecord}" action="{!c.createResourceSignOffCase}"/>
+    <aura:attribute name="mapOfRecordType" type="Map" />
+    <aura:attribute name="simpleRecord" type="Object"/>
+    <aura:attribute name="CaseRecordType" type="String"/>
+    <aura:attribute name="usePromises" type="Boolean" default="true" description="Flag to switch between promise/non-promise version"/>
+    <force:recordData aura:id="recordHandler"
+                      recordId="{!v.recordId}"
+                      targetFields="{!v.simpleRecord}"
+                      fields="RecordTypeId" 
+                      layoutType="FULL" />
+</aura:component>

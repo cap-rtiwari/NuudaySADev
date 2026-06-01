@@ -1,0 +1,3 @@
+<aura:documentation>
+	<aura:description>Used to submit a record for approval. Created as part of the Lightning Migration to support field validations before submitting a record for approval (as opposed to using standard validation rules.)</aura:description>
+</aura:documentation>

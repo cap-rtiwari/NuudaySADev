@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Billing_Method_Details</fullName>
+    <active>false</active>
+    <errorConditionFormula>OR(AND(ISPICKVAL( Billing_Method__c , &apos;OIO/EAN&apos;), 
+OR(LEN(  Billing_Method_Details__c  )!=13, !ISNUMBER(Billing_Method_Details__c ))),
+AND(ISPICKVAL(Billing_Method__c, &apos;PDF/Mail&apos;),
+NOT(REGEX ( UPPER ( Billing_Method_Details__c ) ,&quot;^[A-Z0-9._%+-/!#$%&amp;&apos;*=?^_`{|}~]+@[A-Z0-9.-]+\\.[A-Z]{2,4}$&quot;))))</errorConditionFormula>
+    <errorDisplayField>Billing_Method_Details__c</errorDisplayField>
+    <errorMessage>If Billing Method is OIO/EAN, Billing Method Details must contain 13 digits value. If Billing Method PDF/Mail is selected, Billing Method Details must contains a valid email id.</errorMessage>
+</ValidationRule>

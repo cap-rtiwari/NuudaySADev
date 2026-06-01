@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subsidy_Line_Item_Medium</fullName>
+    <active>true</active>
+    <description>Request#: SFT-142 , CreatedBy: Shravan Kumar Rachapalli, Purpose: Subsidy Line Item Recordtype for Medium Customers.</description>
+    <label>Subsidy Line Item Medium</label>
+    <picklistValues>
+        <picklist>Subscription_Type__c</picklist>
+        <values>
+            <fullName>ONE Kombi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ONE Mobil</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ONE Mobil Basis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Works %2F Skype 4 Business 1GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Works %2F Skype 4 Business 20GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Works %2F Skype 4 Business 25GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Works %2F Skype 4 Business 3GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Works %2F Skype 4 Business 40GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Works %2F Skype 4 Business 8GB</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

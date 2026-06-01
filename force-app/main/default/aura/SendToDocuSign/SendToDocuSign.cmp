@@ -1,0 +1,17 @@
+<!--
+  @File Name          : SendToDocuSign.cmp
+  @Description        : 
+  @Author             : Srinath Vallab
+  @Group              : 
+  @Last Modified By   : Srinath Vallab
+  @Last Modified On   : 11/25/2019, 9:44:33 AM
+  @Modification Log   : 
+  Ver       Date            Author      		    Modification
+  1.0    11/20/2019   Srinath Vallab     Initial Version
+-->
+<aura:component controller ='SendToDocuSignCtrl' implements="force:lightningQuickActionWithoutHeader,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,lightning:availableForFlowScreens" access="global" >
+    <c:LEXBase aura:id="LEXBase" />  
+    <aura:attribute name="recordId" type="String"/>
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <h1 class="slds-align_absolute-center slds-text-heading_small">{!$Label.c.Redirected_to_Docusign}</h1>
+</aura:component>

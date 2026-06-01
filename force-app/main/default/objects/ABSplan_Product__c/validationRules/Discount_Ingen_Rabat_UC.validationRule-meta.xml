@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Discount_Ingen_Rabat_UC</fullName>
+    <active>true</active>
+    <description>Discount: If &quot;Ingen Rabat&quot; - Then it should not be possible to enter anything in  Create %, Ongoing % and Price Agreement Number</description>
+    <errorConditionFormula>AND(RecordType.DeveloperName = &quot;Scale&quot;, 
+NOT($Permission.Circumvent_Validation_rules),
+OR(ISPICKVAL( Discount__c , &quot;Ingen Rabat&quot;),
+ISPICKVAL( Discount_add_on_2__c , &quot;Ingen Rabat&quot;),
+ISPICKVAL( Discount_add_on_3__c , &quot;Ingen Rabat&quot;),
+ISPICKVAL( Discount_add_on_4__c , &quot;Ingen Rabat&quot;),
+ISPICKVAL( Discount_add_on_5__c , &quot;Ingen Rabat&quot;)
+),
+OR( 
+NOT(ISBLANK( Create_add_on__c )),
+NOT(ISBLANK( Create_add_on_2__c )),
+NOT(ISBLANK( Create_add_on_3__c )),
+NOT(ISBLANK( Create_add_on_4__c )),
+NOT(ISBLANK( Create_add_on_5__c )),
+NOT(ISBLANK( Ongoing_add_on__c )),
+NOT(ISBLANK( Ongoing_add_on_2__c )),
+NOT(ISBLANK( Ongoing_add_on_3__c )),
+NOT(ISBLANK( Ongoing_add_on_4__c )),
+NOT(ISBLANK( Ongoing_add_on_5__c )),
+NOT( ISBLANK( Price_agreement_add_on_and_equipment__c )),
+NOT( ISBLANK( Price_agreement_add_on_and_equipment_2__c )),
+NOT( ISBLANK( Price_agreement_add_on_and_equipment_3__c )),
+NOT( ISBLANK( Price_agreement_add_on_and_equipment_4__c )),
+NOT( ISBLANK( Price_agreement_add_on_and_equipment_5__c ))    
+)
+
+)</errorConditionFormula>
+    <errorMessage>Not possible to add price agreement number or a discount % if &quot;Ingen Rabat&quot; is selected</errorMessage>
+</ValidationRule>

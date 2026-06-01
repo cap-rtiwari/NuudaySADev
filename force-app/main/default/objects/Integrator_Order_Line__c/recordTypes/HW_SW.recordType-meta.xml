@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>HW_SW</fullName>
+    <active>true</active>
+    <label>HW/SW</label>
+    <picklistValues>
+        <picklist>Consultant_Category__c</picklist>
+        <values>
+            <fullName>Regular</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Consultant_Level__c</picklist>
+        <values>
+            <fullName>Architect Consultant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Consultant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Senior Consultant</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Has_Cisco_Smart_Account_del__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Order_Through_Distributor__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Product_Group__c</picklist>
+        <values>
+            <fullName>HW%2FSW</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Regular_Consultant_Type__c</picklist>
+        <values>
+            <fullName>Programledelse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Projektledelse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service manager</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Test manager</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SKI_Consultant_Type__c</picklist>
+        <values>
+            <fullName>930000 Juniortekniker on-site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>930002 Juniortekniker off-site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>930004 Teknikser on-site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>930006 Tekniker off-site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>930008 Ekspert on-site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>930010 Ekspert off-site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>930012 Infrastruktur arkitekt on-site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>930014 Infrastruktur arkitekt off-site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>930016 Projektleder on-site</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>930018 Projektleder off-site</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Settlement_of_Consultant_Hours__c</picklist>
+        <values>
+            <fullName>Fixed price</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Time %26 material</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vouchers</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Used_discount_code_deal_id__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Vendor__c</picklist>
+        <values>
+            <fullName>AVAYA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cisco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Microsoft</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mitel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TRIO</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Vouchers__c</picklist>
+        <values>
+            <fullName>Deduct from existing voucher</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New voucher</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Current_Requests_Kasper</fullName>
+    <columns>NAME</columns>
+    <columns>Request_Title__c</columns>
+    <columns>Requestor__c</columns>
+    <columns>Deadline__c</columns>
+    <columns>Urgency_of_Request__c</columns>
+    <columns>Status__c</columns>
+    <columns>Owner__c</columns>
+    <columns>Analytics_Request_Type__c</columns>
+    <columns>Business_Unit_Requesting__c</columns>
+    <columns>Business_Benefit__c</columns>
+    <columns>Analytics_Related_Request__c</columns>
+    <columns>Other_Analytics_Request_Type__c</columns>
+    <columns>Other_Business_Unit_Requesting__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>OwnerUser__c</field>
+        <operation>contains</operation>
+        <value>Kasper</value>
+    </filters>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>New,Accepted – not started,In Progress,Parked</value>
+    </filters>
+    <label>Current Requests - Kasper</label>
+</ListView>

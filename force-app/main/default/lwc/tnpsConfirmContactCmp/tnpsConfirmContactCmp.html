@@ -1,0 +1,47 @@
+<template>  
+    <template if:true={bShowModal}>
+    <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+      <div class="slds-modal__container"> 
+  
+      <lightning-card  title={label.ConfirmTheContact}>  
+        <div class="slds-box ">  
+          <div class="slds-align_absolute-center">
+      <lightning-button variant="brand" label={label.NewContact} title={label.NewContact} onclick={handleNewButtonStandard} if:false={isnoconfirm} ></lightning-button>
+      <lightning-button variant="brand" label={label.CantConfirmContact} title={label.CantConfirmContact} if:false={isnoconfirm} onclick={cantconfirm} ></lightning-button>
+      <template if:false={noDataFound}>
+        <lightning-button variant="brand" label={label.ConfirmContactButton} title={label.ConfirmContactButton} onclick={confirmContact} if:false={isnoconfirm}></lightning-button>
+      </template>
+        </div>
+      <div class="slds-box">  
+        <lightning-datatable  
+                  data={contList}
+                  columns={cols} 
+                  data-id="datarow"
+                  key-field="Id" 
+                  max-row-selection="1" 
+                  onrowselection={rowSelection}
+                  selected-rows={preSelectedRows} if:false={isnoconfirm} >  
+  
+        </lightning-datatable>  
+        <lightning-combobox required  name={label.ReasonForNoConfirmation} label={label.ReasonForNoConfirmation} value={value}
+                    options={industryPicklist.data.values} onchange={handleChange} if:true={isnoconfirm}>
+        </lightning-combobox>
+        <lightning-card if:true={noDataFound} >  
+          {label.NoContactsFound}
+        </lightning-card>
+  
+         </div>  
+         <div class="modal-footer slds-modal__footer slds-size_1-of-1">
+          <div class="slds-align_absolute-center">
+            <lightning-button variant="brand" label={label.Back} title={label.Back} onclick={gobacktomodel} if:true={isnoconfirm}></lightning-button>
+            <lightning-button variant="brand" label={label.Save} title={label.Save} onclick={Saverecord} if:true={isnoconfirm}></lightning-button>
+         </div>  
+        </div>  
+      
+    </div>  
+  
+    </lightning-card>  
+     </div>
+    </section> 
+  </template>
+  </template>

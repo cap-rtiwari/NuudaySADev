@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_status__c</fullName>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <label>Case status</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New</fullName>
+                <default>true</default>
+                <label>New</label>
+            </value>
+            <value>
+                <fullName>Rejected</fullName>
+                <default>false</default>
+                <label>Rejected</label>
+            </value>
+            <value>
+                <fullName>Pending</fullName>
+                <default>false</default>
+                <label>Pending</label>
+            </value>
+            <value>
+                <fullName>In Progress</fullName>
+                <default>false</default>
+                <label>In Progress</label>
+            </value>
+            <value>
+                <fullName>On Hold</fullName>
+                <default>false</default>
+                <label>On Hold</label>
+            </value>
+            <value>
+                <fullName>Escalated</fullName>
+                <default>false</default>
+                <label>Escalated</label>
+            </value>
+            <value>
+                <fullName>Awaiting_Feedback</fullName>
+                <default>false</default>
+                <label>Awaiting_Feedback</label>
+            </value>
+            <value>
+                <fullName>Feedback Received</fullName>
+                <default>false</default>
+                <label>Feedback Received</label>
+            </value>
+            <value>
+                <fullName>Closed</fullName>
+                <default>false</default>
+                <label>Closed</label>
+            </value>
+            <value>
+                <fullName>Re-opened</fullName>
+                <default>false</default>
+                <label>Re-opened</label>
+            </value>
+            <value>
+                <fullName>Forward to price inquery</fullName>
+                <default>false</default>
+                <label>Forward to price inquery</label>
+            </value>
+            <value>
+                <fullName>Quote received</fullName>
+                <default>false</default>
+                <label>Quote received</label>
+            </value>
+            <value>
+                <fullName>Quote forwarded</fullName>
+                <default>false</default>
+                <label>Quote forwarded</label>
+            </value>
+            <value>
+                <fullName>Quote made</fullName>
+                <default>false</default>
+                <label>Quote made</label>
+            </value>
+            <value>
+                <fullName>New email received</fullName>
+                <default>false</default>
+                <label>New email received</label>
+            </value>
+            <value>
+                <fullName>Expired</fullName>
+                <default>false</default>
+                <label>Expired</label>
+            </value>
+            <value>
+                <fullName>Negotiations in Place</fullName>
+                <default>false</default>
+                <label>Negotiations in Place</label>
+            </value>
+            <value>
+                <fullName>Waiting for reply</fullName>
+                <default>false</default>
+                <label>Waiting for reply</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

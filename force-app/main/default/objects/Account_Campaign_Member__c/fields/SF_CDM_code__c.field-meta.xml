@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SF_CDM_code__c</fullName>
+    <description>Salesforce CDM code
+30th September: Unica doesn&apos;t have information about this field. It can be later checked. For now keep it in background.</description>
+    <externalId>false</externalId>
+    <label>SF CDM code</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

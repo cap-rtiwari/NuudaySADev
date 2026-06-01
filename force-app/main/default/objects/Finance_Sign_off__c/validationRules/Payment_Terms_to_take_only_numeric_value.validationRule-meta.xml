@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Terms_to_take_only_numeric_value</fullName>
+    <active>true</active>
+    <description>Requested Payment Terms field to take only numeric value.</description>
+    <errorConditionFormula>AND( 
+ OR(
+  ISCHANGED( Payment_Term__c ), 
+  ISNEW()
+ ),
+ NOT(ISBLANK(Payment_Term__c)), NOT(ISNUMBER( Payment_Term__c )), NOT($Permission.Circumvent_Validation_rules) 
+)</errorConditionFormula>
+    <errorDisplayField>Payment_Term__c</errorDisplayField>
+    <errorMessage>Please enter only number.</errorMessage>
+</ValidationRule>

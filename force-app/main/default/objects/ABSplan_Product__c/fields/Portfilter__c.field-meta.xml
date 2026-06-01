@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Portfilter__c</fullName>
+    <label>Portfilter</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Active portfilter</fullName>
+                <default>true</default>
+                <label>Aktivering af portfilter</label>
+            </value>
+            <value>
+                <fullName>No portfilter</fullName>
+                <default>false</default>
+                <label>Intet portfilter</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

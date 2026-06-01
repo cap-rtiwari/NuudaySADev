@@ -1,0 +1,5 @@
+<design:component>
+	<design:attribute name="accountRecordId" label="Account Record Id" />
+
+
+</design:component>

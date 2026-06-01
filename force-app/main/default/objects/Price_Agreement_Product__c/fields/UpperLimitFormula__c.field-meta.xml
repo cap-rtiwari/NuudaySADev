@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>UpperLimitFormula__c</fullName>
+    <description>Formula reading from the Annual_Usage_Tier__c field and returning the upper value of the chosen tier/bracket. Read by Price Rule. Not User-facing.</description>
+    <formula>CASE(Annual_Usage_Tier__c,
+	&apos;0-39999&apos;, 39999,
+	&apos;40000-79999&apos;, 79999,
+	&apos;80000-179999&apos;, 179999,
+	&apos;180000-349999&apos;, 349999,
+	&apos;350000-699999&apos;, 699999,
+	&apos;700000+&apos;, 999999999,
+	&apos;0-90000000&apos;, 999999999,
+	0 /*Fallback value*/
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Formula reading from the Annual_Usage_Tier__c field and returning the upper value of the chosen tier/bracket. Read by Price Rule. Not User-facing.</inlineHelpText>
+    <label>UpperLimitFormula</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Billing_Type_NABS__c</fullName>
+    <inlineHelpText>Select billing type</inlineHelpText>
+    <label>Billing Type NABS</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Enkel Duplex</fullName>
+                <default>false</default>
+                <label>Enkel Duplex</label>
+            </value>
+            <value>
+                <fullName>Enkel Simplex</fullName>
+                <default>false</default>
+                <label>Enkel Simplex</label>
+            </value>
+            <value>
+                <fullName>Samle Duplex m split</fullName>
+                <default>false</default>
+                <label>Samle Duplex m split</label>
+            </value>
+            <value>
+                <fullName>Samle Duplex u split</fullName>
+                <default>false</default>
+                <label>Samle Duplex u split</label>
+            </value>
+            <value>
+                <fullName>Samle Simplex m split</fullName>
+                <default>false</default>
+                <label>Samle Simplex m split</label>
+            </value>
+            <value>
+                <fullName>Samle Simplex u split</fullName>
+                <default>false</default>
+                <label>Samle Simplex u split</label>
+            </value>
+            <value>
+                <fullName>Samle Enkeltregning</fullName>
+                <default>false</default>
+                <label>Samle Enkeltregning</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

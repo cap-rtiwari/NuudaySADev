@@ -1,0 +1,25 @@
+<!-- c/opportunityProductSelector.html
+  @description       : implements a custom data table showing queried pricebook entries and opportunity line items 
+                       in an easy format for editing by users. 
+  @author            : rasmus.josefsen@accenture.com
+  @group             :
+  @last modified on  : 24-04-2023
+  @last modified by  : rasmus.josefsen@accenture.com
+-->
+<template>
+    <div class="container slds-table_edit_container slds-is-relative slds-var-m-top_large">
+        <lightning-input type="search" label={label.SearchProduct} onchange={handleSearch}>
+        </lightning-input>
+        <br/>
+        <br/>
+        <c-datatable-picklist
+        key-field="product2Id"
+        data={availableProducts}
+        draft-values={draftValues}
+        selected-rows={selectedProducts}
+        columns={columns}
+        suppress-bottom-bar >
+        </c-datatable-picklist>
+        <lightning-spinner if:true={loading} alternative-text="Loading" size="small"></lightning-spinner>
+    </div>
+</template>

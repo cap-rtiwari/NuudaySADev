@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Additional_information__c</fullName>
+    <externalId>false</externalId>
+    <formula>&apos;Vedr. midlertidig ændring af kreditmaksimum &apos;+BR()+
+&apos;Ændringen kan være begrundet i en midlertidig ændring, så der kan afgives tilbud. Når tilbuddet er købt og betalt skal den tidligere kreditmaksimum genindføres, som er i overensstemmelse med den løbende risiko vurderingen. Skriv i teksten hvis denne periode forventes at overstige 4 måneder (standard tidsfrist for midlertidig ændring) &apos;+BR()+ BR()+
+ 
+&apos;Nyt permanent kreditmaksimum er til de tilfælde, hvor det vurderes at &apos;+BR()+
+&apos;1) kreditten kan øges jf. generel vurdering fordi den aktuelle kreditramme i Salesforce ikke dækker aktuelt engagement med TDC Erhverv  eller &apos;+BR()+
+&apos;2) kreditten ønskes reduceret fordi kreditrammen ikke er i overensstemmelse med risikoen i det aktuelle kundeforhold.&apos;+BR()+ BR()+
+ 
+&apos;Godkendelse&apos;+BR()+
+&apos;Følger normal underskrifts governance i Salesforce &apos;+BR() +BR()+
+ 
+&apos;Kontakt eller spørgsmål kan rettes til Betalingsbetingelser@tdc.dk&apos;</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Additional information</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

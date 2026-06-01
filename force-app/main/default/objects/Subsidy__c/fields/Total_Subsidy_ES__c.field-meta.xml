@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Subsidy_ES__c</fullName>
+    <label>Total Subsidy (ES)</label>
+    <summarizedField>Subsidy_Line_Item__c.Subsidy_Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>Subsidy_Line_Item__c.RecordTypeId</field>
+        <operation>equals</operation>
+        <value>Subsidy Line Item Large</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Subsidy_Line_Item__c.Terminaltilskud__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

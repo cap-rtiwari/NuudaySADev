@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status</fullName>
+    <active>true</active>
+    <description>User can only select new at the time of creation.</description>
+    <errorConditionFormula>AND(IF(ISNEW() &amp;&amp; Text(Status__c)!=&apos;New&apos;,true,false),NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorMessage>Please Enter the Status value as &quot;New&quot;</errorMessage>
+</ValidationRule>

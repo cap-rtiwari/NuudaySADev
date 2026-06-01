@@ -1,0 +1,418 @@
+.THIS.thWidth{
+    width:0px;
+}
+
+@media only screen and (min-width: 0em) {
+    .THIS.TTHeaderCls {
+        width: 100%;
+    }
+}   
+@media only screen and (min-width: 30em) {
+    .THIS.TTHeaderCls {
+        width: 100%;
+    }
+}
+@media only screen and (min-width: 48em) {
+    .THIS.TTHeaderCls {
+        width: 100%;
+    }
+}
+@media only screen and (min-width: 64em) {
+    .THIS.TTHeaderCls {
+        width: 80%;
+    }
+}
+
+.THIS .exportBtnClass{
+    line-height: 1.5em;
+    transition: border .15s linear;
+    background: rgb(0, 112, 210);
+    border-color: rgb(0, 112, 210);
+    color: rgb(255, 255, 255);
+    border-radius: 4px;
+    
+}
+.THIS .toggleExportDisplay {
+	display: none;
+    z-index:999;
+}
+.THIS .togglerLabel {
+    width: 6.45em;   
+}
+.THIS .closedTabMessage{
+    font-size: 0.85rem!important;
+}
+.THIS .openTabMessage{
+    font-size: 0.85rem!important;
+}
+.THIS .checkboxInput{
+    margin-top: -2em;
+    margin-left: 14em;
+}
+.THIS.errorMessageClass{
+    font-size: 1.125rem !important;
+    font-family: 'Salesforce Sans',Arial,sans-serif !important;
+    padding-left:6em;
+}
+
+.THIS .dataTable {
+    clear: both;
+    margin-top: 6px !important;
+    margin-bottom: 6px !important;
+    max-width: none !important
+}
+.THIS .dataTable td,
+.THIS .dataTable th {
+    -webkit-box-sizing: content-box;
+    -moz-box-sizing: content-box;
+    box-sizing: content-box
+}
+.THIS .dataTable td.dataTables_empty,
+.THIS .dataTable th.dataTables_empty {
+    text-align: center
+}
+.THIS .dataTable.nowrap th,
+.THIS .dataTable.nowrap td {
+    white-space: nowrap
+}
+
+.THIS .dataTables_length label {
+    font-weight: normal;
+    text-align: left;
+    white-space: nowrap
+}
+.THIS .dataTables_length select {
+    width: 75px;
+    display: inline-block;
+    border-radius: .3em;
+    border: 1.5px solid rgb(217, 219, 221);
+}
+.THIS .dataTables_wrapper div.dataTables_filter {
+    float: right;
+	
+}
+.THIS .dataTables_filter{
+    margin-top: -1.55em;
+    text-align: right;
+}
+.THIS .dataTables_filter label {
+    font-weight: normal;
+    white-space: nowrap;
+    text-align: left
+}
+.THIS .dataTables_filter input {
+    margin-left: 0.5em;
+    display: inline-block;
+    width: auto;
+    border-radius: 0.25em;
+	background-color: rgb(255, 255, 255);
+	border: 1.5px solid rgb(217, 219, 221);
+}
+.THIS .fasTable.dataTables_wrapper div.dataTables_info {
+    padding-top: 8px;
+    white-space: nowrap
+}
+.THIS .fasTable.dataTables_wrapper div.dataTables_paginate {
+    margin: 0;
+    white-space: nowrap;
+    text-align: right
+}
+.THIS .fasTable.dataTables_wrapper div.dataTables_paginate ul.pagination {
+    margin: 2px 0;
+    white-space: nowrap
+}
+.THIS .dataTable thead>tr>th.sorting_asc,
+.THIS .dataTable thead>tr>th.sorting_desc,
+.THIS .dataTable thead>tr>th.sorting,
+.THIS .dataTable thead>tr>td.sorting_asc,
+.THIS .dataTable thead>tr>td.sorting_desc,
+.THIS .dataTable thead>tr>td.sorting {
+    padding-right: 30px
+}
+.THIS .dataTable thead>tr>th:active,
+.THIS .dataTable thead>tr>td:active {
+    outline: none
+}
+.THIS .dataTable thead .sorting,
+.THIS .dataTable thead .sorting_asc,
+.THIS .dataTable thead .sorting_desc,
+.THIS .dataTable thead .sorting_asc_disabled,
+.THIS .dataTable thead .sorting_desc_disabled {
+    cursor: pointer;
+    position: relative
+}
+.THIS .dataTable thead .sorting:after,
+.THIS .dataTable thead .sorting_asc:after,
+.THIS .dataTable thead .sorting_desc:after,
+.THIS .dataTable thead .sorting_asc_disabled:after,
+.THIS .dataTable thead .sorting_desc_disabled:after {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    display: block;
+   
+    opacity: 0.5
+}
+
+.THIS .dataTable thead .sorting_asc_disabled:after,
+.THIS .dataTable thead .sorting_desc_disabled:after {
+    color: #eee
+}
+.THIS div.dataTables_scrollHead table.dataTable {
+    margin-bottom: 0 !important
+}
+.THIS div.dataTables_scrollBody table {
+    border-top: none;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important
+}
+.THIS div.dataTables_scrollBody table thead .sorting:after,
+.THIS div.dataTables_scrollBody table thead .sorting_asc:after,
+.THIS div.dataTables_scrollBody table thead .sorting_desc:after {
+    display: none
+}
+.THIS div.dataTables_scrollBody table tbody tr:first-child th,
+.THIS div.dataTables_scrollBody table tbody tr:first-child td {
+    border-top: none
+}
+.THIS div.dataTables_scrollFoot table {
+    margin-top: 0 !important;
+    border-top: none
+}
+
+
+.THIS .dataTable.table-condensed>thead>tr>th {
+    padding-right: 20px
+}
+.THIS .dataTable.table-condensed .sorting:after,
+.THIS .dataTable.table-condensed .sorting_asc:after,
+.THIS .dataTable.table-condensed .sorting_desc:after {
+    top: 6px;
+    right: 6px
+}
+.THIS .fasTable.table-bordered.dataTable {
+    border-collapse: separate !important
+}
+.THIS .fasTable.table-bordered.dataTable th,
+.THIS .fasTable.table-bordered.dataTable td {
+    border-left-width: 0
+}
+.THIS .fasTable.table-bordered.dataTable th:last-child,
+.THIS .fasTable.table-bordered.dataTable th:last-child,
+.THIS .fasTable.table-bordered.dataTable td:last-child,
+.THIS .fasTable.table-bordered.dataTable td:last-child {
+    border-right-width: 0
+}
+.THIS .fasTable.table-bordered.dataTable tbody th,
+.THIS .fasTable.table-bordered.dataTable tbody td {
+    border-bottom-width: 0
+}
+
+.THIS .dataTables_scrollHead table.table-bordered {
+    border-bottom-width: 0
+}
+.THIS .dataTable.dtr-inline.collapsed>tbody>tr>td:first-child,
+.THIS .dataTable.dtr-inline.collapsed>tbody>tr>th:first-child {
+    position: relative;
+    padding-left: 30px;
+    cursor: pointer
+}
+.THIS .dataTable.dtr-inline.collapsed>tbody>tr>td:first-child:before,
+.THIS .dataTable.dtr-inline.collapsed>tbody>tr>th:first-child:before {
+    top: 8px;
+    left: 4px;
+    height: 16px;
+    width: 16px;
+    display: block;
+    position: absolute;
+    color: white;
+    border: 2px solid white;
+    border-radius: 16px;
+    text-align: center;
+    line-height: 14px;
+    box-shadow: 0 0 3px #444;
+    box-sizing: content-box;
+    content: '+';
+    background-color: #337ab7
+}
+.THIS .dataTable.dtr-inline.collapsed>tbody>tr>td:first-child.dataTables_empty:before,
+.THIS .dataTable.dtr-inline.collapsed>tbody>tr>th:first-child.dataTables_empty:before {
+    display: none
+}
+.THIS .dataTable.dtr-inline.collapsed>tbody>tr.parent>td:first-child:before,
+.THIS .dataTable.dtr-inline.collapsed>tbody>tr.parent>th:first-child:before {
+    content: '-';
+    background-color: #d33333
+}
+.THIS .dataTable.dtr-inline.collapsed>tbody>tr.child td:before {
+    display: none
+}
+.THIS .dataTable.dtr-inline.collapsed.compact>tbody>tr>td:first-child,
+.THIS .dataTable.dtr-inline.collapsed.compact>tbody>tr>th:first-child {
+    padding-left: 27px
+}
+.THIS .dataTable.dtr-inline.collapsed.compact>tbody>tr>td:first-child:before,
+.THIS .dataTable.dtr-inline.collapsed.compact>tbody>tr>th:first-child:before {
+    top: 5px;
+    left: 4px;
+    height: 14px;
+    width: 14px;
+    border-radius: 14px;
+    line-height: 12px
+}
+.THIS .dataTable.dtr-column>tbody>tr>td.control,
+.THIS .dataTable.dtr-column>tbody>tr>th.control {
+    position: relative;
+    cursor: pointer
+}
+.THIS .dataTable.dtr-column>tbody>tr>td.control:before,
+.THIS .dataTable.dtr-column>tbody>tr>th.control:before {
+    top: 50%;
+    left: 50%;
+    height: 16px;
+    width: 16px;
+    margin-top: -10px;
+    margin-left: -10px;
+    display: block;
+    position: absolute;
+    color: white;
+    border: 2px solid white;
+    border-radius: 16px;
+    text-align: center;
+    line-height: 14px;
+    box-shadow: 0 0 3px #444;
+    box-sizing: content-box;
+    content: '+';
+    background-color: #337ab7
+}
+.THIS .dataTable.dtr-column>tbody>tr.parent td.control:before,
+.THIS .dataTable.dtr-column>tbody>tr.parent th.control:before {
+    content: '-';
+    background-color: #d33333
+}
+.THIS .dataTable>tbody>tr.child {
+    padding: 0.5em 1em
+}
+.THIS .dataTable>tbody>tr.child:hover {
+    background: transparent !important
+}
+.THIS .dataTable>tbody>tr.child ul {
+    display: inline-block;
+    list-style-type: none;
+    margin: 0;
+    padding: 0
+}
+.THIS .dataTable>tbody>tr.child ul li {
+    border-bottom: 1px solid #efefef;
+    padding: 0.5em 0
+}
+.THIS .dataTable>tbody>tr.child ul li:first-child {
+    padding-top: 0
+}
+.THIS .dataTable>tbody>tr.child ul li:last-child {
+    border-bottom: none
+}
+.THIS .dataTable>tbody>tr.child span.dtr-title {
+    display: inline-block;
+    min-width: 75px;
+    font-weight: bold;
+    font-size: small;
+}
+.THIS .pagination {
+    display: inline-block;
+    padding-left: 0;
+    float: right;
+	margin-top:-1.2em;
+    border-radius: 4px
+        
+}
+.THIS .pagination>li {
+    display: inline
+}
+.THIS .pagination>li>a,
+.THIS .pagination>li>span {
+    position: relative;
+    float: left;
+    padding: 6px 12px;
+    margin-left: -1px;
+    line-height: 1.42857143;
+    color: #337ab7;
+    text-decoration: none;
+    background-color: #fff;
+    border: 1px solid #ddd
+}
+.THIS .pagination>li:first-child>a,
+.THIS .pagination>li:first-child>span {
+    margin-left: 0;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px
+}
+.THIS .pagination>li:last-child>a,
+.THIS .pagination>li:last-child>span {
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px
+}
+.THIS .pagination>li>a:focus,
+.THIS .pagination>li>a:hover,
+.THIS .pagination>li>span:focus,
+.THIS .pagination>li>span:hover {
+    z-index: 3;
+    color: #23527c;
+    background-color: #eee;
+    border-color: #ddd
+}
+.THIS .pagination>.active>a,
+.THIS .pagination>.active>a:focus,
+.THIS .pagination>.active>a:hover,
+.THIS .pagination>.active>span,
+.THIS .pagination>.active>span:focus,
+.THIS .pagination>.active>span:hover {
+    z-index: 2;
+    color: #fff;
+    cursor: default;
+    background-color: #337ab7;
+    border-color: #337ab7
+}
+.THIS .pagination>.disabled>a,
+.THIS .pagination>.disabled>a:focus,
+.THIS .pagination>.disabled>a:hover,
+.THIS .pagination>.disabled>span,
+.THIS .pagination>.disabled>span:focus,
+.THIS .pagination>.disabled>span:hover {
+    color: #777;
+    cursor: not-allowed;
+    background-color: #fff;
+    border-color: #ddd
+}
+.THIS .pagination-lg>li>a,
+.THIS .pagination-lg>li>span {
+    padding: 10px 16px;
+    font-size: 18px;
+    line-height: 1.3333333
+}
+.THIS .pagination-lg>li:first-child>a,
+.THIS .pagination-lg>li:first-child>span {
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px
+}
+.THIS .pagination-lg>li:last-child>a,
+.THIS .pagination-lg>li:last-child>span {
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px
+}
+.THIS .pagination-sm>li>a,
+.THIS .pagination-sm>li>span {
+    padding: 5px 10px;
+    font-size: 12px;
+    line-height: 1.5
+}
+.THIS .pagination-sm>li:first-child>a,
+.THIS .pagination-sm>li:first-child>span {
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px
+}
+.THIS .pagination-sm>li:last-child>a,
+.THIS .pagination-sm>li:last-child>span {
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Discount_Rabat_UC</fullName>
+    <active>true</active>
+    <description>Discount: If &quot;Rabat&quot; - Then Create % (Add on, Add on 2) and Ongoing % (Add on, Add on 2) are required</description>
+    <errorConditionFormula>AND(
+RecordType.DeveloperName = &quot;Scale&quot;, 
+NOT($Permission.Circumvent_Validation_rules),
+OR(
+AND(
+ISPICKVAL( Discount_add_on_2__c , &quot;Rabat&quot;),
+OR(
+ISBLANK( Create_add_on_2__c ),
+ISBLANK( Ongoing_add_on_2__c )
+)	
+),
+AND(
+ISPICKVAL( Discount__c , &quot;Rabat&quot;),
+OR(
+ISBLANK( Create_add_on__c ),
+ISBLANK( Ongoing_add_on__c )
+)
+),
+AND(
+ISPICKVAL( Discount_add_on_3__c , &quot;Rabat&quot;),
+OR(
+ISBLANK( Create_add_on_3__c ),
+ISBLANK( Ongoing_add_on_3__c )
+)
+),
+AND(
+ISPICKVAL( Discount_add_on_4__c , &quot;Rabat&quot;),
+OR(
+ISBLANK( Create_add_on_4__c ),
+ISBLANK( Ongoing_add_on_4__c )
+)
+),
+AND(
+ISPICKVAL( Discount_add_on_5__c , &quot;Rabat&quot;),
+OR(
+ISBLANK( Create_add_on_5__c ),
+ISBLANK( Ongoing_add_on_5__c )
+)
+)
+)
+)</errorConditionFormula>
+    <errorMessage>Create add on %, Create add on2 % and Ongoing add on %, Ongoing add on2 % Ongoing add on3 % Ongoing add on4 % Ongoing add on5 % Create add on3 % Create add on4 % Create add on5 %   is required is &apos;Rabat&apos; is selected</errorMessage>
+</ValidationRule>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>StatusCannotBeRescheduledWithoutRescTime</fullName>
+    <active>true</active>
+    <description>You cannot set the Status to be Rescheduled without having set a Rescheduled Time</description>
+    <errorConditionFormula>AND(
+ISBLANK(RescheduledTime__c),
+ISPICKVAL(Status__c, &quot;Rescheduled&quot;),
+NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>You cannot set the Status to be Rescheduled without having set a Rescheduled Time</errorMessage>
+</ValidationRule>

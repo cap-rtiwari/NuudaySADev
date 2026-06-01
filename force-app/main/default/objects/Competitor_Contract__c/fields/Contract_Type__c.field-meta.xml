@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Type__c</fullName>
+    <label>Contract Type</label>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Mobil</fullName>
+                <default>false</default>
+                <label>Mobil</label>
+            </value>
+            <value>
+                <fullName>UC</fullName>
+                <default>false</default>
+                <label>UC</label>
+            </value>
+            <value>
+                <fullName>Fiber</fullName>
+                <default>false</default>
+                <label>Fiber</label>
+            </value>
+            <value>
+                <fullName>Sikkerhed</fullName>
+                <default>false</default>
+                <label>Sikkerhed</label>
+            </value>
+            <value>
+                <fullName>HAP</fullName>
+                <default>false</default>
+                <label>HAP</label>
+            </value>
+            <value>
+                <fullName>Andet (Noter i kommentar)</fullName>
+                <default>false</default>
+                <label>Andet (Noter i kommentar)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>10</visibleLines>
+</CustomField>

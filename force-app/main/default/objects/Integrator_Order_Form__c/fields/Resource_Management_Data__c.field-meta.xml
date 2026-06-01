@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Resource_Management_Data__c</fullName>
+    <inlineHelpText>This section is mandatory if you have a task that involves Booking. It will help Booking to make a correct viewIT ticket in one go</inlineHelpText>
+    <label>Information to Resource Management</label>
+    <length>131072</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Html</type>
+    <visibleLines>25</visibleLines>
+</CustomField>

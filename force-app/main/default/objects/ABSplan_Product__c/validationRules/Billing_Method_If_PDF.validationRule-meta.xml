@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Billing_Method_If_PDF</fullName>
+    <active>true</active>
+    <description>Billing method: If &quot;PDF&quot;  Then Email is required</description>
+    <errorConditionFormula>AND(ISPICKVAL( Billing_method__c , &quot;PDF&quot;),
+ ISBLANK( Billing_Email__c ),
+NOT($Permission.Circumvent_Validation_rules),
+ISBLANK(Billing_Account_Lookup__c)
+)</errorConditionFormula>
+    <errorDisplayField>Billing_Email__c</errorDisplayField>
+    <errorMessage>Email is required if PDF is selected</errorMessage>
+</ValidationRule>

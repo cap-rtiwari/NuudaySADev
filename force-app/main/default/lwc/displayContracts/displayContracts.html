@@ -1,0 +1,11 @@
+<template>
+    <div lang={lang} dir={dir} class="slds-text-align_left" style="height: 400px; text-align: center;">
+        <lightning-datatable key-field="id"
+                             data={displayResult}
+                             columns={columns}
+                             max-row-selection="1"
+                             onrowselection={handleRowSelection}>
+                             <!--lang={lang} dir={dir}>-->
+        </lightning-datatable>
+    </div>
+</template>

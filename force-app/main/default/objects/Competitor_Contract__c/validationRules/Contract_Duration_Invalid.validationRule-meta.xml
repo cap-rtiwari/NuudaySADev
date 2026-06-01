@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Duration_Invalid</fullName>
+    <active>true</active>
+    <errorConditionFormula>NOT($Permission.Circumvent_Validation_rules) &amp;&amp;
+!ISBLANK( Contract_Expiry_Date__c) 
+&amp;&amp;!ISBLANK( TEXT(Other_Contract_Duration__c)
+)</errorConditionFormula>
+    <errorMessage>Cannot set both Contract Expiry Date and Other Contract Duration at the same time. Please fill in one of those fields.</errorMessage>
+</ValidationRule>

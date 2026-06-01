@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Blocking_mobile_services__c</fullName>
+    <label>Blocking mobile services</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Blocking calls to 900 numbers Category 1: 9013xxxx, 9014xxxx, 9017xxxx,</fullName>
+                <default>false</default>
+                <label>Spærring for opkald til service 900 kategori 1 numre: 9013xxxx, 9014xxxx, 9017xxxx, 9018xxxx, 9024xxxx</label>
+            </value>
+            <value>
+                <fullName>Blocking calls to 900 category 6 numbers, collections and donations</fullName>
+                <default>false</default>
+                <label>Spærring for opkald til service 900 kategori 6 numre, indsamlinger og donationer: 90540xxx, 90560xxx, 90565, 9050xxxx</label>
+            </value>
+            <value>
+                <fullName>Blocking of roaming price info sms</fullName>
+                <default>false</default>
+                <label>Spærring for roaming pris info sms</label>
+            </value>
+            <value>
+                <fullName>Blocking of roaming data warning</fullName>
+                <default>false</default>
+                <label>Spærring for roaming data advarsel</label>
+            </value>
+            <value>
+                <fullName>Blocking calls to 900 category 909 numbers: 909xxxxx</fullName>
+                <default>false</default>
+                <label>Spærring for opkald til service 900 kategori 909 numre: 909xxxxx</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

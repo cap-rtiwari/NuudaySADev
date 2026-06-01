@@ -1,0 +1,12 @@
+<aura:component implements="force:lightningQuickActionWithoutHeader,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId">
+    
+    <c:LEXBase aura:id="lexbase" />
+    <aura:attribute name="Record_ID" type="String"/>
+    <aura:handler name="change" value="{!v.simpleRecord}" action="{!c.doInit}"/>
+    <aura:attribute name="simpleRecord" type="Object"/>
+    <force:recordData aura:id="recordHandler"
+                      recordId="{!v.recordId}"
+                      targetFields="{!v.simpleRecord}"
+                      fields="" 
+                      layoutType="FULL" />
+</aura:component>

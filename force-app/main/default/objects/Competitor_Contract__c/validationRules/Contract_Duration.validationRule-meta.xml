@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Duration</fullName>
+    <active>true</active>
+    <description>SFT-2614: Contract duration must be set even if no expiration or not disclosed</description>
+    <errorConditionFormula>ISBLANK( Contract_Expiry_Date__c ) &amp;&amp;  ISPICKVAL( Other_Contract_Duration__c , &quot;&quot;) &amp;&amp; NOT($Permission.Circumvent_Validation_rules)</errorConditionFormula>
+    <errorMessage>You must set a contract duration. If no exact date then use the Other Contract Duration field</errorMessage>
+</ValidationRule>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Standard_subsidy_Limit_exceeded</fullName>
+    <active>false</active>
+    <description>Final subsidy amount cant be greater than Standard subsidy limit for Standard subsidies.</description>
+    <errorConditionFormula>NOT(ISNEW()) &amp;&amp; RecordType.DeveloperName == &apos;Subsidy_SMB_Customers&apos; &amp;&amp;   NOT(Non_Standard_Subsidy_Allowed__c) &amp;&amp; (Final_Subsidy_Amount__c &gt; ROUND(New_max_Subsidy_without_approval__c,2))</errorConditionFormula>
+    <errorDisplayField>Final_Subsidy_Amount__c</errorDisplayField>
+    <errorMessage>Final subsidy amount cant be greater than Standard subsidy limit for Standard subsidies.</errorMessage>
+</ValidationRule>

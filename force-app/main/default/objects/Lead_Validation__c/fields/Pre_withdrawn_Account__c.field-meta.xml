@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pre_withdrawn_Account__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Release: Marketing Automation Drop 2.
+When the Lead Validation is withdrawn, this field is populated with the original related account</description>
+    <label>Pre-withdrawn Account</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Lead Validations (Pre-withdrawn Account)</relationshipLabel>
+    <relationshipName>Withdrawn_Lead_Validations</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

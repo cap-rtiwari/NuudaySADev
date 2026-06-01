@@ -1,0 +1,31 @@
+<!--/* Author: Manas Kumar Behera
+		* Date: 20-09-2019
+		* Description: This componet will be used to implement the Child case functionality with the record type picker
+		*/ -->
+<aura:component controller="ChildCaseActionController" implements="force:lightningQuickActionWithoutHeader,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+    <c:LEXBase aura:id="lexbase" />
+    <aura:attribute name="lstOfRecordType" type="String[]" />  
+    <aura:attribute name="FirstlstOfRecordType" type="String" /> 
+    <aura:attribute name="mapOfRecordType" type="Map" />
+    <aura:attribute name="jsonStrings" type="String" />
+    <aura:attribute name="selectedRecordTypeName" type="String" />
+
+    <!-- Fetch all available record types after component construction but before rendering -->   
+    <aura:handler name="init" value="{!this}" action="{!c.init}"/>
+    <lightning:layout multipleRows="true" horizontalAlign="center">
+        <lightning:layoutItem flexibility="auto" padding="around-small" size="12" largeDeviceSize="12" mediumDeviceSize="12" smallDeviceSize="12"> 
+            <lightning:formattedText value="{!$Label.c.SelectCaseRecordType}" horizontalAlign="center" />
+        </lightning:layoutItem> 
+        <lightning:layoutItem flexibility="auto" padding="around-small" size="12" largeDeviceSize="12" mediumDeviceSize="12" smallDeviceSize="12">
+            <!-- select to hold one available record type names list -->
+            <lightning:select aura:id="recordTypePickList" name="selectRecordType">
+                <aura:iteration items="{!v.lstOfRecordType}" var="item">
+                    <option value="{!item}" text="{!item}" default="{!v.FirstlstOfRecordType}"/>
+                </aura:iteration>
+            </lightning:select>
+        </lightning:layoutItem>   
+        <lightning:layoutItem flexibility="auto" padding="around-small" size="3" largeDeviceSize="3" mediumDeviceSize="3" smallDeviceSize="6">
+            <lightning:button variant="brand" label="{!$Label.c.Next}" onclick="{!c.openCaseRecordForm}" />
+        </lightning:layoutItem>          
+    </lightning:layout>    
+</aura:component>

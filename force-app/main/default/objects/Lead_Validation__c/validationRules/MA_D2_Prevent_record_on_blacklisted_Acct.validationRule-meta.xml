@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MA_D2_Prevent_record_on_blacklisted_Acct</fullName>
+    <active>true</active>
+    <description>Release: Marketing Automation Drop 2
+Prevent the creation of Lead Validation related to blacklisted accounts</description>
+    <errorConditionFormula>AND(Account__r.Contact_Payment_Terms__c,NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorMessage>You cannot perform sales activities on blacklisted accounts. 
+Kontakt Betalingsbetingelser@tdc.dk</errorMessage>
+</ValidationRule>

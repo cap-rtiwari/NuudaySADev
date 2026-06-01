@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Other_Business_Unit_Requesting__c</fullName>
+    <description>Divya-04/24/17
+If Other is selected in Business Unit Requesting Picklist</description>
+    <externalId>false</externalId>
+    <label>Other Business Unit Requesting</label>
+    <length>100</length>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

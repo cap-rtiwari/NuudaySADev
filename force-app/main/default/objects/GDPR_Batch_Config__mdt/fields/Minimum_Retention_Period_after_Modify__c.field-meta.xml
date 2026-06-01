@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Minimum_Retention_Period_after_Modify__c</fullName>
+    <description>Tells minimum duration to spare for deletion by GDPR Batch after a record is modified.</description>
+    <externalId>false</externalId>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>Tells minimum duration to spare for deletion by GDPR Batch after a record is modified.</inlineHelpText>
+    <label>Minimum Retention Period after Modify</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

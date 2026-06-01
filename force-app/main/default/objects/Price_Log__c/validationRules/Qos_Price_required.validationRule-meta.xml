@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Qos_Price_required</fullName>
+    <active>true</active>
+    <description>SFT-2076: &quot;Qos Price&quot; is required if &quot;Qos&quot; is Yes</description>
+    <errorConditionFormula>AND(NOT($Permission.Circumvent_Validation_rules ),
+ RecordType.DeveloperName =&apos;Access_Price_Log&apos;,
+ OR(
+   AND(ISPICKVAL(Qos__c ,&apos;Yes&apos;),
+     ISBLANK(QoS_Price__c )
+   ),
+   AND(ISPICKVAL(Qos__c  ,&apos;No&apos;),
+     NOT(ISBLANK(QoS_Price__c ))
+   )
+ )
+)</errorConditionFormula>
+    <errorDisplayField>QoS_Price__c</errorDisplayField>
+    <errorMessage>&quot;QoS Price&quot; is required if &quot;QoS&quot; is Yes, and not otherwise</errorMessage>
+</ValidationRule>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Child_Objects_Override_Deletion__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This checkbox will indicate whether the child record needs to be considered in the calculation of the GDPR date fields. False would indicate that they don&apos;t have to consider the related object in the calculation of the current record.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Check to TRUE if related records need to be considered in the calculation of the GDPR Deletion Date.</inlineHelpText>
+    <label>Child Objects Override</label>
+    <type>Checkbox</type>
+</CustomField>

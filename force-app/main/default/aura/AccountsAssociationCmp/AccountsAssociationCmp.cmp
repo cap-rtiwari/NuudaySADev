@@ -1,0 +1,249 @@
+<aura:component implements="force:appHostable,force:lightningQuickActionWithoutHeader,flexipage:availableForRecordHome,force:hasSObjectName,force:hasRecordId,forceCommunity:availableForAllPageTypes,lightning:availableForFlowScreens"
+                access="global" 
+                controller="AccountsAssociationController">
+    <c:LEXBase aura:id="LEXBase" />
+    <!-- call doInit method on component load -->
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <!-- aura attributes to store data/values --> 
+    <aura:attribute name="recordId" type="String" />
+    <aura:attribute name="listOfAllAccounts" type="list"/> 
+    <aura:attribute name="PaginationList" type="list"/> 
+    <aura:attribute name="selectedCount" type="integer" default="0"
+                    description="selected Records Count"/>
+    <aura:attribute name="startPage" type="Integer" />
+    <aura:attribute name="endPage" type="Integer"/>
+    <aura:attribute name="totalRecordsCount" type="Integer"/>
+    <aura:attribute name="totalUnselectedRecords" type="Integer"/>
+    <aura:attribute name="pageSize" type="Integer" default="9"
+                    description="number of records to be display on per page"/>
+    <aura:attribute name="currentPage" type="integer" default="1"/>
+    <aura:attribute name="totalPagesCount" type="integer"/>
+    <aura:attribute name="bNoRecordsFound" type="boolean"/>
+    <aura:attribute name="accountPage" type="boolean"/>
+    <aura:attribute name="primaryAccount" type="string" />
+    <aura:attribute name="Spinner" type="boolean" default="false"/>
+    <aura:attribute name="IsValidUser" type="boolean" default="true"/>
+    <aura:attribute name="showButtonVisibility" type="boolean" default="false"/>
+    <aura:attribute name="TokenInAccountHierarchy" type="boolean" default="false"/>
+    <aura:attribute name="SetModel" type="boolean" default="false"/>
+    <aura:if isTrue="{!v.Spinner}">
+        <div class="slds-spinner--brand slds-spinner slds-spinner--medium" role="alert">
+            <span class="slds-assistive-text">Loading...</span>
+            <div class="slds-spinner__dot-a"></div>
+            <div class="slds-spinner__dot-b"></div>
+        </div>
+        <!--<lightning:spinner variant="brand" size="large"/>-->
+    </aura:if>
+
+
+    <aura:if isTrue="{!v.accountPage}">
+
+            <aura:if isTrue="{!v.SetModel}">
+             
+                    <!-- Modal/Popup Box starts here-->
+                    <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open slds-modal_large modal-body">
+                        <div class="slds-modal__container">
+                            <!-- Modal/Popup Box Header Starts here-->
+                            <header class="slds-modal__header">                                
+                                <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">{!$Label.c.TokenWarningLabel}</h2>
+                            </header>
+                            <!--Modal/Popup Box Body Starts here-->
+                            <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                                <p>{!$Label.c.TokenWarningHeader}</p>
+                            </div>
+                            <!--Modal/Popup Box Footer Starts here-->
+                            <footer class="slds-modal__footer">
+                                <lightning:button variant="neutral"
+                                                  label="Cancel"
+                                                  title="Cancel"
+                                                  onclick="{! c.closeModel }"/>
+                                <lightning:button variant="brand"
+                                                  label="OK"
+                                                  title="OK"
+                                                  onclick="{!c.submitDetails}"/>
+                            </footer>
+                        </div>
+                   </section>
+                    <div class="slds-backdrop slds-backdrop_open"></div>
+                </aura:if>
+
+    </aura:if>
+
+
+    <!-- model dialog CSS -->
+      <aura:html tag="style">
+                
+        .slds-p-around--medium {
+        padding: 0rem !important;
+        }
+        .slds-modal__content{
+        height:unset !important;
+        max-height:unset !important;
+        }
+     </aura:html>  
+    
+    <div class="slds-scrollable">
+    <aura:if isTrue="{!not(v.IsValidUser)}">
+   
+	<lightning:notificationsLibrary aura:id="notifLib" />  
+       <div class="modal-header slds-modal__header slds-size_1-of-1">
+        <h4 class="title slds-text-heading--medium" >{!$Label.c.Fillment_Associate_Accounts_Add_accounts}</h4>
+   	   </div>
+            <div class="slds-notify slds-notify_alert slds-theme_alert-texture slds-theme_info" role="alert">
+            <span class="slds-assistive-text">error</span>
+            <h2><ui:outputText value="{!$Label.c.Insufficint_rights}"/></h2>
+        </div>
+       
+        <aura:set attribute="else">
+   
+     <aura:if isTrue="{!v.bNoRecordsFound}">
+        <!--display error message if there is no records available -->
+        <div class="slds-notify slds-notify_alert slds-theme_alert-texture slds-theme_info" role="alert">
+            <span class="slds-assistive-text">error</span>
+            <h2>No record found.</h2>
+        </div>
+         
+        <aura:set attribute="else">
+            
+             <div class="modal-header slds-modal__header slds-size_1-of-1">
+        <h4 class="title slds-text-heading--medium" >{!$Label.c.Fillment_Associate_Accounts_Add_accounts}</h4>
+   				 </div>
+            <!-- lightning:button to get selected rows data -->
+            <!-- display total record and selected record count -->    
+            <p class="slds-m-around_small">
+                <span class="slds-badge slds-badge_lightest" style="display:inline-block">
+                    {!$Label.c.Fillment_Associate_Accounts_Total_Records} : {!v.selectedCount  > 0 ? v.selectedCount + '/' : ''} {!v.totalRecordsCount} 
+                </span>
+            </p>
+
+            <!-- Token input field only for account page-->
+            <aura:if isTrue="{!v.accountPage}">
+                <p class="slds-m-around_small">
+                
+                    <lightning:input label="{!$Label.c.Order_Entitlement_Token}"
+                        placeholder="{!$Label.c.PlaceHolder_Create_Token}"                        
+                        maxlength="50"
+                        aura:id="TokenInput"/>
+                </p>
+            </aura:if>
+
+            <!-- data table start--> 
+            
+            <table class="slds-table slds-table_bordered slds-table_cell-buffer ">
+                <thead>
+                    <tr class="slds-text-title_caps">
+                        <!--header checkbox for select all-->
+                        <th style="width:3.25rem;" class="slds-text-align_right">
+                            <div class="slds-form-element">
+                                <div class="slds-form-element__control">
+                                    <label class="slds-checkbox">
+                                        <ui:inputCheckbox disabled="{!v.totalRecordsCount == 0}"
+                                                          aura:id="selectAllId"
+                                                          change="{!c.selectAllCheckbox}"/>
+                                        <span class="slds-checkbox_faux"></span>
+                                        <span class="slds-form-element__label"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </th>
+                        <th scope="col">
+                            <div  title="Name">Account Name</div>
+                        </th>
+                        
+                        <aura:if isTrue="{!v.accountPage}">
+                            <th scope="col">
+                                <div class="slds-truncate" title="Token">{!$Label.c.Token}</div>
+                            </th> 
+                        </aura:if>
+                        <!--
+                        <th scope="col">
+                            <div class="slds-truncate" title="Phone">Immediate Parent</div>
+                        </th> -->
+                    </tr>
+                </thead>
+                <tbody>
+                    <aura:iteration items="{!v.PaginationList}" var="obj">
+                        <tr>
+                            <th scope="row" class="slds-text-align_right" style="width:3.25rem;">
+                                <div class="slds-form-element">
+                                    <div class="slds-form-element__control">
+                                        <label class="slds-checkbox">
+                                            <ui:inputCheckbox aura:id="checkBox" text="{!obj.objAccount.Id}"
+                                                              value="{!obj.isChecked}"
+                                                              change="{!c.checkboxSelect}"
+                                                              disabled="{!obj.isAlreadyChecked}"/>
+                                            <span class="slds-checkbox_faux"></span>
+                                            <span class="slds-form-element__label text"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </th>
+                            <th scope="row">
+                                <div  title="{!obj.objAccount.Name}">
+                                    {!obj.objAccount.Name}
+                                </div>
+                            </th> 
+                            <aura:if isTrue="{!v.accountPage}">
+                                <th scope="row">
+                                    <div class="slds-truncate" title="{!obj.token}">
+                                        {!obj.token}
+                                    </div>
+                                </th>
+                            </aura:if> <!--
+                            <th scope="row">
+                                <div class="slds-truncate" title="{!obj.objAccount.CVR__c}">
+                                    {!obj.objAccount.Parent.Name}
+                                </div>
+                            </th> -->
+                        </tr>
+                    </aura:iteration>
+                </tbody>
+            </table>
+            
+            <!-- DataTable End -->
+            <br/>
+            <!--  Pagination Buttons Start -->
+            <div class="slds-align_absolute-center">         
+                <lightning:button label="{!$Label.c.Fillment_Associate_Accounts_Previous}"
+                                  disabled="{!v.startPage == 0}"  
+                                  onclick="{!c.navigation}"
+                                  variant="brand"
+                                  iconName="utility:back"
+                                  name="previous"/>
+                
+                <span class="slds-badge slds-badge_lightest"
+                      style="margin-right: 10px;margin-left: 10px;">
+                    Page {!v.currentPage} out of {!v.totalPagesCount}
+                </span>
+                
+                <lightning:button label="{!$Label.c.Fillment_Associate_Accounts_Next}"
+                                  disabled="{!(v.endPage + 1) >= v.totalRecordsCount}" 
+                                  onclick="{!c.navigation}"
+                                  variant="brand"
+                                  iconName="utility:forward"
+                                  iconPosition="right"
+                                  name="next"/>
+            </div>  
+            <!--  Pagination Buttons End -->
+            
+            <div class="slds-clearfix slds-m-around_small">
+                <div class="slds-clearfix">
+                    <div class="slds-float_right">
+                        <lightning:button label="{!$Label.c.Fillment_Associate_Accounts_Save}"
+                                        disabled="{!!v.showButtonVisibility}"
+                                        variant="brand"
+                                        onclick="{! c.getSelectedRecords }"
+                                          />
+                    </div>
+                </div>
+            </div>
+            
+            
+         
+         </aura:set> 
+    </aura:if>
+            
+            </aura:set> 
+            </aura:if>
+        </div>
+</aura:component>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_not_to_renegotiate__c</fullName>
+    <description>Release: Marketing Automation Drop 2.</description>
+    <label>Reason not to renegotiate</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Renegotiate_or_not__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Opkøbt/fra solgt - Hvilket team skal have den?</fullName>
+                <default>false</default>
+                <label>Opkøbt/fra solgt - Hvilket team skal have den?</label>
+            </value>
+            <value>
+                <fullName>Konkurs</fullName>
+                <default>false</default>
+                <label>Konkurs</label>
+            </value>
+            <value>
+                <fullName>Er genforhandlet - Det er teamets ansvar at gl. kontrakt tages ned</fullName>
+                <default>false</default>
+                <label>Er genforhandlet - Det er teamets ansvar at gl. kontrakt tages ned</label>
+            </value>
+            <value>
+                <fullName>Andet</fullName>
+                <default>false</default>
+                <label>Andet</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Ej genforhandles</controllingFieldValue>
+            <valueName>Opkøbt/fra solgt - Hvilket team skal have den?</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ej genforhandles</controllingFieldValue>
+            <valueName>Konkurs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ej genforhandles</controllingFieldValue>
+            <valueName>Er genforhandlet - Det er teamets ansvar at gl. kontrakt tages ned</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Ej genforhandles</controllingFieldValue>
+            <valueName>Andet</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

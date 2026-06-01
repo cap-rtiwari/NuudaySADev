@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MB_Retain_Alle</fullName>
+    <booleanFilter>1 AND 2 AND 3 AND 4 AND 5</booleanFilter>
+    <columns>Call_Order__c</columns>
+    <columns>NAME</columns>
+    <columns>Campaign_awareness__c</columns>
+    <columns>Overall_Message__c</columns>
+    <columns>Account__c</columns>
+    <columns>Status__c</columns>
+    <columns>f_OwnerFullName__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>Original_Segment_Type__c</columns>
+    <columns>Awareness_1__c</columns>
+    <columns>Awareness_2__c</columns>
+    <columns>Awareness_3__c</columns>
+    <columns>Employees_Formula__c</columns>
+    <columns>X34_Mobile_Numbers_Formula__c</columns>
+    <columns>Withdrawn__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Target_group__c</field>
+        <operation>equals</operation>
+        <value>Cross sales</value>
+    </filters>
+    <filters>
+        <field>Status__c</field>
+        <operation>notEqual</operation>
+        <value>Not Interested,Interested,Not processed</value>
+    </filters>
+    <filters>
+        <field>CREATED_DATE</field>
+        <operation>greaterOrEqual</operation>
+        <value>3/30/2022 12:00 AM</value>
+    </filters>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account_Campaign_Member__c.Tele_Sales</value>
+    </filters>
+    <filters>
+        <field>Account_Status__c</field>
+        <operation>equals</operation>
+        <value>AKTIV</value>
+    </filters>
+    <label>SMB Develop - Cross Sales - Alle</label>
+</ListView>

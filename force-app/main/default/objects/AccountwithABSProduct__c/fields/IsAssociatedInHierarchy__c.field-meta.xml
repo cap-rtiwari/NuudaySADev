@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsAssociatedInHierarchy__c</fullName>
+    <description>This field is to validate the associate record is part of Hierarchy or not.</description>
+    <formula>IF(AND( NOT(Account__r.Inactive__c) , Account__r.UltimateMotherKIS__c = ABSplan_Product__r.Account__r.UltimateMotherKIS__c), TRUE, FALSE )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>IsAssociatedInHierarchy</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

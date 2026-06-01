@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Discount_Rabat_MobileCU</fullName>
+    <active>true</active>
+    <description>Discount: If &quot;Rabat&quot; - Then Create % and Ongoing % are required</description>
+    <errorConditionFormula>AND(RecordType.DeveloperName = &quot;Mobile_CU&quot;, 
+NOT($Permission.Circumvent_Validation_rules),
+ISPICKVAL(  Discount_Scale_mobil__c   , &quot;Rabat&quot;),
+OR( 
+ISBLANK( Create_Scale_Mobile__c ),
+ ISBLANK( Ongoing_Scale_Mobile__c )
+)
+ 
+)</errorConditionFormula>
+    <errorMessage>Create % and Ongoing % is required if &apos;Rabat&apos; is selected</errorMessage>
+</ValidationRule>

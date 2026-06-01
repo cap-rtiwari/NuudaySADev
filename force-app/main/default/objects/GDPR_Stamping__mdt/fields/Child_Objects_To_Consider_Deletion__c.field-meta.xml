@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Child_Objects_To_Consider_Deletion__c</fullName>
+    <description>This field holds the objects and the lookup field from that object (numerous are comma delimited) to consider for the calculation of the current record. Should any record of this &apos;child&apos; object hold a later &apos;GDPR Deletion Date&apos; it will override the calculated date for this current record.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>This field holds the objects and the lookup field from that object (numerous are comma delimited) to consider for the calculation of the current record. For example: Opportunity:AccountId,Case:AccountId,Contact:AccountId</inlineHelpText>
+    <label>Child Objects To Consider</label>
+    <length>32768</length>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

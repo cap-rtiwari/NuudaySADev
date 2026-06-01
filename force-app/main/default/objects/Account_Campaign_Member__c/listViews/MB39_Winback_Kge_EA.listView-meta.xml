@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MB39_Winback_Kge_EA</fullName>
+    <booleanFilter>1 AND 2 AND 3 AND 4 AND 5 AND (6 OR 7) AND 8</booleanFilter>
+    <columns>NAME</columns>
+    <columns>Account_name__c</columns>
+    <columns>KIS_Number__c</columns>
+    <columns>Industry__c</columns>
+    <columns>X34_Mobile_Numbers__c</columns>
+    <columns>Employees__c</columns>
+    <columns>Head_Segment__c</columns>
+    <columns>f_OwnerFullName__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>New</value>
+    </filters>
+    <filters>
+        <field>Lead_Expiry_Date__c</field>
+        <operation>greaterOrEqual</operation>
+        <value>TODAY</value>
+    </filters>
+    <filters>
+        <field>f_OwnerFullName__c</field>
+        <operation>contains</operation>
+        <value>Jitterbit</value>
+    </filters>
+    <filters>
+        <field>Withdrawn__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>Parent_Campaign_Name__c</field>
+        <operation>contains</operation>
+        <value>Køge</value>
+    </filters>
+    <filters>
+        <field>Parent_Campaign_Name__c</field>
+        <operation>contains</operation>
+        <value>EA EC</value>
+    </filters>
+    <filters>
+        <field>Parent_Campaign_Name__c</field>
+        <operation>contains</operation>
+        <value>fiberfirst</value>
+    </filters>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account_Campaign_Member__c.Tele_Sales</value>
+    </filters>
+    <label>MB39 Winback Køge EA</label>
+</ListView>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Other_Business_Unit_Requesting</fullName>
+    <active>true</active>
+    <description>Divya-04/24/17
+Rule fires when the other is selected in Business Unit Requesting Pick list field and the Other Business Unit Requesting field is Empty</description>
+    <errorConditionFormula>AND((TEXT( Business_Unit_Requesting__c ) == &apos;Other&apos; &amp;&amp; ISBLANK( Other_Business_Unit_Requesting__c )),NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorMessage>Please Enter Other Business Unit Requesting</errorMessage>
+</ValidationRule>

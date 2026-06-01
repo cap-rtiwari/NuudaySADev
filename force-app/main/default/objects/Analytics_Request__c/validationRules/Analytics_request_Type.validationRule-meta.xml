@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Analytics_request_Type</fullName>
+    <active>true</active>
+    <description>Divya-04/25/17
+Rule will fire if we select Analytics request Type pick list other than &apos;other&apos; and also entering other Analytics request Type field.</description>
+    <errorConditionFormula>AND((TEXT( Analytics_Request_Type__c ) != &apos;Other&apos; &amp;&amp; NOT( ISBLANK( Other_Analytics_Request_Type__c ))),NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorMessage>Don&apos;t type a value in &quot;Other Analytics request Type&quot; when &quot;Analytics Request Type&quot; is already filled.</errorMessage>
+</ValidationRule>

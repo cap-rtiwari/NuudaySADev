@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Billing_Account__c</fullName>
+    <description>Formula field to display the BAN Id of the associated Billing Account to Opportunity and link to redirect it to the Billing Account record.</description>
+    <externalId>false</externalId>
+    <formula>IF(Billing_Account_Lookup__c  &lt;&gt; null, HYPERLINK(&apos;/&apos;+Billing_Account_Lookup__r.Id, Billing_Account_Lookup__r.BAN_id__c , &apos;_blank&apos;),&apos;&apos;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Billing Account</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

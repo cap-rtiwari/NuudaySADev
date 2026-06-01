@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>ExternalId</columns>
+    <columns>Kunde_nr__c</columns>
+    <columns>Periode__c</columns>
+    <columns>ProductCategory__c</columns>
+    <columns>SecondLevel__c</columns>
+    <columns>ThirdLevel__c</columns>
+    <columns>Toplevel__c</columns>
+    <columns>Afgang_Ekstern__c</columns>
+    <columns>Afgang_Intern__c</columns>
+    <columns>antal__c</columns>
+    <columns>DaughterKisnumber__c</columns>
+    <columns>FourthLevel__c</columns>
+    <columns>Taeller__c</columns>
+    <columns>Tilgang_Ekstern__c</columns>
+    <columns>Tilgang_Intern__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

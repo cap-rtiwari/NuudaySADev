@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Business_Unit_Requesting__c</fullName>
+    <label>Business Unit Requesting</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Business Solutions General</fullName>
+                <default>false</default>
+                <label>Business Solutions General</label>
+            </value>
+            <value>
+                <fullName>Business Solutions BC</fullName>
+                <default>false</default>
+                <label>Business Solutions BC</label>
+            </value>
+            <value>
+                <fullName>Business Solutions A+</fullName>
+                <default>false</default>
+                <label>Business Solutions A+</label>
+            </value>
+            <value>
+                <fullName>Business Solutions EA</fullName>
+                <default>false</default>
+                <label>Business Solutions EA</label>
+            </value>
+            <value>
+                <fullName>Business Solutions Partner Sales</fullName>
+                <default>false</default>
+                <label>Business Solutions Partner Sales</label>
+            </value>
+            <value>
+                <fullName>Product &amp; Marketing General</fullName>
+                <default>false</default>
+                <label>Product &amp; Marketing General</label>
+            </value>
+            <value>
+                <fullName>OCMA – Analytics Team</fullName>
+                <default>false</default>
+                <label>OCMA – Analytics Team</label>
+            </value>
+            <value>
+                <fullName>OCMA – Campaign Team</fullName>
+                <default>false</default>
+                <label>OCMA – Campaign Team</label>
+            </value>
+            <value>
+                <fullName>OCMA – Digital Systems Team</fullName>
+                <default>false</default>
+                <label>OCMA – Digital Systems Team</label>
+            </value>
+            <value>
+                <fullName>Product Management</fullName>
+                <default>false</default>
+                <label>Product Management</label>
+            </value>
+            <value>
+                <fullName>Marketing</fullName>
+                <default>false</default>
+                <label>Marketing</label>
+            </value>
+            <value>
+                <fullName>Enterprise</fullName>
+                <default>false</default>
+                <label>Enterprise</label>
+            </value>
+            <value>
+                <fullName>Operations</fullName>
+                <default>false</default>
+                <label>Operations</label>
+            </value>
+            <value>
+                <fullName>Customer Service</fullName>
+                <default>false</default>
+                <label>Customer Service</label>
+            </value>
+            <value>
+                <fullName>Finance</fullName>
+                <default>false</default>
+                <label>Finance</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

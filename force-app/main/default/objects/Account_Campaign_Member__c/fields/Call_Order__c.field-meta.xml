@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Call_Order__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF (ISPICKVAL(Priority__c,&quot;Medium&quot;),&quot;3. Mellem&quot;,
+IF (ISPICKVAL(Priority__c,&quot;High&quot;),&quot;2. Høj&quot;,
+IF (ISPICKVAL(Priority__c,&quot;Urgent&quot;),&quot;1. Haster&quot;, &quot;&quot;))) 
+&amp; &quot; &quot;&amp;
+IF(NOT(ISBLANK(RescheduledTime__c)),
+MID(TEXT(RescheduledTime__c + $Setup.GlobalConfig__c.Time_Offset__c/24), 0, 4) 
++&quot;-&quot;+
+MID(TEXT(RescheduledTime__c + $Setup.GlobalConfig__c.Time_Offset__c/24), 6, 2) 
++&quot;-&quot;+
+MID(TEXT(RescheduledTime__c), 9, 2) +&quot; &quot;+ 
+MID(TEXT(RescheduledTime__c + $Setup.GlobalConfig__c.Time_Offset__c/24), 12, 5) ,&quot;&quot;)</formula>
+    <label>Call Order</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Populate_Anonymization_Date__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether the APEX class should calculate a GDPR Anonymize Date for this object. True means it should whereas False means it shouldn&apos;t.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Indicates whether the APEX class should calculate a GDPR Anonymize Date for this object.</inlineHelpText>
+    <label>Populate Anonymization Date</label>
+    <type>Checkbox</type>
+</CustomField>

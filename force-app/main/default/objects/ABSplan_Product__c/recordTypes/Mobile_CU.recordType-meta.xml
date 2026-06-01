@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mobile_CU</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
+    <label>Mobile CU</label>
+    <picklistValues>
+        <picklist>Account_Type_Segment__c</picklist>
+        <values>
+            <fullName>BUS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KEY</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Alternative_speed__c</picklist>
+        <values>
+            <fullName>Alternative product</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>High possible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>None selected</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Arbitrary_Soc__c</picklist>
+        <values>
+            <fullName>AAMBBP120</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AAMBBP180</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AAMBBP210</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AAMBBP240</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AAMBBP300</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AAMBBPPRO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>AAMBBPPRO5</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Bill_Type__c</picklist>
+        <values>
+            <fullName>Costcenter Bill</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single Bill</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Billing_Type_NABS__c</picklist>
+        <values>
+            <fullName>Enkel Duplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Enkel Simplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Samle Duplex m split</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Samle Duplex u split</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Samle Enkeltregning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Samle Simplex m split</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Samle Simplex u split</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Billing_method_NABS__c</picklist>
+        <values>
+            <fullName>Baseline</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Erhvervsaftaler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indkøbsaftaler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ingen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Split Bill</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Billing_method__c</picklist>
+        <values>
+            <fullName>EDI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OIO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PDF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Papir</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Blackberry_Soc__c</picklist>
+        <values>
+            <fullName>GBBIS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GBBPROF</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GBBPROF5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GBBPROFDM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GBBPROFL</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Blocking_mobile_services__c</picklist>
+        <values>
+            <fullName>Blocking calls to 900 category 6 numbers%2C collections and donations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Blocking calls to 900 category 909 numbers%3A 909xxxxx</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Blocking calls to 900 numbers Category 1%3A 9013xxxx%2C 9014xxxx%2C 9017xxxx%2C</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Blocking of roaming data warning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Blocking of roaming price info sms</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CU_Mobil_Blocking__c</picklist>
+        <values>
+            <fullName>Internet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Location %28MCS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MBETALING - Mobile payment %28MCS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMS %28MCS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobiledata roaming</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Roaming</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Send SMS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Taksering %28MCS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WAP</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Contract_Type__c</picklist>
+        <values>
+            <fullName>ESKI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ESKI %28Ø%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ingen</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kontrakt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI %28Å%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI %28Æ%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI 50%2E48 2022 Hjemmearbejdspladser</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI 50%2E48 2022 Telefoni</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI after 1%2F2 - 2012</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI before 1%2F2-2012</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI best effort</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI_before_Best_effort</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Discount_Scale_mobil__c</picklist>
+        <values>
+            <fullName>Ingen Rabat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prisaftale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rabat</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Discount_add_on_2__c</picklist>
+        <values>
+            <fullName>Prisaftale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rabat</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Discount_add_on_3__c</picklist>
+        <values>
+            <fullName>Ingen Rabat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prisaftale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rabat</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Discount_add_on_4__c</picklist>
+        <values>
+            <fullName>Ingen Rabat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prisaftale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rabat</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Discount_add_on_5__c</picklist>
+        <values>
+            <fullName>Ingen Rabat</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prisaftale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rabat</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Employee_Product__c</picklist>
+        <values>
+            <fullName>HAP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VOP</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Firewall_Configuration__c</picklist>
+        <values>
+            <fullName>Firewall Configuration 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Firewall Configuration 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Firewall Configuration 3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Firewall Configuration 4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open GUI</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Installation_form__c</picklist>
+        <values>
+            <fullName>Godt i gang</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gør det selv</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Remote tekniker</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Installationform__c</picklist>
+        <values>
+            <fullName>Kunden opsætter selv</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Remote Setup</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Remote opsætning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Selected by the customer for each order</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Setup by the customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Tekniker</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vælges af kunde pr%2E bestilling</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MCS_Blocking__c</picklist>
+        <values>
+            <fullName>Content billing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Location</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile payment</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Portfilter__c</picklist>
+        <values>
+            <fullName>Active portfilter</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>No portfilter</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Router_profile__c</picklist>
+        <values>
+            <fullName>Open GUI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Router Profil 1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Router Profil 2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Router Profil 3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Router Profil 4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Router Profil 5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Router Profil 6</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Router Profil 7</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Router Profil 8</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Router Profil 9</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Saldomax_Bel_b__c</picklist>
+        <values>
+            <fullName>1000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>10000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>150</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1500</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>15000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>250</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>30000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>50</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>500</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>75</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>750</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Scale_agreement_IPSA__c</picklist>
+        <values>
+            <fullName>1 årig</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2 årig</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3 årig</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ingen IPSA</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Scale_mobile_type__c</picklist>
+        <values>
+            <fullName>Scale Enterprise</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale SKI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale Standard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC One</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Scale_type__c</picklist>
+        <values>
+            <fullName>Scale 2%2E0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale Enterprice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale SKI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale Standard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC ONE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Omstilling</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Secure_APN_Access__c</picklist>
+        <values>
+            <fullName>Internet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MMS</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_agreement__c</picklist>
+        <values>
+            <fullName>00-24</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8-16</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8-19</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8-20</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>8-22</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Subscription_Type__c</picklist>
+        <values>
+            <fullName>ESKI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI 02%2E08 Kampagne</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI 50%2E48</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI 50%2E48 Stat og Beredskab</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMUL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhverv Works</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Omstillings Pakker</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type__c</picklist>
+        <values>
+            <fullName>Scale Enterprise</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale SKI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale Standard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC One</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_mobile__c</picklist>
+        <values>
+            <fullName>ESKI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SCALE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI 02%2E08 kampagne</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI 50%2E48</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI 50%2E48 Stat og beredskab</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SMUL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale 2%2E0</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale Enterprise</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale SKI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scale Standard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhverv Works</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC ONE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Omstilingspakker</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Omstilling</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

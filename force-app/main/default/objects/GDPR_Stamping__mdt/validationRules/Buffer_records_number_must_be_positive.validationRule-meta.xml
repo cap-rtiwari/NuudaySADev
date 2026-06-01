@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Buffer_records_number_must_be_positive</fullName>
+    <active>true</active>
+    <errorConditionFormula>No_of_Buffer_Table_records_to_Process__c &lt;= 0</errorConditionFormula>
+    <errorDisplayField>No_of_Buffer_Table_records_to_Process__c</errorDisplayField>
+    <errorMessage>Number of Buffer Records to be processed should be greater than zero (or can be left blank)</errorMessage>
+</ValidationRule>

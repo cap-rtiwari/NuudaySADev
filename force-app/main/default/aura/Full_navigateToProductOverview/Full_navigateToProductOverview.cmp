@@ -1,0 +1,23 @@
+<!--
+  @File Name          : Full_navigateToProductOverview
+  @Description        : Navigation from custom related list to product overview
+  @Author             : Srinath
+  @Group              : Sales Fulfillment
+  @Last Modified By   : ChangeMeIn@UserSettingsUnder.SFDoc
+  @Last Modified On   : 16.12.2019 11.53.44
+  @Modification Log   : 
+  Ver       Date            Author      		    Modification
+  1.0    16.12.2019   ChangeMeIn@UserSettingsUnder.SFDoc     Initial Version
+-->
+
+<aura:component  implements="force:lightningQuickActionWithoutHeader,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global">
+       
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/> 
+    <div >
+        <div class="slds-spinner--brand slds-spinner slds-spinner--small" role="alert">
+            <span class="slds-assistive-text">Loading...</span>
+            <div class="slds-spinner__dot-a"></div>
+            <div class="slds-spinner__dot-b"></div>
+        </div>
+    </div>
+</aura:component>

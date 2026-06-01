@@ -1,0 +1,4 @@
+<design:component >
+    <design:attribute name="hierarchy" label="hierarchy" description="Hierarchy field of the account" />
+    <design:attribute name="kisNumber" label="kisNumber" description="kisNumber field of the account" />
+</design:component>

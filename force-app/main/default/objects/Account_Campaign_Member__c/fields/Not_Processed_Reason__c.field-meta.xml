@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Not_Processed_Reason__c</fullName>
+    <label>Not able to process reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Cannot reach customer</fullName>
+                <default>false</default>
+                <label>Cannot reach customer</label>
+            </value>
+            <value>
+                <fullName>The company is under liquidation / bankruptcy</fullName>
+                <default>false</default>
+                <label>The company is under liquidation / bankruptcy</label>
+            </value>
+            <value>
+                <fullName>Contract cannot be / is already renegotiated</fullName>
+                <default>false</default>
+                <label>Contract cannot be / is already renegotiated</label>
+            </value>
+            <value>
+                <fullName>In dialog with another TDC employee</fullName>
+                <default>false</default>
+                <label>In dialog with another TDC employee</label>
+            </value>
+            <value>
+                <fullName>Fiber info on ACM is not correct​</fullName>
+                <default>false</default>
+                <label>Fiber info on ACM is not correct​</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Already have a fiber installed</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Already have a fiber installed</label>
+            </value>
+            <value>
+                <fullName>Customer is renegotiated - missing contract is now uploaded</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Customer is renegotiated - missing contract is now uploaded</label>
+            </value>
+            <value>
+                <fullName>Do not have time to process in this round</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Do not have time to process in this round</label>
+            </value>
+            <value>
+                <fullName>Error in data extraction</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Error in data extraction</label>
+            </value>
+            <value>
+                <fullName>Existing Fiber</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Existing Fiber</label>
+            </value>
+            <value>
+                <fullName>In house error</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>In house error</label>
+            </value>
+            <value>
+                <fullName>Old contract forgotten to be taken down</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Old contract forgotten to be taken down</label>
+            </value>
+            <value>
+                <fullName>Segmentation Error</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Segmentation Error</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

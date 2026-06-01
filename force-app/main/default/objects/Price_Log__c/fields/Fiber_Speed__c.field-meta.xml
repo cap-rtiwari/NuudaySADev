@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fiber_Speed__c</fullName>
+    <inlineHelpText>Subscription Type</inlineHelpText>
+    <label>Fiber Speed</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Average</fullName>
+                <default>false</default>
+                <label>Average</label>
+            </value>
+            <value>
+                <fullName>1-25 Mbit</fullName>
+                <default>false</default>
+                <label>1-25 Mbit</label>
+            </value>
+            <value>
+                <fullName>26-50 Mbit</fullName>
+                <default>false</default>
+                <label>26-50 Mbit</label>
+            </value>
+            <value>
+                <fullName>51-75 Mbit</fullName>
+                <default>false</default>
+                <label>51-75 Mbit</label>
+            </value>
+            <value>
+                <fullName>76-100 Mbit</fullName>
+                <default>false</default>
+                <label>76-100 Mbit</label>
+            </value>
+            <value>
+                <fullName>101-200 Mbit</fullName>
+                <default>false</default>
+                <label>101-200 Mbit</label>
+            </value>
+            <value>
+                <fullName>201-300 Mbit</fullName>
+                <default>false</default>
+                <label>201-300 Mbit</label>
+            </value>
+            <value>
+                <fullName>301-400 Mbit</fullName>
+                <default>false</default>
+                <label>301-400 Mbit</label>
+            </value>
+            <value>
+                <fullName>401-500 Mbit</fullName>
+                <default>false</default>
+                <label>401-500 Mbit</label>
+            </value>
+            <value>
+                <fullName>501-600 Mbit</fullName>
+                <default>false</default>
+                <label>501-600 Mbit</label>
+            </value>
+            <value>
+                <fullName>601-700 Mbit</fullName>
+                <default>false</default>
+                <label>601-700 Mbit</label>
+            </value>
+            <value>
+                <fullName>701-800 Mbit</fullName>
+                <default>false</default>
+                <label>701-800 Mbit</label>
+            </value>
+            <value>
+                <fullName>801-900 Mbit</fullName>
+                <default>false</default>
+                <label>801-900 Mbit</label>
+            </value>
+            <value>
+                <fullName>901-1000 Mbit</fullName>
+                <default>false</default>
+                <label>901-1000 Mbit</label>
+            </value>
+            <value>
+                <fullName>1001-2000 Mbit</fullName>
+                <default>false</default>
+                <label>1001-2000 Mbit</label>
+            </value>
+            <value>
+                <fullName>2001-3000 Mbit</fullName>
+                <default>false</default>
+                <label>2001-3000 Mbit</label>
+            </value>
+            <value>
+                <fullName>3001-4000 Mbit</fullName>
+                <default>false</default>
+                <label>3001-4000 Mbit</label>
+            </value>
+            <value>
+                <fullName>4001-5000 Mbit</fullName>
+                <default>false</default>
+                <label>4001-5000 Mbit</label>
+            </value>
+            <value>
+                <fullName>5001-6000 Mbit</fullName>
+                <default>false</default>
+                <label>5001-6000 Mbit</label>
+            </value>
+            <value>
+                <fullName>6001-7000 Mbit</fullName>
+                <default>false</default>
+                <label>6001-7000 Mbit</label>
+            </value>
+            <value>
+                <fullName>7001-8000 Mbit</fullName>
+                <default>false</default>
+                <label>7001-8000 Mbit</label>
+            </value>
+            <value>
+                <fullName>8001-9000 Mbit</fullName>
+                <default>false</default>
+                <label>8001-9000 Mbit</label>
+            </value>
+            <value>
+                <fullName>9001-10.000 Mbit</fullName>
+                <default>false</default>
+                <label>9001-10.000 Mbit</label>
+            </value>
+            <value>
+                <fullName>25-50 Mbit</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>25-50 Mbit</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

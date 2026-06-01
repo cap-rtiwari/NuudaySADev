@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Discount_add_on_2__c</fullName>
+    <label>Discount (add on 2)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Rabat</fullName>
+                <default>false</default>
+                <label>Rabat</label>
+            </value>
+            <value>
+                <fullName>Prisaftale</fullName>
+                <default>false</default>
+                <label>Prisaftale</label>
+            </value>
+            <value>
+                <fullName>Ingen Rabat</fullName>
+                <default>false</default>
+                <label>Ingen Rabat</label>
+            </value>
+            <value>
+                <fullName>Ingen rabataftale</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Ingen rabataftale</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

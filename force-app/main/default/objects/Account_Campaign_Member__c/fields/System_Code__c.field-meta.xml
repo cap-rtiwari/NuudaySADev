@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>System_Code__c</fullName>
+    <description>Defines System - POM or Actimizer
+30th September: keep in background: important this is the one that is triggering the different etl jobs/flows</description>
+    <label>System Code</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>POM</fullName>
+                <default>false</default>
+                <label>POM</label>
+            </value>
+            <value>
+                <fullName>SF_LV</fullName>
+                <default>false</default>
+                <label>SF_LV</label>
+            </value>
+            <value>
+                <fullName>SF_OPPORTUNITY</fullName>
+                <default>false</default>
+                <label>SF_OPPORTUNITY</label>
+            </value>
+            <value>
+                <fullName>SF_DM</fullName>
+                <default>false</default>
+                <label>SF_DM</label>
+            </value>
+            <value>
+                <fullName>SF_EM</fullName>
+                <default>false</default>
+                <label>SF_EM</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

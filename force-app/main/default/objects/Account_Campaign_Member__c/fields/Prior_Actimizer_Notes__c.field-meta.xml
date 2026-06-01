@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prior_Actimizer_Notes__c</fullName>
+    <description>Prior Actimizer Notes
+30th September: Standard notes can be utilized. Remove mapping from Unica. This can be deleted later.
+
+Shravan-11/28/2019- As per Mette Park, this field will be deleted later.</description>
+    <label>Prior Actimizer Notes</label>
+    <length>131072</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>10</visibleLines>
+</CustomField>

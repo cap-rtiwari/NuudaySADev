@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Yes_Under_50_Cards__c</fullName>
+    <description>https://jira.tdc.dk/browse/SFT-6506</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Yes Under 50 Cards</label>
+    <required>false</required>
+    <type>TextArea</type>
+</CustomField>

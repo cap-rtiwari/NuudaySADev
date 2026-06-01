@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Static_Child_Objects_to_Consider__c</fullName>
+    <description>This field holds the objects and the lookup field from that object to consider for the calculation of the current record.
+Should any record of this &apos;child&apos; object exist then this record is stopped from being deleted</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>This field holds the objects,the lookup field and optional filters from that object to consider for the calculation of the current record. Third field can be added which will be used for filtering the record with fourth entry being the filter value. 
+CommaDeliminated for several objects to impact parent
+For Example:
+ContractContactRole:ContactId:Role:GDPR Contact,AccountContactRole:ContactId</inlineHelpText>
+    <label>Static Child Objects to Consider</label>
+    <length>32768</length>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

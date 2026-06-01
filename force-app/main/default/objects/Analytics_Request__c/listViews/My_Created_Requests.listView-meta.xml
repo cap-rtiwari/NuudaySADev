@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>My_Created_Requests</fullName>
+    <columns>NAME</columns>
+    <columns>Request_Title__c</columns>
+    <columns>Description__c</columns>
+    <columns>Urgency_of_Request__c</columns>
+    <columns>Status__c</columns>
+    <columns>Analytics_Request_Type__c</columns>
+    <columns>Business_Unit_Requesting__c</columns>
+    <columns>Business_Benefit__c</columns>
+    <columns>Deadline__c</columns>
+    <columns>Analytics_Related_Request__c</columns>
+    <columns>Other_Analytics_Request_Type__c</columns>
+    <columns>Other_Business_Unit_Requesting__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>List_View_User_Created__c</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </filters>
+    <label>My Created Requests</label>
+    <language>en_US</language>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

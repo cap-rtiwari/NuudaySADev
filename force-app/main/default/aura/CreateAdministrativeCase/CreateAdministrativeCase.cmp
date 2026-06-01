@@ -1,0 +1,19 @@
+<!--
+ /* Author: Nicky Torstensson
+  * Date: 02-10-2019
+  * Description: This component will be used on the account campaign member Tele Sales page layout to create a related case of record type Order Request
+  */ -->
+<aura:component controller="CreateAdministrativeCaseController" implements="force:lightningQuickActionWithoutHeader,flexipage:availableForRecordHome,force:hasRecordId" access="global">
+    <aura:attribute name="orderRequestRecordTypeId" type="String" />
+    <aura:handler name="init" value="{!this}" action="{!c.init}" />
+    
+    <!-- The content below is only to get the account field on the acm record, such that it can be used in the case form displayed in the helper -->
+    <aura:attribute name="acmRecord" type="Object" description="A simplified view record object to be displayed"/>
+    <aura:attribute name="recordError" type="String" description="An error message bound to force:recordData"/>
+    <force:recordData aura:id="record"
+                      layoutType="FULL"
+                      recordId="{!v.recordId}"
+                      targetError="{!v.recordError}"
+                      targetFields="{!v.acmRecord}"
+                      mode="VIEW"/>
+</aura:component>

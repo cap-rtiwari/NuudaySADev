@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MB80_BTO_Etagekampagne_Fiberteam</fullName>
+    <booleanFilter>1 AND 2 AND 3 AND 4 AND 5 AND 6 AND 7</booleanFilter>
+    <columns>NAME</columns>
+    <columns>Account_name__c</columns>
+    <columns>KIS_Number__c</columns>
+    <columns>Lead_Expiry_Date__c</columns>
+    <columns>f_OwnerFullName__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Withdrawn__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>Lead_Expiry_Date__c</field>
+        <operation>greaterOrEqual</operation>
+        <value>TODAY</value>
+    </filters>
+    <filters>
+        <field>f_OwnerFullName__c</field>
+        <operation>contains</operation>
+        <value>Jitterbit</value>
+    </filters>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account_Campaign_Member__c.Tele_Sales</value>
+    </filters>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>New</value>
+    </filters>
+    <filters>
+        <field>Target_group__c</field>
+        <operation>notContain</operation>
+        <value>SMB</value>
+    </filters>
+    <filters>
+        <field>Account_Status__c</field>
+        <operation>equals</operation>
+        <value>AKTIV</value>
+    </filters>
+    <label>MB80 BTO, Etagekampagne - Fiberteam</label>
+</ListView>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Withdrawn__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether ACM should be withdrawn by Unica
+
+Release: Marketing Automation Drop 1
+Inidicates if an opportunity has been withdrawn from Unica
+30th September: Important field needed on that account - need to be more visible - it means do not touch/ call - infact deleted/inactive</description>
+    <label>Withdrawn</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

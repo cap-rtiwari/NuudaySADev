@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Consultant_Integrator_Order_Line</fullName>
+    <availability>online</availability>
+    <description>Request 92802: 
+Changed label from &apos;Integrator&apos; to &apos;NetDesign&apos;</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>New Consultants NetDesign Order Line</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <requireRowSelection>true</requireRowSelection>
+    <url>/a10/e?CF00N2400000JNv2c={!Integrator_Order_Form__c.Name}&amp;CF00N2400000JNv2c_lkid={!Integrator_Order_Form__c.Id}&amp;retURL=%2F{!Integrator_Order_Form__c.Id}&amp;RecordType=01224000000oPgu&amp;ent=01I24000001gxH5</url>
+</WebLink>

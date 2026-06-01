@@ -1,0 +1,7 @@
+<aura:component implements="force:lightningQuickAction,force:appHostable,lightning:isUrlAddressable">
+    <lightning:workspaceAPI aura:id="workspace"/>
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+
+    <c:full_BillingAccountLookup></c:full_BillingAccountLookup>
+    
+</aura:component>

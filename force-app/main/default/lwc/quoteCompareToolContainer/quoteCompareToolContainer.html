@@ -1,0 +1,55 @@
+<!--
+        * Author: Manas Kumar Behera
+		* Date: 01-10-2021
+		* Description: This componet will be used for comparing the same quote different discount and campaign attribute. 
+		* User Story :SFT-5523
+        *
+
+-->
+<template >
+	<div class="slds-page-header">
+		<div class="slds-page-header__row">
+			<div class="slds-media__figure">
+				<lightning-icon icon-name="custom:custom101" title="Campaigns" size="large"></lightning-icon>
+			</div>
+			<div class="slds-page-header__col-title">				
+				<nav role="navigation" aria-label="Breadcrumbs">
+					<ol class="slds-breadcrumb slds-list_horizontal slds-wrap">
+					  <li class="slds-breadcrumb__item">
+						<a href="#" onclick={navigateToRecordPage}>{quoteNumber}</a>
+					  </li>
+					  <li class="slds-breadcrumb__item">
+						<div class="slds-p-left_x-small">{label.mytitle}</div>
+					  </li>
+					</ol>
+				  </nav>
+				<div class="slds-media__body">
+					<div class="slds-page-header__name">
+						<div class="slds-page-header__name-title">
+							<h1>
+								<span class="slds-page-header__title slds-truncate" title="One+ Compare Campaigns">{label.mytitle}</span>
+							</h1>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+   <!--<div class="slds-box slds-theme_shade" title={quoteNumber}>  
+        <lightning-layout>
+            <lightning-layout-item flexibility="auto" padding="horizontal-medium">
+                <lightning-button label={quoteNumber} onclick={navigateToRecordPage}> </lightning-button> 
+            </lightning-layout-item>
+        </lightning-layout>
+    </div> -->
+	<div class="row">
+		<div class="column">
+			<c-quote-compare-default-tool record-id={recordId} ongroup={mygroupNumber}></c-quote-compare-default-tool>
+		</div>
+		<template for:each={noOfChildComponent} for:item="listVariable" >
+			<div class="column" key={listVariable}>
+				<c-quote-compare-tool record-id={recordId} group={groupNumber} ></c-quote-compare-tool>
+			</div>
+		</template>
+	</div>
+</template>

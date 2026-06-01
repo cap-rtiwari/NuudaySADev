@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_New_Call_Record_for_Inactive_Acc</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( 
+ISNEW(),
+NOT(( RecordType.Name = &apos;Direct Mail&apos;) || ( RecordType.Name = &apos;Email&apos;) || ( RecordType.Name = &apos;Telemarketing&apos;)),
+( Account__r.Inactive__c ||  Account__r.Status__c &lt;&gt; &apos;AKTIV&apos; ),
+BEGINS($Profile.Name, &apos;TDC:&apos;),
+NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorMessage>Call Records can only be created for active accounts</errorMessage>
+</ValidationRule>

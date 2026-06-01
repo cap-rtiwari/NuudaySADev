@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Credit_Limit_Approval</fullName>
+    <active>true</active>
+    <description>Request for approval of credit limit raise</description>
+    <label>Kreditgrænse godkendelse</label>
+    <picklistValues>
+        <picklist>Product_Group__c</picklist>
+        <values>
+            <fullName>Advanced</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alarmnet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Analyzers %28%22Sniffers%22%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Asset Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Backup</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Basic Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BasicPLUS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Beredskabsservice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Brugersupport</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Business Connections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CCaaS %28PureCloud%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Call Center Supervisor og Wallboard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Capacity Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Security - Cloud services Security %28CASB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Security - DDoS Prevention</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Security - DNS security</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cloud Security - Firewall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Concierge Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contact Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Controllers %28CPE%2C Cloud%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DDoS beskyttelse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Design Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EOS Service %28Best Effort%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Employee Concepts - Broadband</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Employee Concepts - Mobile</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fejlhåndtering mod 3%2E part</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flowmon%2FScanners</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Funktionsændringer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GDPR -Skype4Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GDPR-IoT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gateway and Perimeter - Firewall CPE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gateway and Perimeter - IDS%2FIPS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gateway and Perimeter - Remote Access</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gateway and Perimeter - Vulnerability scanning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Headset</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home Office Connections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IVR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Implementering af ny hosted løsning %28HCS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Implementering af ny on-prem UC løsning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Implementering af video infrastruktur</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indoor Mobile Coverage %28VIP sites%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Internettrafik-analyse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IoT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kapacitetsmåling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kontaktcenter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kontrol af nødstrøm</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Landline Telephony</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Load Balancers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>M2M%2FMobilIntelligens</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Microsoft integration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile Phones</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile Telephony</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Netværk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network Devices %28router%2C switches%2C access points%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network Services %28e%2Eg%2E DNS%2C applications%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Network%2FDatacentre</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Networks and infrastructure - SIEM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Networks and infrastructure - User Access Audit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Networks and infrastructure - User Access Control</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Networks and infrastructure - Vulnerability monitoring</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Opgraderinger%2C hosted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Opgraderinger%2C on-prem</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oppetid</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oppetid med bod</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Opsætning af møderum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Optisk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Overvågning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PC-Attendant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Patch Advisory</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Patch Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>People and Devices - Anti Malware</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>People and Devices - Client Forensics</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Performance Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Premium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Professional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proxies</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RTLS %28Location Services%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Redundans Test</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Registrering af video endepunkter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Restore Test</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security Solutions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security advisory services - Awareness Campaigns</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security advisory services - Awareness Workshop</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security advisory services - Risk Assessment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security advisory services - Security Assessment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security advisory services - War Games</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Server Virtualization</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Servers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Management</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service%2FOutsourcing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sikkerhedsovervågning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sikkerhedstest</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Skype4Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Speech Recognition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Storage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Systemservice</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Cloud Storage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhverv Mailfilter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhverv One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Scale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Secure Call Recording Pro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voice Recording</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WAN %28MPLS IP VPN%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WFO%2FWFM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WiFi Intelligence</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>YouSee Mail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zylinc</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status__c</picklist>
+        <values>
+            <fullName>New</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+</RecordType>

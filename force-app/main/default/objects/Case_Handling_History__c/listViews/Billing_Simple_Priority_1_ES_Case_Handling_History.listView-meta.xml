@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Billing_Simple_Priority_1_ES_Case_Handling_History</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Billing Simple Priority 1 - ES</label>
+    <queue>Billing_Simple_Priority_1_ES</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OP_Either_Of_Non_Std_PCs_Or_Amts_Filled</fullName>
+    <active>true</active>
+    <description>Release: Wave 2</description>
+    <errorConditionFormula>AND(
+	
+	RecordType.DeveloperName = &apos;Payment_Plan_Approval&apos;,
+	OR(
+		Agreement_Is_signed_Off_Percentage__c &lt;&gt; 0,
+		NOT(ISBLANK(Agreement_Is_signed_Off_Percentage__c)),
+		Customer_Design_Approved_By_Customer__c &lt;&gt; 0,
+		NOT(ISBLANK(Customer_Design_Approved_By_Customer__c)),
+		Equipment_Delivery__c &lt;&gt; 0,
+		NOT(ISBLANK(Equipment_Delivery__c)),
+		Operational_delivery_Percentage__c &lt;&gt; 0,
+		NOT(ISBLANK(Operational_delivery_Percentage__c)),
+		Customer_Approves_Delivery_percentage__c &lt;&gt; 0,
+		NOT(ISBLANK(Customer_Approves_Delivery_percentage__c)),
+		Non_Standard_Other_1__c &lt;&gt; 0,
+		NOT(ISBLANK(Non_Standard_Other_1__c))
+	),
+	OR(
+		DK_Agreement_Is_Signed_Off__c &lt;&gt; 0,
+		NOT(ISBLANK(DK_Agreement_Is_Signed_Off__c)),
+		Customer_Approved_Design_DKK__c &lt;&gt; 0,
+		NOT(ISBLANK(Customer_Approved_Design_DKK__c)),
+		DDK_Equipment_Delivery__c &lt;&gt; 0,
+		NOT(ISBLANK(DDK_Equipment_Delivery__c)),
+		DKK_Operational_delivery__c &lt;&gt; 0,
+		NOT(ISBLANK(DKK_Operational_delivery__c)),
+		DKK_Customer_Approves_Deliv__c &lt;&gt; 0,
+		NOT(ISBLANK(DKK_Customer_Approves_Deliv__c)),
+		Non_Standard_DKK_Other_1__c &lt;&gt; 0,
+		NOT(ISBLANK(Non_Standard_DKK_Other_1__c))
+		),NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorMessage>You can only enter either percentage or amount for Operator Payment Plan</errorMessage>
+</ValidationRule>

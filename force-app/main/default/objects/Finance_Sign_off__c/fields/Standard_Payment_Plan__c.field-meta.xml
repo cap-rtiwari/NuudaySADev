@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Standard_Payment_Plan__c</fullName>
+    <description>Release: Wave 2</description>
+    <formula>IF(
+	AND(
+		RecordType.DeveloperName = &apos;Payment_Plan_Approval&apos;,
+		!Non_Standard_Step_1__c,
+		!Non_Standard_Step_2__c,
+		OR(
+			AND(
+				BLANKVALUE(Agreement_Is_signed_Off_Percentage__c,0) &gt;= 0.1,
+				BLANKVALUE(Agreement_Is_signed_Off_Percentage__c,0) &lt;= 0.2,
+				BLANKVALUE(Customer_Design_Approved_By_Customer__c,0) &gt;= 0.1,
+				BLANKVALUE(Customer_Design_Approved_By_Customer__c,0) &lt;= 0.2,
+				BLANKVALUE(Equipment_Delivery__c,0) &gt;= 0.2,
+				BLANKVALUE(Equipment_Delivery__c,0) &lt;= 0.5,
+				BLANKVALUE(Operational_delivery_Percentage__c,0) &gt;= 0.3,
+				BLANKVALUE(Operational_delivery_Percentage__c,0) &lt;= 0.8,
+				BLANKVALUE(Customer_Approves_Delivery_percentage__c,0) &gt;= 0.1,
+				BLANKVALUE(Customer_Approves_Delivery_percentage__c,0) &lt;= 0.2
+			),
+			AND(	
+				BLANKVALUE(DK_Agreement_Is_Signed_Off__c,0)/Opportunity_Delivery_Amount__c &gt;= 0.1,
+				BLANKVALUE(DK_Agreement_Is_Signed_Off__c,0)/Opportunity_Delivery_Amount__c &lt;= 0.2,
+				BLANKVALUE(Customer_Approved_Design_DKK__c,0)/Opportunity_Delivery_Amount__c &gt;= 0.1,
+				BLANKVALUE(Customer_Approved_Design_DKK__c,0)/Opportunity_Delivery_Amount__c &lt;= 0.2,
+				BLANKVALUE(DDK_Equipment_Delivery__c,0)/Opportunity_Delivery_Amount__c &gt;= 0.2,
+				BLANKVALUE(DDK_Equipment_Delivery__c,0)/Opportunity_Delivery_Amount__c &lt;= 0.5,
+				BLANKVALUE(DKK_Operational_delivery__c,0)/Opportunity_Delivery_Amount__c &gt;= 0.3,
+				BLANKVALUE(DKK_Operational_delivery__c,0)/Opportunity_Delivery_Amount__c &lt;= 0.8,
+				BLANKVALUE(DKK_Customer_Approves_Deliv__c,0)/Opportunity_Delivery_Amount__c &gt;= 0.1,
+				BLANKVALUE(DKK_Customer_Approves_Deliv__c,0)/Opportunity_Delivery_Amount__c &lt;= 0.2
+			),
+			AND(
+				BLANKVALUE(Equipment_Percentage__c,0) &gt;= 0.2,
+				BLANKVALUE(Equipment_Percentage__c,0) &lt;= 0.5,
+				BLANKVALUE(Costumer_Approved_Design_Percentage__c,0) &gt;= 0.3,
+				BLANKVALUE(Costumer_Approved_Design_Percentage__c,0) &lt;= 0.8,
+				BLANKVALUE(Costumer_approved_delivery__c,0) &gt;= 0.3,
+				BLANKVALUE(Costumer_approved_delivery__c,0) &lt;= 0.8
+			),
+			AND(
+				BLANKVALUE(Equipment_DKK__c,0)/Opportunity_Delivery_Amount__c &gt;= 0.2,
+				BLANKVALUE(Equipment_DKK__c,0)/Opportunity_Delivery_Amount__c &lt;= 0.5,
+				BLANKVALUE(Costumer_Approved_Design_DKK__c,0)/Opportunity_Delivery_Amount__c &gt;= 0.3,
+				BLANKVALUE(Costumer_Approved_Design_DKK__c,0)/Opportunity_Delivery_Amount__c &lt;= 0.8,
+				BLANKVALUE(Costumer_approved_delivery_DKK__c,0)/Opportunity_Delivery_Amount__c &gt;= 0.3,
+				BLANKVALUE(Costumer_approved_delivery_DKK__c,0)/Opportunity_Delivery_Amount__c &lt;= 0.8
+			)
+		)
+	),
+	TRUE,
+	FALSE
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Standard Approval Request</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

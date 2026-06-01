@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WON_WonTo__c</fullName>
+    <label>WON_WonTo</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>3</fullName>
+                <default>false</default>
+                <label>3</label>
+            </value>
+            <value>
+                <fullName>Atea/Access</fullName>
+                <default>false</default>
+                <label>Atea/Access</label>
+            </value>
+            <value>
+                <fullName>Conscia</fullName>
+                <default>false</default>
+                <label>Conscia</label>
+            </value>
+            <value>
+                <fullName>KMD</fullName>
+                <default>false</default>
+                <label>KMD</label>
+            </value>
+            <value>
+                <fullName>Nianet</fullName>
+                <default>false</default>
+                <label>Nianet</label>
+            </value>
+            <value>
+                <fullName>Telenor</fullName>
+                <default>false</default>
+                <label>Telenor</label>
+            </value>
+            <value>
+                <fullName>Telia</fullName>
+                <default>false</default>
+                <label>Telia</label>
+            </value>
+            <value>
+                <fullName>Elselskab (angiv hvilket)</fullName>
+                <default>false</default>
+                <label>Elselskab (angiv hvilket)</label>
+            </value>
+            <value>
+                <fullName>Anden konkurrent (angiv hvilken)</fullName>
+                <default>false</default>
+                <label>Anden konkurrent (angiv hvilken)</label>
+            </value>
+            <value>
+                <fullName>Ingen konkurrenter afgav tilbud til kunden</fullName>
+                <default>false</default>
+                <label>Ingen konkurrenter afgav tilbud til kunden</label>
+            </value>
+            <value>
+                <fullName>Ved ikke</fullName>
+                <default>false</default>
+                <label>Ved ikke</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

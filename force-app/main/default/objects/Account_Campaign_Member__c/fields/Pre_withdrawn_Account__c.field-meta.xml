@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pre_withdrawn_Account__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Release Marketing Automation Drop 2
+Maintains the reference to the account related to the Account Campaign Member prior to a withdrawal. The field is empty until it is withdrawn</description>
+    <label>Pre-withdrawn Account</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Withdrawn Account Campaign Members (Pre-withdrawn Account)</relationshipLabel>
+    <relationshipName>Account_Campaign_Members</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

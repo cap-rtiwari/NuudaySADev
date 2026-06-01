@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Agreement_Is_signed_Off_Percentage__c</fullName>
+    <description>Release: Wave 2</description>
+    <inlineHelpText>Standard terms 10-20 % is auto-approved</inlineHelpText>
+    <label>Agreement Is Signed-Off %</label>
+    <precision>2</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

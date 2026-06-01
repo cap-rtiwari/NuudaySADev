@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Renegotiate_or_not__c</fullName>
+    <description>Release: Marketing Automation Drop 2.</description>
+    <label>Renegotiate or not?</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Genforhandles</fullName>
+                <default>false</default>
+                <label>Genforhandles</label>
+            </value>
+            <value>
+                <fullName>Ej genforhandles</fullName>
+                <default>false</default>
+                <label>Ej genforhandles</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

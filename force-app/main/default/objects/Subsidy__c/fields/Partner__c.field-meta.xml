@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Partner__c</fullName>
+    <description>Request#: SFT-142/143 
+CreatedBy: Shravan Kumar Rachapalli 
+Build Team: Agile Squad# 1 
+Purpose: This field stores the partner names for the subsidy request.</description>
+    <label>TDC Erhvervscenter Region</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>TDC Erhvervscenter Aalborg SV</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Aalborg SV</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Aarhus</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Aarhus</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Bagsværd</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Bagsværd</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Esbjerg</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Esbjerg</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Herning</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Herning</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Holbæk</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Holbæk</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Kolding</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Kolding</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Køge</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Køge</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Roskilde</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Roskilde</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Rødekro</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Rødekro</label>
+            </value>
+            <value>
+                <fullName>TDC Webshop</fullName>
+                <default>false</default>
+                <label>TDC Webshop</label>
+            </value>
+            <value>
+                <fullName>TDC Erhvervscenter Odense</fullName>
+                <default>false</default>
+                <label>TDC Erhvervscenter Odense</label>
+            </value>
+            <value>
+                <fullName>Team Jylland</fullName>
+                <default>false</default>
+                <label>Team Jylland</label>
+            </value>
+            <value>
+                <fullName>Team Fyn</fullName>
+                <default>false</default>
+                <label>Team Fyn</label>
+            </value>
+            <value>
+                <fullName>Team Sjælland og øerne</fullName>
+                <default>false</default>
+                <label>Team Sjælland og øerne</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

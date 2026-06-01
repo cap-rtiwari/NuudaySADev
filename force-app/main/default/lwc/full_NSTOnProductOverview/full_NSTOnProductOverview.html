@@ -1,0 +1,21 @@
+<template >
+    <div if:true={hasRecords}>
+        <div class="slds-align_left slds-text-heading_medium " > {label.Terms_Information} </div>
+        <div class="slds-box whiteBackground">
+            <!-- Header displaying the designer attribute v.headerText-->         
+            <div class="slds-page-header" role="banner"> 
+                <p>{label.Non_Standard_Terms}</p>
+            </div>
+
+            
+            <div style="max-height: 300px;" class="slds-p-horizontal_small">
+                <lightning-datatable
+                    key-field="id"
+                    data={NSTRecords}
+                    columns={NSTColumns}
+                    hide-checkbox-column="true" >
+                </lightning-datatable>
+            </div>          
+        </div>
+    </div>
+</template>

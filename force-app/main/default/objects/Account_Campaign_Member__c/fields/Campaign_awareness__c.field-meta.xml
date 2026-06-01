@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Campaign_awareness__c</fullName>
+    <description>This field is used to something that the opp/ACM owner should be aware off about the campaign - this will most offen be generic information so it should be on the Campaign /parent campaign and not on the ACM in the future</description>
+    <externalId>false</externalId>
+    <label>Campaign awareness</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

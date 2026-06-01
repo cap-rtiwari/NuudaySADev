@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Not_able_to_process_detailed_reason__c</fullName>
+    <label>Not able to process - detailed reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Not_Processed_Reason__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>Not_able_to_process_detailed_reason</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Contract cannot be / is already renegotiated</controllingFieldValue>
+            <valueName>Product is already terminated</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Contract cannot be / is already renegotiated</controllingFieldValue>
+            <valueName>Product is transferred to other CVR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Contract cannot be / is already renegotiated</controllingFieldValue>
+            <valueName>Missing contract is now uploaded / Old contract is now terminated</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fiber info on ACM is not correct​</controllingFieldValue>
+            <valueName>Wrong info on address or zone</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fiber info on ACM is not correct​</controllingFieldValue>
+            <valueName>Existing fiber</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fiber info on ACM is not correct​</controllingFieldValue>
+            <valueName>No fiber validation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cannot reach customer</controllingFieldValue>
+            <valueName>No answer / voicemail</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cannot reach customer</controllingFieldValue>
+            <valueName>No contact or wrong number</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

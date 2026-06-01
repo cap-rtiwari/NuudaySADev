@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Create_GDPR_Audit_Log__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This checkbox will tell if the GDPR Audit log is to be created or not when a given record is deleted (or anonymized)</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Check this if GDPR Audit log should be created on record deletion ( or anonymization)</inlineHelpText>
+    <label>Create GDPR Audit Log</label>
+    <type>Checkbox</type>
+</CustomField>

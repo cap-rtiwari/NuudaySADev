@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MB70_BTO_2BB</fullName>
+    <columns>NAME</columns>
+    <columns>Account_name__c</columns>
+    <columns>Message_to_the_customer_1__c</columns>
+    <columns>Message_to_the_customer_2__c</columns>
+    <filterScope>Mine</filterScope>
+    <filters>
+        <field>NAME</field>
+        <operation>contains</operation>
+        <value>2BB</value>
+    </filters>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>New</value>
+    </filters>
+    <filters>
+        <field>Withdrawn__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account_Campaign_Member__c.Tele_Sales</value>
+    </filters>
+    <filters>
+        <field>Lead_Expiry_Date__c</field>
+        <operation>greaterOrEqual</operation>
+        <value>TODAY</value>
+    </filters>
+    <label>MB70 BTO, 2BB</label>
+</ListView>

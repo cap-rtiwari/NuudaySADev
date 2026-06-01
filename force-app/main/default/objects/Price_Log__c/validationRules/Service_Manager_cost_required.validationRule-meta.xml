@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Manager_cost_required</fullName>
+    <active>true</active>
+    <description>SFT-2076: &quot;Cost, if Yes to Service Manager&quot; is required if Service Manager included is Yes</description>
+    <errorConditionFormula>AND(NOT($Permission.Circumvent_Validation_rules ),
+ RecordType.DeveloperName =&apos;Access_Price_Log&apos;,
+ OR(
+   AND(ISPICKVAL(Service_Manager_Included__c ,&apos;Yes&apos;),
+     ISBLANK(Cost_if_Yes_to_Service_Manager__c)
+   ),
+   AND(ISPICKVAL(Service_Manager_Included__c ,&apos;No&apos;),
+     NOT(ISBLANK(Cost_if_Yes_to_Service_Manager__c))
+   )
+ )
+)</errorConditionFormula>
+    <errorDisplayField>Cost_if_Yes_to_Service_Manager__c</errorDisplayField>
+    <errorMessage>Cost is required if Service manager is included, and not otherwise</errorMessage>
+</ValidationRule>

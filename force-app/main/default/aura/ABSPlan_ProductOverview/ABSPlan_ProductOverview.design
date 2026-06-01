@@ -1,0 +1,5 @@
+<design:component>
+    <design:attribute name="headerText" label="Please provide the section title:" />
+    <design:attribute name="fieldsToDisplay" label="List of fields to display" />
+	
+</design:component>

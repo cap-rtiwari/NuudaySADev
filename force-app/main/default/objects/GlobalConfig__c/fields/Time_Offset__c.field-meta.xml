@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Time_Offset__c</fullName>
+    <description>Time offset from GMT time to the current timezone. For European time, it will be 2 when daylight saving is on, and 1 when it is not.</description>
+    <externalId>false</externalId>
+    <label>Time Offset</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

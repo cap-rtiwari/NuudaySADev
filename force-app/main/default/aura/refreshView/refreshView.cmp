@@ -1,0 +1,3 @@
+<aura:component implements="force:appHostable,flexipage:availableForAllPageTypes,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction,lightning:availableForFlowScreens">  
+    <aura:handler name="init" value="{!this}" action="{!c.refreshView}"/>    
+</aura:component>

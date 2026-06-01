@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Provide_Delivery_Address_information</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(Delivery_Address_Same_as_Billing__c =False, OR(ISBLANK( TEXT(Delivery_to_Solution_House__c))) ,OR( ISBLANK(Delivery_Address__c ) , ISBLANK( Delivery_City__c ), ISBLANK( Delivery_Country__c )  , ISBLANK( Delivery_Customer_Name__c ) , ISBLANK( Delivery_Postal_Code__c ) 
+),NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorDisplayField>Delivery_Address_Same_as_Billing__c</errorDisplayField>
+    <errorMessage>Please either provide Delivery Address Same as Billing or Delivery Address and 	
+Delivery City and Delivery Country and Delivery Customer Name and Delivery Postal Code</errorMessage>
+</ValidationRule>

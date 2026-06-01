@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Int_Success_Mut_Exclusive</fullName>
+    <active>true</active>
+    <description>No Interest Reason cannot be populated if Success Reason is populated and vice versa</description>
+    <errorConditionFormula>AND(
+
+NOT(
+ISBLANK(
+TEXT( NoInterestReason__c )
+)
+),
+
+ ISPICKVAL( Status__c , &apos;Interested&apos;) 
+,
+NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorMessage>Either of No Interest Reason or status as  Interested  be populated, not both</errorMessage>
+</ValidationRule>

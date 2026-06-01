@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employee_Concepts_Broadband__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>SFT-1820:Relate specific terms to actual product group selected</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Employee Concepts - Broadband</label>
+    <type>Checkbox</type>
+</CustomField>

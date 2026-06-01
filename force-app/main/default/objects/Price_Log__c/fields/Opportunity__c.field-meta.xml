@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opportunity__c</fullName>
+    <deleteConstraint>Cascade</deleteConstraint>
+    <description>SFT-2055: Link to opportunity</description>
+    <label>Opportunity</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>Price Log can only be created for non-standard opportunity</errorMessage>
+        <filterItems>
+            <field>Opportunity.WOW_Categorization__c</field>
+            <operation>equals</operation>
+            <value>Non-standard</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Opportunity</referenceTo>
+    <relationshipLabel>Price Log</relationshipLabel>
+    <relationshipName>Price_Log</relationshipName>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

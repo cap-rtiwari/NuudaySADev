@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Scale_Agreement_IPSA_Year_IPSA_UC</fullName>
+    <active>true</active>
+    <description>Scale Agreement (IPSA): If &quot;1 årig, 2 årig or 3 årig&quot; - Then IPSA Rate is required</description>
+    <errorConditionFormula>AND(RecordType.DeveloperName = &quot;Scale&quot;, 
+NOT($Permission.Circumvent_Validation_rules),
+OR(ISPICKVAL( Scale_agreement_IPSA__c , &quot;1 årig&quot;),
+ISPICKVAL( Scale_agreement_IPSA__c , &quot;2 årig&quot;),
+ISPICKVAL( Scale_agreement_IPSA__c , &quot;3 årig&quot;)),
+ISBLANK( Rate__c )
+
+
+
+)</errorConditionFormula>
+    <errorDisplayField>Rate__c</errorDisplayField>
+    <errorMessage>IPSA Rate is required if a year (1,2, or 3 årig) in Scale Agreement (IPSA) is selected</errorMessage>
+</ValidationRule>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_mobile__c</fullName>
+    <inlineHelpText>Provide type</inlineHelpText>
+    <label>Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SMUL</fullName>
+                <default>false</default>
+                <label>SMUL</label>
+            </value>
+            <value>
+                <fullName>SCALE</fullName>
+                <default>false</default>
+                <label>SCALE</label>
+            </value>
+            <value>
+                <fullName>TDC Omstilingspakker</fullName>
+                <default>false</default>
+                <label>TDC Omstilingspakker</label>
+            </value>
+            <value>
+                <fullName>TDC Erhverv Works</fullName>
+                <default>false</default>
+                <label>TDC Erhverv Works</label>
+            </value>
+            <value>
+                <fullName>SKI 50.48</fullName>
+                <default>false</default>
+                <label>SKI 50.48</label>
+            </value>
+            <value>
+                <fullName>SKI 50.48 Stat og beredskab</fullName>
+                <default>false</default>
+                <label>SKI 50.48 Stat og beredskab</label>
+            </value>
+            <value>
+                <fullName>ESKI</fullName>
+                <default>false</default>
+                <label>ESKI</label>
+            </value>
+            <value>
+                <fullName>SKI 02.08 kampagne</fullName>
+                <default>false</default>
+                <label>SKI 02.08 kampagne</label>
+            </value>
+            <value>
+                <fullName>Scale Standard</fullName>
+                <default>false</default>
+                <label>Scale Standard</label>
+            </value>
+            <value>
+                <fullName>Scale SKI</fullName>
+                <default>false</default>
+                <label>Scale SKI</label>
+            </value>
+            <value>
+                <fullName>Scale Enterprise</fullName>
+                <default>false</default>
+                <label>Scale Enterprise</label>
+            </value>
+            <value>
+                <fullName>TDC ONE</fullName>
+                <default>false</default>
+                <label>TDC ONE</label>
+            </value>
+            <value>
+                <fullName>Scale 2.0</fullName>
+                <default>false</default>
+                <label>Scale 2.0</label>
+            </value>
+            <value>
+                <fullName>TDC Omstilling</fullName>
+                <default>false</default>
+                <label>TDC Omstilling</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

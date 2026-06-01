@@ -1,0 +1,15 @@
+<!--
+- Author	:Robbert Dekker
+- Date		:19 July, 2019
+- Purpose	:Component will create button that can updates credit notes to stage processed despite record being locked.		 
+-->
+<aura:component controller ="ProcessCreditNote" implements="force:appHostable,flexipage:availableForAllPageTypes,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction,lightning:availableForFlowScreens">
+                
+    <c:LEXBase aura:id="lexbase" />
+
+    <div class="slds-p-bottom_x-large slds-p-top_x-small slds-p-right_large">
+                    <div class="slds-float_right" >
+                        <lightning:button variant="Brand" label="Afslut kreditering" onclick="{!c.doAction}" class="ProcessCreditNote" />
+                    </div>	            	
+                </div>	     
+</aura:component>

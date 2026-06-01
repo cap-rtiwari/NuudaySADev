@@ -1,0 +1,4 @@
+<aura:component implements="flexipage:availableForRecordHome" access="global">
+    <lightning:navigationItemAPI aura:id="navigationItemAPI"/>
+    <aura:handler name="init" value="{!this}" action="{!c.refreshNavigationItem}"/>
+</aura:component>

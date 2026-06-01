@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Voucher_Should_Accepts_only_ve_values</fullName>
+    <active>true</active>
+    <errorConditionFormula>If(AND(Voucher_price_per_Sim__c &gt; 0, RecordType.Name == &apos;Mobile Price Log&apos;),true,false)</errorConditionFormula>
+    <errorDisplayField>Voucher_price_per_Sim__c</errorDisplayField>
+    <errorMessage>The Voucher price should be 0 or negative value.</errorMessage>
+</ValidationRule>

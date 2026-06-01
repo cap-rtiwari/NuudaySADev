@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Andet_Noter_i_kommentar__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( INCLUDES( Contract_Type__c , &apos;Andet (Noter i kommentar)&apos;), 1, NULL)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Andet (Noter i kommentar)(type)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

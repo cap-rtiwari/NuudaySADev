@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>GDPR_Last_Touch_Date__c</fullName>
+    <description>This field holds the date of the last time the GDPR stamping mechanism has calculated a  deletion or anonymization date (where applicable).</description>
+    <label>GDPR Last Touch Date</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

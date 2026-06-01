@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Completed</fullName>
+    <columns>NAME</columns>
+    <columns>Object_Name__c</columns>
+    <columns>Operation_Type__c</columns>
+    <columns>Record_Id__c</columns>
+    <columns>Record_Id_18_digits__c</columns>
+    <columns>Status__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>LAST_UPDATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Closed</value>
+    </filters>
+    <label>Completed</label>
+</ListView>

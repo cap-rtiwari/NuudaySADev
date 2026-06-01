@@ -1,0 +1,76 @@
+<template>  
+      
+    <lightning-card title = {label.SearchBillingAccount} icon-name = "custom:custom24" >  
+
+        <template if:true = {errorMessageBoolean}>  
+            <div style="color: red;">
+            {errorMessage}
+            </div>
+        </template>
+      
+         <lightning-radio-group name="radioGroup"
+                          label={label.ChooseOption}
+                          options={selectOrRemoveBillingAccount}
+                          value={selectOrRemove}
+                          onchange={handleSelectRemove}
+                          type="button"></lightning-radio-group>
+
+        <template if:true = {showDatatable}>  
+        <div class = "slds-m-around_medium">  
+            <div style = 'width:250px;'>
+                <lightning-combobox
+                name="filter"
+                label={label.FilterBillingAccount}
+                value={value}
+                placeholder="Select Filter"
+                options={options}
+                onchange={handleFilterChange} >
+                </lightning-combobox> 
+            </div>
+  
+            <lightning-input type = "search" onchange = {handleKeyChange}
+                             class = "slds-m-bottom_small" label = {label.SearchBillingAccount}
+                             minlength="2" message-when-too-short="Your entry must be at least 2 characters." >  
+            </lightning-input> 
+              
+            <template if:true = {datatableVisible}>  
+                  
+                <div style="height: 300px;">  
+  
+                    <lightning-datatable key-field="Id"  
+                                         data={billingAccounts}  
+                                         columns={columns} 
+                                         max-row-selection="1"
+                                         onrowselection={getSelectedName}
+                                         selected-rows={selectedRows}>  
+                    </lightning-datatable>  
+  
+                </div>   
+               
+                <lightning-button variant="brand" label={label.Save} title="Save" onclick={handleSave} class="slds-m-left_x-small"></lightning-button>
+      
+            </template>  
+            <template if:true = {noResultsMessage}>  
+                <p>{label.NoResultsFound}</p>
+            </template>
+            
+
+
+        </div>  
+        </template><br/>
+        <template if:false={showDatatable}>
+            <template if:true = {removeOption}>  
+                <div>
+                    {label.BillingAccountBANId} <span style="font-weight: bold;" >{billingAccToBeRemoved}</span> {label.BillingAccountRemoved}<br/><br/>
+                    <lightning-button variant="brand" label={label.Remove} title="Remove" onclick={handleSave} class="slds-m-left_x-small"></lightning-button>
+                </div>
+            </template>
+            <template if:true = {noBillingAccount}> 
+                <div>
+                    {label.NoBillingAccountAssociated}
+                </div> 
+            </template>
+        </template>
+    </lightning-card>
+  
+</template>

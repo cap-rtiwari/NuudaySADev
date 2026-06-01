@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OP_Cust_order_spec_term_Related_Fields</fullName>
+    <active>true</active>
+    <description>Release: Wave 2</description>
+    <errorConditionFormula>AND(
+OR(
+	AND(
+		
+		RecordType.DeveloperName = &apos;Payment_Plan_Approval&apos;,
+		Non_Standard_Step_1__c,
+		ISBLANK(Non_Standard_Other_1__c),
+		ISBLANK(Non_Standard_DKK_Other_1__c)
+		
+	),
+	AND(
+		
+		RecordType.DeveloperName = &apos;Payment_Plan_Approval&apos;,
+		!Non_Standard_Step_1__c,
+		OR(
+			NOT(ISBLANK(Non_Standard_Other_1__c)),
+			NOT(ISBLANK(Non_Standard_DKK_Other_1__c))
+		)
+	)
+),NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorDisplayField>Non_Standard_Step_1__c</errorDisplayField>
+    <errorMessage>If you enter a customer or order specific term you need to enter either the percentage or the amount.</errorMessage>
+</ValidationRule>

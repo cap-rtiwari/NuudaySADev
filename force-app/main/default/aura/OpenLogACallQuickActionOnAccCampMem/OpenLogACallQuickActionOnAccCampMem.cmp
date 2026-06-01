@@ -1,0 +1,4 @@
+<aura:component implements="flexipage:availableForRecordHome" description="Auto Focusses the Log A Call Quick Action on Account Campaign Member Lightning App Page">
+    <lightning:quickActionAPI aura:id="quickActionAPI" />
+	<aura:handler name="init" value="{!this}" action="{!c.selectLogACallAcmAction}"/>
+</aura:component>

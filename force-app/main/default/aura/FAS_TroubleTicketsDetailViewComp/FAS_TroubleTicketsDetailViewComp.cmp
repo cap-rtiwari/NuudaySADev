@@ -1,0 +1,465 @@
+<!--
+- Author	:Srinath Vallab
+- Date		:14 August, 2017
+- Purpose	:Component will render details of the individual trouble tickets based on parameters sent to it			 
+-->
+<aura:component controller="FAS_DetailViewCtrl">
+    <aura:attribute name="fasId" type="string" />
+    <aura:attribute name="customerName" type="string" />
+    <aura:attribute name="requestType" type="string" />
+    <aura:attribute name="ttWrapper" type="FAS_DetailViewWrapper.FAS_TicketDetail" />
+    <aura:attribute name="Message" type="string" default=''/>
+    <aura:attribute name="IsSpinner" type="Boolean" default="true"/>
+    
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <!--<aura:handler event="aura:waiting" action="{!c.toggleSpinner}"/>
+    <aura:handler event="aura:doneWaiting" action="{!c.toggleSpinner}"/>-->
+    <aura:if isTrue="{!v.IsSpinner}">
+        <lightning:spinner variant="brand"  size="medium"/>
+    </aura:if>
+    
+    <aura:renderIf isTrue="{!(v.Message=='')}">
+        <aura:set attribute="else">
+            <div class="errorMessageClass slds-align_absolute-center"><ui:outputText value="{!v.Message}" /></div><!--value="{!$Label.c.FAS_Server_Down_Error_Message}"-->
+        </aura:set>	
+    <aura:iteration items="{!v.ttWrapper.FASO}" var="faso">
+        
+        <!-- PAGE HEADER -->
+        <div class="slds-page-header">
+            
+            <!-- LAYOUT GRID -->
+            <div class="slds-grid">
+                
+                <div class = "slds-media__figure">
+                    <lightning:icon iconName="standard:case" size="medium"/> 
+                </div>
+                <div class="slds-col slds-has-flexi-truncate">
+                    <!-- HEADING AREA -->
+                    
+                    <p class="slds-text-title--caps slds-line-height--reset">{!$Label.c.FAS_FASO}</p>
+                    <h1 class="slds-page-header__title slds-m-right--small slds-align-middle slds-truncate" title="FASO Details">{!v.customerName}</h1>
+                    
+                    <!-- / HEADING AREA -->
+                </div>
+                
+            </div>
+            <!-- / LAYOUT GRID -->
+            
+            <ul class="slds-grid slds-page-header__detail-row">
+                <li class="slds-page-header__detail-block">
+                    <p class="slds-text-title slds-truncate slds-m-bottom_xx-small" >{!$Label.c.FAS_FASO_Id}</p>
+                    <p class="slds-text-body_regular slds-truncate" >{!faso.FASOID}</p>
+                </li>
+                <li class="slds-page-header__detail-block">
+                    <p class="slds-text-title slds-truncate slds-m-bottom_xx-small" >{!$Label.c.FAS_Line_ID}</p>
+                    <p class="slds-text-body_regular slds-truncate" >{!faso.lid}</p>
+                </li>
+                <li class="slds-page-header__detail-block">
+                    <p class="slds-text-title slds-truncate slds-m-bottom_xx-small">{!$Label.c.FAS_Installation_Address}</p>
+                    <p class="slds-text-body_regular slds-truncate" >{!faso.Address}</p>
+                </li>
+            </ul>
+            
+            <!-- PAGE HEADER DETAIL ROW -->
+            <!-- / PAGE HEADER DETAIL ROW -->
+            
+        </div>
+        <!-- / PAGE HEADER -->
+         
+        
+        
+        <div aura:id="mainDiv" class="demo-only demo-only--sizing slds-grid slds-wrap" ><!--style="width:95em"-->
+            <div class="slds-size_1-of-2"> 
+                <div class="slds-text-align_left slds-m-around_x-small">
+                    <div class="slds-section slds-is-open">
+                        <h3 class="slds-section__title slds-theme_shade">
+                            <span class="slds-truncate slds-p-horizontal_small">{!$Label.c.FAS_Problem}</span>
+                        </h3>     
+                        <div aria-hidden="false" class="slds-cell-wrap">
+                            <table class="slds-table slds-table_bordered slds-table_cell-buffer slds-no-row-hover dt-responsive" >
+                                <tbody>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap" style="width:40%">
+                                            <div >{!$Label.c.FAS_Product}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Product_Help_Text}" side="left"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap" style="width:60%">
+                                            <div  >{!faso.Product}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap" style="width:40%">
+                                            <div class="slds-truncate ">{!$Label.c.FAS_Product_group}
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Product_Group_Help_Text}"  side="left"></c:HelpText>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        
+                                        <td class="slds-cell-wrap" style="width:60%">
+                                            <div  >{!faso.ProductGroup}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Line_ID}
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Line_Id_Help_Text}" side="left"></c:HelpText>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.lid}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_FASO_Id}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_FASO_Id_Help_Text}" side="left"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.FASOID}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Fault_Description}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Title_Help_Text}" side="left"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.FaultDescription}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Recieved_Code} &nbsp;
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Recieved_code_Help_Text}" side="left"></c:HelpText>
+                                                </div>
+                                                
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.Modtagekode}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Multifaso}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Multifaso_Help_Text}" side="left"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.DIFASOID}</div>
+                                        </td>
+                                    </tr>
+                                   <!-- <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Registred_by}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Registered_By_Help_Text}" side="left"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.RegisteredBy}</div>
+                                        </td>
+                                    </tr>-->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <div class="slds-section slds-is-open">
+                        <h3 class="slds-section__title slds-theme_shade">
+                            <span class="slds-truncate slds-p-horizontal_small" title="Status">{!$Label.c.FAS_Status}</span>
+                        </h3>
+                        <div aria-hidden="false" >
+                            <table class="slds-table slds-table_bordered slds-table_cell-buffer slds-no-row-hover">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap" style="width:40%">
+                                            <div >{!$Label.c.FAS_Main_Status}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Main_Status_Help_Text}" side="left"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap" style="width:60%">
+                                            <!--<div  >{!faso.FASOCondition}</div>-->
+                                            <div>  {!v.requestType}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Progress}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Progress_Help_Text}" side="left"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.FejlStatus}</div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slds-size_1-of-2">
+                <div class="slds-text-align_left slds-m-around_x-small">
+                    <div class="slds-section slds-is-open">
+                        <h3 class="slds-section__title slds-theme_shade">
+                            <span class="slds-truncate slds-p-horizontal_small" title="Customer information">{!$Label.c.FAS_Customer_information}</span>
+                        </h3>
+                        <div aria-hidden="false" >
+                            <table class="slds-table slds-table_bordered slds-table_cell-buffer slds-no-row-hover">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap" style="width:40%">
+                                            <div >{!$Label.c.FAS_Customer_name}</div>
+                                        </th>
+                                        <td class="slds-cell-wrap" style="width:60%">
+                                            <div  >{!v.customerName}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Installation_Address}</div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.Address}</div>
+                                        </td>
+                                    </tr>
+                                    <!--<tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Reported_by}
+                                                
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Reported_By_Help_Text}"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.RegisteredFor}</div>
+                                        </td>
+                                    </tr>-->
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Facility}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Facility_Help_Text}" side="right"></c:HelpText>
+                                                </div>
+                                                
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!v.ttWrapper.AnlaegNote.anlaeg}</div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    
+                    <div class="slds-section slds-is-open">
+                        <h3 class="slds-section__title slds-theme_shade">
+                            <span class="slds-truncate slds-p-horizontal_small" title="Time and SLA">{!$Label.c.FAS_Time_and_SLA}</span>
+                        </h3>
+                        <div aria-hidden="false" >
+                            <table class="slds-table slds-table_bordered slds-table_cell-buffer slds-no-row-hover">
+                                <tbody>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap" style="width:40%">
+                                            <div >{!$Label.c.FAS_Created}</div>
+                                        </th>
+                                        <td class="slds-cell-wrap" style="width:60%">
+                                            <div  >{!faso.OprettelsesTidpunkt}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Closed_Date}</div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.FaultCorrectionTime}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Remote_Time_Before}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Remote_Time_Before_Help_Text}" side="right"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.RemoteTime}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Onsite_Time_Before}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Onsite_Time_Before_Help_Text}" side="right"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.OnsiteTime}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Expected_Closed_date}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_Expected_Close_Date_Help_Text}" side="right"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.X_Work_Complete}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_Onsite_Booking_Date}
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_BookingDate_Help_Text}" side="right"></c:HelpText>
+                                                </div>
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.BookingDateTime}</div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="slds-cell-wrap">
+                                            <div >{!$Label.c.FAS_SLA_Name}
+                                                
+                                                
+                                                <div class ="slds-float_right"> 
+                                                    <c:HelpText content="{!$Label.c.FAS_SLA_Help_Text}" side="right"></c:HelpText>
+                                                </div>
+                                                
+                                            </div>
+                                        </th>
+                                        <td class="slds-cell-wrap">
+                                            <div  >{!faso.SLA_name}</div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slds-size_1-of-2" style="width:99.9%" ><!---->
+                <div class="slds-text-align_left slds-m-around_x-small">
+                    <div class="slds-section slds-is-open">
+                        <h3 class="slds-section__title slds-theme_shade">
+                            <span class="slds-truncate slds-p-horizontal_small">{!$Label.c.FAS_History}</span>
+                        </h3>
+                        <div aria-hidden="false" class="slds-cell-wrap">
+                            <aura:renderIf isTrue="{!faso.historywrapperlist.length!=0}">
+                                <table class="slds-table slds-table_bordered slds-table_cell-buffer slds-no-row-hover  dt-responsive" >
+                                    <thead>
+                                        <tr class="slds-text-title_caps">
+                                            <th scope="col" style="width:20%">
+                                                <div  >{!$Label.c.FAS_ChangeType}</div>
+                                            </th>
+                                            <th scope="col" style="width:20%">
+                                                <div  >{!$Label.c.FAS_TimeStamp}</div>
+                                            </th>
+                                            <!--<th scope="col" style="width:20%">
+                                                <div >{!$Label.c.FAS_User}</div>
+                                            </th>-->
+                                            <th scope="col" style="width:50%">
+                                                <div><div class ="slds-float_left">{!$Label.c.FAS_Comment}</div>
+											
+                         							<div class ="slds-float_left slds-cell-wrap"> <!--class ="slds-float_right slds-cell-wrap"-->
+                                                    	<c:HelpText content="{!$Label.c.FAS_Comment_Help_Text}" isComment="true" side="left"></c:HelpText>
+                                               	 	</div>
+                                                
+                                                </div>
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        
+                                        <aura:iteration items="{!faso.historywrapperlist}" var="historyItem">
+                                            <tr> 
+                                                <td class="slds-cell-wrap">
+                                                    <div >{!historyItem.changeType}</div>
+                                                </td>
+                                                <td class="slds-cell-wrap">
+                                                    <div >{!historyItem.timestamp}</div>
+                                                </td>
+                                                <!--<td class="slds-cell-wrap">
+                                                        <div >{!historyItem.user}</div>
+                                                    </td>-->
+                                                <td class="slds-cell-wrap">
+                                                    <div >
+                                                        <ui:outputTextArea value="{!historyItem.comments}"/></div>
+                                                </td>
+                                            </tr>
+                                        </aura:iteration>
+                                    </tbody>
+                                </table>
+                                <aura:set attribute="else">
+                                    <div class="slds-p-left_large">
+                                        <ui:outputText value="{!$Label.c.FAS_History_not_found}"/>
+                                    </div>
+                                    
+                                </aura:set>
+                            </aura:renderIf>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slds-size_1-of-2" style="width:0.1%" >
+            </div>
+        </div>
+    </aura:iteration>
+    </aura:renderIf>
+</aura:component>

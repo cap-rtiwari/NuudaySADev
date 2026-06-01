@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>Object_Name__c</columns>
+    <columns>Field_Retained_1__c</columns>
+    <columns>Field_Retained_2__c</columns>
+    <columns>Field_Retained_3__c</columns>
+    <columns>Field_Retained_4__c</columns>
+    <columns>OBJECT_ID</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Object_Name__c</field>
+        <operation>notEqual</operation>
+        <value>IBM_UBX__UBX_Email_Activity__c</value>
+    </filters>
+    <label>All</label>
+</ListView>

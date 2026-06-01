@@ -1,0 +1,19 @@
+<!-- c/comboBoxBaseEdit.html
+  @description       : represents to edit value for the combobox to be shown within the custom lightning table
+  @author            : rasmus.josefsen@accenture.com
+  @group             : 
+  @last modified on  : 24-04-2023
+  @last modified by  : rasmus.josefsen@accenture.com
+-->
+<template>
+    <lightning-combobox
+        name='picklist'
+        data-inputable='true'
+        label={typeAttributes.label}
+        value={editedValue}
+        placeholder={typeAttributes.placeholder}
+        options={typeAttributes.options}
+        variant='label-hidden'
+        dropdown-alignment='auto' >
+    </lightning-combobox>
+</template>

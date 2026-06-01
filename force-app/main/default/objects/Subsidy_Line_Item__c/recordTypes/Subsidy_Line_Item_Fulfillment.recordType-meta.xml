@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subsidy_Line_Item_Fulfillment</fullName>
+    <active>true</active>
+    <label>Subsidy Line Item Fulfillment</label>
+    <picklistValues>
+        <picklist>Subscription_Type__c</picklist>
+        <values>
+            <fullName>MOBIL BASIS 3GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MOBIL MINUT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MOBIL PREMIUM 100GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MOBIL PROFESSIONEL 30GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MOBIL STANDARD 10GB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MOBIL TALE</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

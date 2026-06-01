@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CampaignType__c</fullName>
+    <description>Specified the type of Actimizer Campaign (e.g. MØDEBOOk or GENFORHANDLING)</description>
+    <label>Campaign Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Renegotiation</fullName>
+                <default>false</default>
+                <label>Renegotiation</label>
+            </value>
+            <value>
+                <fullName>Meeting booking</fullName>
+                <default>false</default>
+                <label>Meeting booking</label>
+            </value>
+            <value>
+                <fullName>Other solutions sales cases</fullName>
+                <default>false</default>
+                <label>Other solutions sales cases</label>
+            </value>
+            <value>
+                <fullName>Trigger</fullName>
+                <default>false</default>
+                <label>Trigger</label>
+            </value>
+            <value>
+                <fullName>Boost</fullName>
+                <default>false</default>
+                <label>Boost</label>
+            </value>
+            <value>
+                <fullName>Winback</fullName>
+                <default>false</default>
+                <label>Winback</label>
+            </value>
+            <value>
+                <fullName>Special campaign</fullName>
+                <default>false</default>
+                <label>Special campaign</label>
+            </value>
+            <value>
+                <fullName>Onboarding</fullName>
+                <default>false</default>
+                <label>Onboarding</label>
+            </value>
+            <value>
+                <fullName>Fiber</fullName>
+                <default>false</default>
+                <label>Fiber</label>
+            </value>
+            <value>
+                <fullName>Competitor Contract</fullName>
+                <default>false</default>
+                <label>Competitor Contract</label>
+            </value>
+            <value>
+                <fullName>Health check</fullName>
+                <default>false</default>
+                <label>Health check</label>
+            </value>
+            <value>
+                <fullName>Sales</fullName>
+                <default>false</default>
+                <label>Sales</label>
+            </value>
+            <value>
+                <fullName>Manual</fullName>
+                <default>false</default>
+                <label>Manual</label>
+            </value>
+            <value>
+                <fullName>CleanUp</fullName>
+                <default>false</default>
+                <label>CleanUp</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

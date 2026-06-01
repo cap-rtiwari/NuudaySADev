@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_spaces_in_Dynamic_Objects_field</fullName>
+    <active>true</active>
+    <errorConditionFormula>REGEX(Dynamic_Objects__c,&quot;.*\\s+.*&quot;)</errorConditionFormula>
+    <errorDisplayField>Dynamic_Objects__c</errorDisplayField>
+    <errorMessage>It appears you have a space in the &apos;Dynamic Objects&apos; field. Please remove space before saving the record.</errorMessage>
+</ValidationRule>

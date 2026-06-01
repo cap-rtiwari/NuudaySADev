@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status_Cant_Be_Changed_Interested</fullName>
+    <active>true</active>
+    <description>Cannot change status for a record in status &quot;Interested&quot;</description>
+    <errorConditionFormula>AND(
+OR(ISPICKVAL(PRIORVALUE(Status__c),&quot;Interested&quot;)),
+ISCHANGED(Status__c),
+NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorMessage>Cannot change status for a record in status &quot;Interested&quot;</errorMessage>
+</ValidationRule>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subsidy_Status_changes_not_allowed</fullName>
+    <active>true</active>
+    <description>Sales user is not allowed to set the subsidy to these status manually.</description>
+    <errorConditionFormula>AND(NOT($Permission.Modify_All_Subsidies),OR($Profile.Name == &apos;TDC: Sales User&apos;,$Profile.Name == &apos;TDC: Standard User&apos;,$Profile.Name == &apos;TDC: Partner User&apos;),OR(AND(ISCHANGED(Status__c),AND(ISPICKVAL(Status__c,&apos;Pending Approval&apos;),ISPICKVAL(Status__c,&apos;Approved&apos;),ISPICKVAL(Status__c,&apos;Rejected&apos;))),AND(ISNEW(),NOT(ISPICKVAL(Status__c,&apos;New&apos;)))))</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>This status change on subsidy is not permitted.</errorMessage>
+</ValidationRule>

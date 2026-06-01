@@ -1,0 +1,62 @@
+<!--
+- Author	:Frederik Kastrup Nissen
+- Date		:31 January, 2018
+- Purpose	:Component will render customer orders in a DataTable default sorted by purchase date			 
+-->
+<aura:component controller="OnlineOrders_Ctrl" implements="force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,force:lightningQuickAction" access="global" >
+    <aura:attribute name="data" type="OnlineOrders_OnlineOrders[]"/>
+    <aura:attribute name="columns" type="List"/>
+    <aura:attribute name="hideCheckboxColumn" type="Boolean" default="true"/>
+    
+    <aura:attribute name="accountName" type="string" default=""/>
+    <aura:attribute name="sortedBy" type="String"/>
+    <aura:attribute name="sortedDirection" type="String"/>
+    <aura:attribute name="IsSpinner" type="Boolean" default="true"/>
+    <aura:attribute name="IsErrorMessage" type="Boolean" default="false"/>
+    <aura:attribute name="Message" type="String" default=""/>
+    <aura:handler name="init" value="{! this }" action="{! c.init }"/>
+    <aura:attribute name="accountRecordId" type="String" />
+    <aura:attribute name="CVR" type="string" default=""/>
+    
+    
+    <article class="slds-card slds-card_boundary forceRelatedListCardDesktop">
+        <div class="slds-card__header slds-grid">
+            <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                <div class="slds-media__figure">
+                    <span class="slds-icon_container slds-icon-standard-account" title="{!$Label.c.OnlineOrder_PageHeader}">
+                        <lightning:icon iconName="standard:business_hours" />
+                        <span class="slds-assistive-text">{!$Label.c.OnlineOrder_PageHeader}</span>
+                    </span>
+                </div>
+                <div class="slds-media__body slds-card__header-link ">
+                    <h2 class="slds-card__header-title">
+                        <p class="slds-text-title--caps slds-line-height--reset">{!v.accountName}</p>
+                        <span class="slds-text-heading--small slds-truncate slds-m-right--xx-small" title="{!$Label.c.OnlineOrder_PageHeader}" >{!$Label.c.OnlineOrder_PageHeader}</span>
+                        
+                    </h2>
+                </div>
+            </header>
+        </div>
+        
+        <!-- PAGE BODY -->
+        <!--Toggles between shown/hiding data table, spinner, or error message-->
+        <aura:if isTrue="{!v.IsSpinner}">
+            <lightning:spinner variant="brand" size="medium"/>
+            <aura:set attribute="else">
+                <aura:if isTrue="{!v.IsErrorMessage}">
+                    <div class="errorMessageClass slds-align_absolute-center"><ui:outputText value="{!v.Message}" /></div>
+                    <aura:set attribute="else">
+                        <lightning:datatable data="{!v.data}"
+                                             columns="{!v.columns}"
+                                             hideCheckboxColumn="true"
+                                             keyField="id"
+                                             onsort="{!c.updateColumnSorting}"
+                                             sortedBy="{!v.sortedBy}"
+                                             sortedDirection="{!v.sortedDirection}"
+                                             />
+                    </aura:set>
+                </aura:if>
+            </aura:set>
+        </aura:if> 
+    </article>
+</aura:component>

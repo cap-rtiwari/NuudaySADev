@@ -1,0 +1,121 @@
+<!--
+- Author	:Srinath Vallab
+- Date		:14 August, 2017
+- Purpose	:Component will render the open and closed trouble tickets based on parameters sent to it			 
+-->
+<aura:component controller="FAS_DataTableCtrl" implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome">    
+    <ltng:require scripts="/resource/FAS_download_min_JS"/>
+    <ltng:require scripts="/resource/FAS_Datatable_JS"  
+                  afterScriptsLoaded="{!c.init}"/>
+<!--styles="{!$Resource.Dynamic_DataTable_Resource + 'Dynamic_DataTable_Resource/css/datatables.min.css'}"-->    
+    <aura:attribute name="tabType" type="String" description="Either Open or Closed" required="true" default="Open"/>
+    <aura:attribute name="hierarchy" type="String" />
+    <aura:attribute name="kisNumber" type="String" />
+    <aura:attribute name="motherKisNumber" type="String" />
+    <aura:attribute name="lstFieldApi" type="string[]" />
+    <aura:attribute name="lstFieldLabel" type="string[]" />
+    <aura:attribute name="redirectURL" type="string" />
+    <aura:attribute name="ttWrapperList" type="FAS_TroubleTicketWrapper[]" />
+    <aura:attribute name="ttWrapperListWithHierarchy" type="FAS_TroubleTicketWrapper[]" />
+    <aura:attribute name="language" type="string" />
+    <aura:attribute name="Message" type="string" default=''/>
+    <aura:attribute name="recordId" type="string" default=''/>
+    <aura:attribute name="IsSpinner" type="Boolean" default="false"/>
+    
+    <!--<aura:handler event="aura:waiting" action="{!c.showSpinner}"/>
+    <aura:handler event="aura:doneWaiting" action="{!c.hideSpinner}"/>
+    -->
+    <aura:if isTrue="{!v.IsSpinner}">
+        <lightning:spinner variant="brand"  size="medium"/>
+    </aura:if>
+    <aura:If isTrue="{!(v.Message=='')}">
+        <aura:set attribute="else">
+            <div class="errorMessageClass slds-align_absolute-center"><ui:outputText value="{!v.Message}" /></div><!--value="{!$Label.c.FAS_Server_Down_Error_Message}"-->
+        </aura:set>
+
+        
+        <div class="demo-only demo-only--sizing slds-grid slds-wrap TTHeaderCls">
+
+        	<div class="slds-size_1-of-1 slds-small-size_1-of-1 slds-medium-size_1-of-3 slds-large-size_1-of-3" style="width:10em">
+                <div class="slds-form-element__icon slds-align-middle" onmouseover="{!c.toggleTitleOfExportButton}" onmouseout="{!c.toggleTitleOfExportButton}" >
+                    <button class="slds-button slds-button--icon" aria-describedby="help" >
+                        <button aura:id="exportButton" class="slds-hide exportBtnClass" onclick="{!c.downloadCsv}">
+                            {!$Label.c.FAS_Export_to_Excel}
+                        </button>
+                    </button>
+                    <div class=" slds-popover slds-is-absolute slds-popover--tooltip slds-nubbin_bottom-left toggleExportDisplay " role="tooltip" id="help"  aura:id="tooltip" style="top: -3.3em;width: 23em;left: 3em;">
+                        <div class="slds-popover__body slds-hyphenate" >{!$Label.c.FAS_Export_button_title}</div>
+                    </div>
+                </div>
+            </div>
+            <div class="slds-size_1-of-1 slds-small-size_1-of-1 slds-medium-size_1-of-3 slds-large-size_1-of-3" >
+                <lightning:input aura:id="checkboxToggle" name="toggle" type="toggle" checked="{!v.hierarchy=='true'}" onchange="{!c.checkBoxToggled}" class="slds-hide togglerLabel" messageToggleActive="{!$Label.c.FAS_Show_Hierarchy}" messageToggleInactive="{!$Label.c.FAS_Hide_hierarchy}"/>
+            </div>
+            <div class="slds-size_1-of-1 slds-small-size_1-of-1 slds-medium-size_1-of-3 slds-large-size_1-of-3" >
+                <aura:If isTrue="{!(v.tabType == 'CLOSED')}">
+                    <div aura:id="closedTabMessage" class="slds-hide closedTabMessage slds-text-heading_small">{!$Label.c.FAS_Closed_Cases_Message}<br/><br/></div>
+                    <aura:set attribute="else">
+                    	<div aura:id="openTabMessage" class="slds-hide openTabMessage slds-text-heading_small">{!$Label.c.FAS_Open_tab_message}<br/><br/></div>
+                    </aura:set>
+                </aura:If>
+            </div>
+        </div>
+        <!-- Table to show FASOs of the given account -->
+        <div style="overflow: auto; height: 285px; "  aura:id="tableHolder" id="tableHolderId">
+            <table id="{!v.tabType+'tableId'}" class="slds-table slds-table_bordered slds-table_cell-buffer  fasTable" cellspacing="0" width="100%" ><!--width="100%" dt-responsive-->
+                <thead> 
+                    <tr>
+                        <aura:iteration var="fldlbl" items="{!v.lstFieldLabel}">
+                            <th class="slds-text-body_regular thWidth">{!fldlbl}&nbsp;&nbsp;<lightning:icon iconName="utility:sort" size="xx-small" /></th><!--alternativeText="Sort"--> 
+                        </aura:iteration>
+                    </tr>
+                </thead> 
+                <tbody class="slds-text-heading_medium" >
+                    <aura:iteration items="{!v.ttWrapperList}" var="item">
+                        <tr>
+                            <aura:iteration var="fldAPI" items="{!v.lstFieldApi}">
+                                <td>
+                                    <aura:if isTrue="{!(fldAPI != 'fasId')}">	
+                                        <c:displaySobjectFields objSobject="{!item}" fieldapi="{!fldAPI}"></c:displaySobjectFields>
+                                        <aura:set attribute="else"> 
+                                            <c:navigateToSObject objSobject="{!item}" fieldapi="{!fldAPI}" redirectURL="{!v.redirectURL}" lstFieldApi="{!v.lstFieldApi}" requestType="{!v.tabType}"/>
+                                        </aura:set>
+                                    </aura:if>
+                                </td>
+                            </aura:iteration>
+                        </tr>
+                    </aura:iteration>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Table to show FASOs of the entire hierarchy -->
+        <div style="overflow: auto; height: 285px; "  aura:id="tableWithHierarchyHolder" id="tableWithHierarchyHolderId">
+            <table id="{!v.tabType+'tableIdWithHierarchy'}" class="slds-table slds-table_bordered slds-table_cell-buffer  fasTable" cellspacing="0" width="100%"><!--width="100%" dt-responsive-->
+                <thead> 
+                    <tr>
+                        <aura:iteration var="fldlbl" items="{!v.lstFieldLabel}">
+                            <th class="slds-text-body_regular thWidth"  >{!fldlbl}&nbsp;&nbsp;<lightning:icon iconName="utility:sort" size="xx-small"/></th> 
+                        </aura:iteration>
+                    </tr>
+                </thead> 
+                <tbody class="slds-text-heading_medium" >
+                    <aura:iteration items="{!v.ttWrapperListWithHierarchy}" var="item">
+                        <tr>
+                            <aura:iteration var="fldAPI" items="{!v.lstFieldApi}">
+                                <td>
+                                    <aura:if isTrue="{!(fldAPI != 'fasId')}">	
+                                        <c:displaySobjectFields objSobject="{!item}" fieldapi="{!fldAPI}"></c:displaySobjectFields>
+                                        <aura:set attribute="else"> 
+                                            <c:navigateToSObject objSobject="{!item}" fieldapi="{!fldAPI}" redirectURL="{!v.redirectURL}" lstFieldApi="{!v.lstFieldApi}" requestType="{!v.tabType}"/>
+                                        </aura:set>
+                                    </aura:if>
+                                </td>
+                            </aura:iteration>
+                        </tr>
+                    </aura:iteration>
+                </tbody>
+            </table>
+        </div>
+    </aura:If>
+</aura:component>

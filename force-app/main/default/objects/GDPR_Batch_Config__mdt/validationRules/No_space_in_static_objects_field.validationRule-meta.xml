@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_space_in_static_objects_field</fullName>
+    <active>true</active>
+    <errorConditionFormula>REGEX(Static_Objects__c,&quot;.*\\s+.*&quot;)</errorConditionFormula>
+    <errorDisplayField>Static_Objects__c</errorDisplayField>
+    <errorMessage>It appears you have a space in the &apos;Static Objects&apos; field. Please remove space before saving the record.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,63 @@
+<!--
+- Author	:Soujanya Tadepalli
+- Date		:24 June, 2018
+- Purpose	:Components displays a record type selector for the Finance Sign-off object. 
+			 Lets users create Finance-sign off records with prepopulated data. 
+			 Component is invoked via button on Opportunity layout
+-->
+
+<aura:component implements="force:lightningQuickActionWithoutHeader,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >  
+    <c:LEXBase aura:id="lexbase" />
+    <aura:attribute name="lstofrecordtype" type="string[]" />
+    <aura:attribute name="mapofrecordtype" type="map" />
+    <aura:handler name="init" value="{!this}" action="{!c.getRecordTypes}"/>
+    <aura:attribute name="simplerecord" type="object"/>
+    <force:recordData aura:id="recordHandler"
+                      recordId="{!v.recordId}"
+                      targetFields="{!v.simplerecord}"
+                      fields="Current_Segment_Type__c,
+                      Account.Actual_Max_Credit_Limit_Amount_Granted__c,
+                      Account.Total_Open_Exposure_on_Account__c,
+                      Account.Available_Credit_Limit__c"
+                      layoutType="FULL" />
+    <div class ="container-box" >    
+        <div aura:id="spinner" >   
+            <lightning:spinner variant="brand" size="large"  /> 
+        </div>
+    <lightning:layout multipleRows="true" horizontalAlign="center">
+        <lightning:layoutItem flexibility="auto" padding="around-small"
+                              size="12"
+                              largeDeviceSize="12"
+                              mediumDeviceSize="12"
+                              smallDeviceSize="12">
+            <lightning:formattedText value="Select Finance Signoff Record Type" />
+        </lightning:layoutItem>
+        <lightning:layoutItem flexibility="auto" padding="around-small"
+                              size="12"
+                              largeDeviceSize="12"
+                              mediumDeviceSize="12"
+                              smallDeviceSize="12">
+            <lightning:select aura:id="recordTypePickList" name="selectrecordtype" label="{!$Label.c.CustomComponent_SelectRecordType_Label}">
+                <option value="" text="Select Record Type"/>
+                <aura:iteration items="{!v.lstofrecordtype}" var="item">
+                    <option value="{!item}" text="{!item}"/>
+                </aura:iteration>
+            </lightning:select>
+        </lightning:layoutItem>
+        <lightning:layoutItem flexibility="auto" padding="around-small"
+                              size="3"
+                              largeDeviceSize="3"
+                              mediumDeviceSize="3"
+                              smallDeviceSize="6">
+            <lightning:button variant="brand" label="{!$Label.c.CustomComponent_Next_Button}" onclick="{!c.createRecord}"/>
+        </lightning:layoutItem>
+        <lightning:layoutItem flexibility="auto" padding="around-small"
+                              size="3"
+                              largeDeviceSize="3"
+                              mediumDeviceSize="3"
+                              smallDeviceSize="6">
+            <lightning:button variant="neutral" label="{!$Label.c.CustomComponent_Cancel_Button}" onclick="{!c.closeModal}" />
+        </lightning:layoutItem>
+    </lightning:layout>
+    </div>    
+</aura:component>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Create_Competitor_Contract_from_Opportunity</fullName>
+    <availability>online</availability>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>Create Competitor Contract</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <requireRowSelection>false</requireRowSelection>
+    <url>/a0j/e?CF00N2400000GvZGL={!Opportunity.Name}&amp;CF00N2400000GvZGL_lkid={!Opportunity.Id}&amp;CF00N2400000Gw4OJ={!Opportunity.Account}&amp;CF00N2400000Gw4OJ_lkid={!Opportunity.AccountId}&amp;retURL=%2F{!Opportunity.Id}</url>
+</WebLink>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ABSplan_Product__c</fullName>
+    <label>ABSplan Product</label>
+    <referenceTo>ABSplan_Product__c</referenceTo>
+    <relationshipLabel>AccountwithABSProducts</relationshipLabel>
+    <relationshipName>AccountwithABSProducts</relationshipName>
+    <relationshipOrder>1</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>true</writeRequiresMasterRead>
+</CustomField>

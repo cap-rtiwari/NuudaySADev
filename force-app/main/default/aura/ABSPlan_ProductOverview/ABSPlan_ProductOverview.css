@@ -1,0 +1,9 @@
+.THIS .customIcon div{
+    vertical-align: bottom !important;
+    horizontal-align: right !important;
+}
+ 
+.THIS.customIcon div{
+    vertical-align: bottom !important;
+    horizontal-align: right !important;
+}

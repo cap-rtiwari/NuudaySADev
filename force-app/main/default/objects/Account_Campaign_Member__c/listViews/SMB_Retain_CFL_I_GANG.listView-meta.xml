@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SMB_Retain_CFL_I_GANG</fullName>
+    <booleanFilter>(1 OR 7) AND 2 AND 3 AND 4 AND 5 AND 6</booleanFilter>
+    <columns>Call_Order__c</columns>
+    <columns>NAME</columns>
+    <columns>Overall_Message__c</columns>
+    <columns>Account__c</columns>
+    <columns>Status__c</columns>
+    <columns>f_OwnerFullName__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>Original_Segment_Type__c</columns>
+    <columns>Awareness_1__c</columns>
+    <columns>Awareness_2__c</columns>
+    <columns>Awareness_3__c</columns>
+    <columns>Employees_Formula__c</columns>
+    <columns>X34_Mobile_Numbers_Formula__c</columns>
+    <columns>Withdrawn__c</columns>
+    <columns>Withdrawn_Description__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Target_group__c</field>
+        <operation>contains</operation>
+        <value>CFL</value>
+    </filters>
+    <filters>
+        <field>Status__c</field>
+        <operation>notEqual</operation>
+        <value>New,Not Interested,Interested,Not processed</value>
+    </filters>
+    <filters>
+        <field>CREATED_DATE</field>
+        <operation>greaterOrEqual</operation>
+        <value>10/1/2021 12:00 AM</value>
+    </filters>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Account_Campaign_Member__c.Tele_Sales</value>
+    </filters>
+    <filters>
+        <field>Account_Status__c</field>
+        <operation>equals</operation>
+        <value>AKTIV</value>
+    </filters>
+    <filters>
+        <field>Original_Segment_Type__c</field>
+        <operation>contains</operation>
+        <value>GHK,GPM1,GPM2,GDS1,GDS2,GDS3,GDM1,GDM2,GDM3,GSK1,GSK2</value>
+    </filters>
+    <filters>
+        <field>NAME</field>
+        <operation>contains</operation>
+        <value>CFL</value>
+    </filters>
+    <label>SMB Retain - CFL- I GANG</label>
+</ListView>

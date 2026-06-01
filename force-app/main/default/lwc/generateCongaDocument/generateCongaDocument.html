@@ -1,0 +1,39 @@
+<template>
+    <template if:false={errorExists}>
+        <template if:false={stopSpinner}>
+            {label.contractGenerationInProgress}
+            <lightning-progress-bar value={progress}></lightning-progress-bar>
+        </template>
+
+        <template if:true={stopSpinner}>
+            <template if:true={noDocusign}>
+                <template if:true={isContractRecord}>
+                    {label.contractExtensionDocumentComplete}
+                </template>
+
+                <template if:false={isContractRecord}>
+                    {label.quoteDocumentGenerationComplete}
+                </template>
+                {label.contractExtensionDocPreview} <br/><br/>
+                <div style="text-align:center;">
+                    <button class="slds-button slds-button_brand" style="width:250px" onclick={previewDoc}>
+                        {label.Preview}
+                    </button>
+                    <template if:true={additionalDocs}>
+                        <button class="slds-button slds-button_brand" style="height:32px; width:250px " label="Next"
+                                title="Next" onclick={handleGoNext}>{label.next}
+                        </button>
+                    </template>
+                </div>
+            </template>
+            <template if:false={noDocusign}>
+                <c-redirect-to-docu-sign-new-tab-cmp url-info={redirectVFPageURL}></c-redirect-to-docu-sign-new-tab-cmp>
+            </template>
+        </template>
+    </template>
+    <template if:true={errorExists}>
+        Error recieved when executing. If this percists please take screenshot and contact Admins.<br>
+        Error: {error}<br>
+        StackTrace: {stacktrace}
+    </template>
+</template>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Integrator_Order_Form__c</fullName>
+    <description>Request 92802:
+Updated field label form &apos;Integrator Order Form&apos; to &apos;NetDesign Order Form&apos;</description>
+    <label>NetDesign Order Form</label>
+    <referenceTo>Integrator_Order_Form__c</referenceTo>
+    <relationshipName>Integrator_Order_Lines</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

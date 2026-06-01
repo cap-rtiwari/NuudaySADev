@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Terms_Approval</fullName>
+    <active>true</active>
+    <description>Request for approval of non-standard payment terms</description>
+    <label>Betalingsbetingelser godkendelse</label>
+    <picklistValues>
+        <picklist>Product_Group__c</picklist>
+        <values>
+            <fullName>Business Connections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Employee Concepts - Broadband</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Employee Concepts - Mobile</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Home Office Connections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indoor Mobile Coverage %28VIP sites%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IoT</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Landline Telephony</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile Phones</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile Telephony</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Security Solutions</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status__c</picklist>
+        <values>
+            <fullName>New</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+</RecordType>

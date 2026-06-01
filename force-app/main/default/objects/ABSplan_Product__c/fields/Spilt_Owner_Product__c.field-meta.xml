@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Spilt_Owner_Product__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Split Owner Product</label>
+    <referenceTo>Product2</referenceTo>
+    <relationshipName>ABSplan_Products1</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

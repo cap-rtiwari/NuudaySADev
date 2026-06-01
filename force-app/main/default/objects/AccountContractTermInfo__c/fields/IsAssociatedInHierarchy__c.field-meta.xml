@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsAssociatedInHierarchy__c</fullName>
+    <description>SFT-1930: This field is used to validate the Account is part of hierarchy or not</description>
+    <formula>IF(AND(NOT( Account_Master_Detail__r.Inactive__c ), Account_Master_Detail__r.UltimateMotherKIS__c = Contract_term_info_Master_Detail__r.Contract__r.Account.UltimateMotherKIS__c), TRUE, FALSE )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>IsAssociatedInHierarchy</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

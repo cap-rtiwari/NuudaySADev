@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Owner__c</fullName>
+    <externalId>false</externalId>
+    <formula>HYPERLINK(&apos;/&apos;+ IF(ISBLANK( Owner:Queue.QueueName ),OwnerId,&apos;p/own/Queue/d?id=&apos; +  Owner:Queue.Id), 
+IF(ISBLANK(Owner:Queue.QueueName), 
+ Owner:User.FirstName  +&apos; &apos;+ Owner:User.LastName , Owner:Queue.QueueName) ,
+IF(ISBLANK(Owner:Queue.QueueName),Owner:User.FirstName,  Owner:Queue.Id  )
+) 
++&apos; &apos;+ HYPERLINK(&apos;/&apos;+Id+&apos;/a?retURL=%2F&apos;+Id+&apos;&amp;sendMail=1&apos;,&apos;[Change]&apos;,&apos;Change&apos;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Owner</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

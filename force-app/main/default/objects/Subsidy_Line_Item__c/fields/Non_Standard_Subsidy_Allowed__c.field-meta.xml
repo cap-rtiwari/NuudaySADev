@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Non_Standard_Subsidy_Allowed__c</fullName>
+    <description>Non Standard Subsidy is allowed only when ACV is more than 300K or No of Subscriptions exceed 80.</description>
+    <formula>Terminaltilskud__r.Non_Standard_Subsidy_Allowed__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Non Standard Subsidy is allowed only when ACV is more than 300K or No of Subscriptions exceed 80.</inlineHelpText>
+    <label>Non Standard Subsidy Allowed ?</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,21 @@
+<!--
+  @File Name          : Full_TermOverviewCmp.cmp
+  @Description        : 
+  @Author             : ChangeMeIn@UserSettingsUnder.SFDoc
+  @Group              : 
+  @Last Modified By   : ChangeMeIn@UserSettingsUnder.SFDoc
+  @Last Modified On   : 12.3.2020 16.15.02
+  @Modification Log   : 
+  Ver       Date            Author      		    Modification
+  1.0    10.3.2020   ChangeMeIn@UserSettingsUnder.SFDoc     Initial Version
+-->
+<aura:component implements="lightning:isUrlAddressable,force:hasRecordId,force:appHostable,flexipage:availableForAllPageTypes,forceCommunity:availableForAllPageTypes" access="global" >
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <aura:attribute name="NameId" type="String"/>
+    <aura:attribute name="test" type="string"/>
+    <aura:handler name="change" value="{!v.pageReference}" action="{!c.onPageReferenceChanged}" />
+    <lightning:workspaceAPI aura:id="workspace"/>
+
+    <c:full_TermOverview  NameId="{!v.NameId}"/>
+
+</aura:component>

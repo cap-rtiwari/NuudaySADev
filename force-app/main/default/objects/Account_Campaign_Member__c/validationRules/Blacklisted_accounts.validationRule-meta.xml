@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Blacklisted_accounts</fullName>
+    <active>true</active>
+    <description>Release: Marketing Automation Drop 1</description>
+    <errorConditionFormula>AND(Account__r.Contact_Payment_Terms__c,
+OR(ISNEW(),
+AND(ISCHANGED(Status__c),
+NOT (ISPICKVAL( Status__c , &quot;Planned&quot;)),
+NOT (ISPICKVAL( Status__c , &quot;Not processed&quot;)))),
+NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorMessage>You cannot perform sales activities on blacklisted accounts. 
+Kontakt Betalingsbetingelser@tdc.dk</errorMessage>
+</ValidationRule>

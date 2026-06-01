@@ -1,0 +1,46 @@
+<aura:component >
+    <!-- Add the LEXBase component to the component -->
+    <c:LEXBase aura:id="LEXBase" />
+    <aura:attribute name="lstOfRecordType" type="String[]" />
+    <aura:attribute name="mapOfRecordType" type="Map" />
+    
+    
+    <b>Toast and Notice examples</b> <br/>
+    Please note that the buttons do not work in the Aura documentation "Example" section.
+    <br/> <br/> 
+    <!-- Sample use of firing a toast by clicking a button -->
+    <lightning:button variant="brand" label="fire toast" title="Base action" onclick="{!c.fireToast }"/>
+    <!-- Sample use of firing a notice by clicking a button -->
+    <lightning:button variant="brand" label="fire notice" title="Base action" onclick="{!c.fireNotice }"/>
+    
+    <br/><br/> <b>Call server example</b>
+    <br/>Click of call server button will populate selector with case record types <br/><br/> 
+    <!-- Sample use of calling method on server side controller -->
+    <lightning:button variant="brand" label="call server" title="Base action" onclick="{!c.callServer }"/>
+    <lightning:button variant="brand" label="call server promise" title="Base action" onclick="{!c.callServerPromise }"/>
+    
+    <br/><br/>
+    <!-- On click of button will populate selector with list of case record types -->
+     <lightning:select aura:id="recordTypePickList" name="selectRecordType" label="Click button to populate">   
+                    <aura:iteration items="{!v.lstOfRecordType}" var="item">
+                        <option value="{!item}" text="{!item}"/>
+                    </aura:iteration>
+      </lightning:select>
+    
+    
+    <br/><br/> <b>Spinner example</b>
+    <br/>Click of show/hide spinner will show/hide a spinner component with aura:id spinner <br/><br/> 
+    <!-- On click of button will show/hide spinner -->
+    <lightning:button variant="brand" label="showSpinner"  onclick="{!c.showSpinner}"></lightning:button>
+    <lightning:button variant="brand" label="hideSpinner"  onclick="{!c.hideSpinner}"></lightning:button>
+    
+    <div class="container">
+    <div aura:id="spinner" 
+         class="slds-align--absolute-center slds-hide">   
+        
+        <lightning:spinner variant="brand" size="large" />
+        
+    </div>
+ 	</div>
+    
+</aura:component>

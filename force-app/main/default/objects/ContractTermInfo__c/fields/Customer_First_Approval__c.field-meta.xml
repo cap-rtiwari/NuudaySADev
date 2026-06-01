@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_First_Approval__c</fullName>
+    <description>The checkbox will been true if there has been 1 or more approves from Customer First.</description>
+    <formula>OR(
+IF( Immediate_Credit__c =True,True,False),
+IF(Whitelisted_Customers__c=True,True,False),
+IF(Wait_Listed__c=True,True,False),
+IF(RTILBA__c=True,True,False),
+IF(Exemption_from_using_SE__c=True,True,False),
+IF(Exemption_for_specific_fees__c=True,True,False),
+IF(Other__c =True,True,False)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Customer First Approval</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

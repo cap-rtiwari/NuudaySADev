@@ -1,0 +1,42 @@
+<!-- c/openTM-html
+  @description       : The component can be called from button on opportunity to Open TM. 
+                       The component implements validity checks for stage, duration, and price book. 
+                       On invalid price book the user is prompted to change the price book.
+  @author            : rasmus.josefsen@accenture.com
+  @group             : 
+  @last modified on  : 24-04-2023
+  @last modified by  : rasmus.josefsen@accenture.com
+-->
+<template>
+    <template lwc:if={durationErrMsg}>
+        <section role="dialog" tabindex="-1" aria-modal="true" aria-labelledby="modal-heading-01" class="slds-modal slds-fade-in-open">
+            <div class="slds-modal__container">
+                <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse">
+                <svg class="slds-button__icon slds-button__icon_large" aria-hidden="true">
+                    <use xlink:href="/assets/icons/utility-sprite/svg/symbols.svg#close"></use>
+                </svg>
+                <span class="slds-assistive-text">Cancel and close</span>
+                </button>
+                <div class="slds-modal__header">
+                <h1 id="modal-heading-01" class="slds-modal__title slds-hyphenate">Opdater kontraktløbetid</h1>
+                </div>
+                <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                    <p>{durationErrMsg}</p>
+                    <lightning-record-edit-form 
+                    record-id={recordId} 
+                    object-api-name="Opportunity"
+                    onsuccess={handleSuccess}
+                >
+                    <lightning-messages> </lightning-messages>
+                    <lightning-input-field field-name="Duration__c"> </lightning-input-field>
+        
+                </lightning-record-edit-form>
+                </div>
+                <div class="slds-modal__footer">
+                <button class="slds-button slds-button_neutral" aria-label="Cancel and close" onclick={cancelAction}>Cancel</button>
+                <button class="slds-button slds-button_brand" onclick={handleSubmit}>Save</button>
+                </div>
+            </div>
+        </section>
+    </template>
+</template>

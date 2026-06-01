@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Provide_Replace_all_from_old_agreemnents</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND((ISPICKVAL(Replace_On_All_Old_Agreement__c, &apos;Yes&apos;) &amp;&amp;
+NOT( ISBLANK( Ifyeswhichagreementnrstoreplace__c ) ) &amp;&amp;
+NOT( ISBLANK( Service_Agreement_Nr__c ))),NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorDisplayField>Ifyeswhichagreementnrstoreplace__c</errorDisplayField>
+    <errorMessage>If Replace on All old Agreement is No, No need to enter Service Agreement Nr and If yes, which agreement nrs. to replace?</errorMessage>
+</ValidationRule>

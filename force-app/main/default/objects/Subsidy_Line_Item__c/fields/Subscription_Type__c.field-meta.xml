@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subscription_Type__c</fullName>
+    <description>Request#: SFT-143
+CreatedBy: Shravan Kumar Rachapalli 
+Build Team: Agile Squad# 1 
+Purpose: This field stores the subscription type of the subsidy request.</description>
+    <label>Subscription Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ONE Kombi</fullName>
+                <default>false</default>
+                <label>ONE Kombi</label>
+            </value>
+            <value>
+                <fullName>ONE Mobil</fullName>
+                <default>false</default>
+                <label>ONE Mobil</label>
+            </value>
+            <value>
+                <fullName>ONE Mobil Basis</fullName>
+                <default>false</default>
+                <label>ONE Mobil Basis</label>
+            </value>
+            <value>
+                <fullName>Works / Skype 4 Business 1GB</fullName>
+                <default>false</default>
+                <label>Works / Skype 4 Business 1GB</label>
+            </value>
+            <value>
+                <fullName>Works / Skype 4 Business 3GB</fullName>
+                <default>false</default>
+                <label>Works / Skype 4 Business 3GB</label>
+            </value>
+            <value>
+                <fullName>Works / Skype 4 Business 8GB</fullName>
+                <default>false</default>
+                <label>Works / Skype 4 Business 8GB</label>
+            </value>
+            <value>
+                <fullName>Works / Skype 4 Business 20GB</fullName>
+                <default>false</default>
+                <label>Works / Skype 4 Business 20GB</label>
+            </value>
+            <value>
+                <fullName>Works / Skype 4 Business 25GB</fullName>
+                <default>false</default>
+                <label>Works / Skype 4 Business 25GB</label>
+            </value>
+            <value>
+                <fullName>Works / Skype 4 Business 40GB</fullName>
+                <default>false</default>
+                <label>Works / Skype 4 Business 40GB</label>
+            </value>
+            <value>
+                <fullName>MOBIL BASIS 3GB</fullName>
+                <default>false</default>
+                <label>MOBIL BASIS 3GB</label>
+            </value>
+            <value>
+                <fullName>MOBIL STANDARD 10GB</fullName>
+                <default>false</default>
+                <label>MOBIL STANDARD 10GB</label>
+            </value>
+            <value>
+                <fullName>MOBIL PROFESSIONEL 30GB</fullName>
+                <default>false</default>
+                <label>MOBIL PROFESSIONEL 30GB</label>
+            </value>
+            <value>
+                <fullName>MOBIL PREMIUM 100GB</fullName>
+                <default>false</default>
+                <label>MOBIL PREMIUM 100GB</label>
+            </value>
+            <value>
+                <fullName>MOBIL TALE</fullName>
+                <default>false</default>
+                <label>MOBIL TALE</label>
+            </value>
+            <value>
+                <fullName>MOBIL MINUT</fullName>
+                <default>false</default>
+                <label>MOBIL MINUT</label>
+            </value>
+            <value>
+                <fullName>MOBIL STANDARD 20GB</fullName>
+                <default>false</default>
+                <label>MOBIL STANDARD 20GB</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

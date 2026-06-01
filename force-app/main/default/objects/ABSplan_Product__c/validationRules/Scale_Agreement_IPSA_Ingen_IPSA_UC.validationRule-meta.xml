@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Scale_Agreement_IPSA_Ingen_IPSA_UC</fullName>
+    <active>true</active>
+    <description>Scale Agreement (IPSA): If &quot;Ingen IPSA&quot; - Then it should not be possible to enter anything in IPSA Rate</description>
+    <errorConditionFormula>AND(RecordType.DeveloperName = &quot;Scale&quot;, 
+NOT($Permission.Circumvent_Validation_rules),
+ISPICKVAL( Scale_agreement_IPSA__c , &quot;Ingen IPSA&quot;),
+NOT(ISBLANK( Rate__c ))
+ 
+)</errorConditionFormula>
+    <errorDisplayField>Rate__c</errorDisplayField>
+    <errorMessage>Not possible to enter anything in IPSA Rate if &apos;Ingen IPSA&apos; is selected</errorMessage>
+</ValidationRule>

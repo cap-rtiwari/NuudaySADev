@@ -1,0 +1,10 @@
+<template>
+    <template if:true={display}>
+        <div class="slds-notify slds-notify_alert slds-theme_info custom-banner" role="alert">
+            <span class="slds-assistive-text">Info</span>
+            <h2 class="slds-text-heading_small">
+                <lightning-formatted-text value={displayMex}></lightning-formatted-text>
+            </h2>
+        </div>
+    </template>
+</template>

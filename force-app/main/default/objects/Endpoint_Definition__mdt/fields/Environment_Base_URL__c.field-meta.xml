@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Environment_Base_URL__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Add the BaseURL value for the Salesforce sandbox where the endpoint should be used.
+Leave blank to use as catch all.
+If in doubt the Base URL can be found by running: URL.getSalesforceBaseUrl().toExternalForm()</inlineHelpText>
+    <label>Environment Base URL</label>
+    <required>false</required>
+    <type>Url</type>
+</CustomField>

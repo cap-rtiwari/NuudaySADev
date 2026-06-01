@@ -1,0 +1,17 @@
+<aura:component >
+    <aura:attribute name="content" type="String"></aura:attribute>
+    <aura:attribute name="side" type="String"></aura:attribute>
+     <aura:attribute name="isComment" type="String" default="false"/>
+    <div class="slds-form-element" >
+        <div class="slds-form-element__icon slds-align-middle" onmouseover="{!c.display}" onmouseout="{!c.displayOut}" >
+            <button class="slds-button slds-button slds-button--icon" aria-describedby="help" >
+                <lightning:icon iconName="utility:info" size="xx-small" alternativeText="Help"/>
+                <span class="slds-assistive-text">Help</span>
+            </button>
+        </div>
+    </div><!--slds-popover_large-->
+    <div class=" slds-popover slds-is-absolute slds-popover--tooltip  toggle " role="tooltip" id="help"  aura:id="tooltip">
+        <div class="slds-popover__body slds-hyphenate" >{!v.content}
+        </div>
+    </div>   
+</aura:component>

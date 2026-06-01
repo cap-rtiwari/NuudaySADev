@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specify_Expiration_Date_of_Deal_ID1__c</fullName>
+    <inlineHelpText>Type expiration date for Deal ID or DSA code</inlineHelpText>
+    <label>Specify Expiration Date of Deal ID</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

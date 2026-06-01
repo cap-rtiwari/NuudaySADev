@@ -1,0 +1,56 @@
+<template>
+    <div class="related_list_themed_border_top slds-box">
+    <div class="slds-card__header">
+        <!-- Header displaying the designer attribute v.headerText-->         
+         
+            <article>
+                <span class="slds-form-element right-align" >  
+                    <label class="slds-checkbox_toggle slds-grid">
+
+                            <span class="slds-media__figure">
+                                    <span class="slds-icon_container slds-icon-standard-account" title={label.Customer_Agreement_Products}>
+                                        <lightning-icon class="green-background" icon-name="custom:custom32" alternative-text={label.Customer_Agreement_Products} variant="inverse" size="small"></lightning-icon>
+                                      <span class="slds-assistive-text">{label.Customer_Agreement_Products}</span>
+                                    </span>
+                                </span>
+
+
+                     <span class="slds-card__header-title slds-truncate slds-m-right--xx-small"><b>{label.Customer_Agreement_Products} ({totalRecords})</b></span>
+                     
+                      <input  type="checkbox" name="checkbox-toggle-16" checked={isCheck} class="slds-m-left_xx-medium slds-align_absolute-left"
+                       value="checkbox-toggle-16" aria-describedby="checkbox-toggle-16" onclick={handleToggleClick}/> 
+                      
+                       <span id="checkbox-toggle-16" class="slds-checkbox_faux_container slds-col_bump-right" aria-live="assertive">
+                        <span class="slds-checkbox_faux"></span>
+                        <span class="slds-checkbox_on">{label.Active}</span>
+                        <span class="slds-checkbox_off">{label.All}</span>
+                      </span>
+                      
+                      <div  if:true={security}>
+                        <lightning-button variant="brand" label={label.NewAgreement} title={label.NewAgreementTitel} onclick={handleNew} class="slds-m-left_x-small"></lightning-button>
+                      </div>
+                      
+
+                    </label>
+                    
+                </span> 
+                
+        </article>
+        <template  if:true={absRecords}>
+            <div style="height: 200px;" >
+                <lightning-datatable
+                    key-field="id"
+                    data={absRecords}
+                    onrowaction={handleRowAction}
+                    columns={absColumns}
+                    hide-checkbox-column="true"
+                     >
+                </lightning-datatable>
+            </div>    
+        </template>
+        <template if:true={error}>
+               There are no records.
+            </template>
+    </div>
+</div>
+</template>

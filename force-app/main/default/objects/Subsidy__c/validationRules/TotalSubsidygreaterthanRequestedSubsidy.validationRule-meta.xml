@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TotalSubsidygreaterthanRequestedSubsidy</fullName>
+    <active>true</active>
+    <errorConditionFormula>Total_Subsidy_ES__c  &gt;  Requested_Subsidy_Amount__c</errorConditionFormula>
+    <errorMessage>Total Subsidy cannot be greater than Requested Subsidy</errorMessage>
+</ValidationRule>

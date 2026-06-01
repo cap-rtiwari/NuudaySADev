@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RecordTypeOfCustomerAgreement__c</fullName>
+    <caseSensitive>false</caseSensitive>
+    <description>SFT-1820: Stores the record type for which this record is valid.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Provide API name of the corresponding record type of the Customer agreement.</inlineHelpText>
+    <label>RecordTypeOfCustomerAgreement</label>
+    <length>40</length>
+    <required>true</required>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

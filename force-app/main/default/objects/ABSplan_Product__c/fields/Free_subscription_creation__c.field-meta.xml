@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Free_subscription_creation__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Select what must be blocked. If the customer must have saldomax, it must be marked here, code and amount as well.</inlineHelpText>
+    <label>Free subscription creation</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

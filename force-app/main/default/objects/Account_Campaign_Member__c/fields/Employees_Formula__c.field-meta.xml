@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Employees_Formula__c</fullName>
+    <description>SFT-3777: This formula field is created as a quick fix to be able to sort in list views. The alternative was to change the data type of the field Employees__c to Number format but that cannot be done without loosing data. And as the data is provided by jitterbit this would introduce risk. Morever, the data is copied to an opp text field when customer interest is shown so risk here too (where is that data used?). So the agreed quick fix here is to create a formula field.</description>
+    <externalId>false</externalId>
+    <formula>VALUE(Employees__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Employee (represented as a number so sorting is possible in list views)</inlineHelpText>
+    <label>Employees (number)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

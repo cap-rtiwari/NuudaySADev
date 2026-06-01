@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NoInterestReasonDetail__c</fullName>
+    <label>No Interest Reason Detail</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>NoInterestReason__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>No_Interest_Reason_Detail</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Product does not cover customer needs</controllingFieldValue>
+            <valueName>UC</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product does not cover customer needs</controllingFieldValue>
+            <valueName>Mobile</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product does not cover customer needs</controllingFieldValue>
+            <valueName>Fiber</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Smart Security sales currently not possible</controllingFieldValue>
+            <valueName>Buys security from external IT partner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Smart Security sales currently not possible</controllingFieldValue>
+            <valueName>Centrally managed IT Security</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Smart Security sales currently not possible</controllingFieldValue>
+            <valueName>Technical set-up does not support Smart Security sales</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renegotiation lost - customer has chosen another provider</controllingFieldValue>
+            <valueName>Product does not cover customer needs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renegotiation lost - customer has chosen another provider</controllingFieldValue>
+            <valueName>Product does not live up to expectations / product fails</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renegotiation lost - customer has chosen another provider</controllingFieldValue>
+            <valueName>Price</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renegotiation lost - customer has chosen another provider</controllingFieldValue>
+            <controllingFieldValue>Renegotiation not wished for, but customer continues with TDC</controllingFieldValue>
+            <valueName>Other</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renegotiation not wished for, but customer continues with TDC</controllingFieldValue>
+            <valueName>Renegotiation not needed to keep current price</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renegotiation not wished for, but customer continues with TDC</controllingFieldValue>
+            <valueName>Renegotiation needed to maintain price, but do not wish to renegotiate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renegotiation not wished for, but customer continues with TDC</controllingFieldValue>
+            <valueName>Customer will soon be subject to liquidation / sales</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Buys under framework agreement or central agreement</controllingFieldValue>
+            <valueName>Framework agreement or central agreement under other CVR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Buys under framework agreement or central agreement</controllingFieldValue>
+            <valueName>Is subject to SKI agreement</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,9 @@
+<aura:documentation>
+	<aura:description>Case Creation for Credit Note Opportunity</aura:description>
+	<aura:example name="CaseCreationCreditNoteOpportunity" ref="c:CaseCreationCreditNoteOpportunity" label="Label">
+		<h5>This component fetches the record id of the opportunity along with the Business Area of the opportunity.</h5>
+        <p>On clicking the New Case quick action on opportunity, it will open up the case creation page depending on business area of the opportunity.</p>
+        <p>If the Business Area of the opportunity is Operator, it will open up the order request case creation page.</p>
+        <p>If the Business Area of the opportunity is NetDesign, it will open up the Net Design order request case creation page.</p>
+	</aura:example>
+</aura:documentation>

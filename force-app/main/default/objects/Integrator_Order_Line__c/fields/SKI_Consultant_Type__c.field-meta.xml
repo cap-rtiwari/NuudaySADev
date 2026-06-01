@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SKI_Consultant_Type__c</fullName>
+    <label>SKI Consultant Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>930000 Juniortekniker on-site</fullName>
+                <default>false</default>
+                <label>930000 Juniortekniker on-site</label>
+            </value>
+            <value>
+                <fullName>930002 Juniortekniker off-site</fullName>
+                <default>false</default>
+                <label>930002 Juniortekniker off-site</label>
+            </value>
+            <value>
+                <fullName>930004 Teknikser on-site</fullName>
+                <default>false</default>
+                <label>930004 Teknikser on-site</label>
+            </value>
+            <value>
+                <fullName>930006 Tekniker off-site</fullName>
+                <default>false</default>
+                <label>930006 Tekniker off-site</label>
+            </value>
+            <value>
+                <fullName>930008 Ekspert on-site</fullName>
+                <default>false</default>
+                <label>930008 Ekspert on-site</label>
+            </value>
+            <value>
+                <fullName>930010 Ekspert off-site</fullName>
+                <default>false</default>
+                <label>930010 Ekspert off-site</label>
+            </value>
+            <value>
+                <fullName>930012 Infrastruktur arkitekt on-site</fullName>
+                <default>false</default>
+                <label>930012 Infrastruktur arkitekt on-site</label>
+            </value>
+            <value>
+                <fullName>930014 Infrastruktur arkitekt off-site</fullName>
+                <default>false</default>
+                <label>930014 Infrastruktur arkitekt off-site</label>
+            </value>
+            <value>
+                <fullName>930016 Projektleder on-site</fullName>
+                <default>false</default>
+                <label>930016 Projektleder on-site</label>
+            </value>
+            <value>
+                <fullName>930018 Projektleder off-site</fullName>
+                <default>false</default>
+                <label>930018 Projektleder off-site</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

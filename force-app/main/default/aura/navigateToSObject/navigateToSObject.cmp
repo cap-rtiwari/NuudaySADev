@@ -1,0 +1,15 @@
+<aura:component >
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+	 <aura:attribute name="objSobject" type="Sobject" />
+	 <aura:attribute name="redirectURL" type="String"  />
+    <aura:attribute name="fieldapi" type="String" />
+    <aura:attribute name="fieldvalue" type="String" />
+    <aura:attribute name="csvStringResult" type="String" />
+    <aura:attribute name="lstFieldApi" type="string[]" />
+    <aura:attribute name="customerName" type="string" />
+    <aura:attribute name="requestType" type="string" />
+    
+    <a onclick="{!c.navigateToRecord}" style="width:100%;" id="{!v.csvStringResult}" class="slds-text-body_regular">	
+        {!v.fieldvalue}
+    </a>
+</aura:component>

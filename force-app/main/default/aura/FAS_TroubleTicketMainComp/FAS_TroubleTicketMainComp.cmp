@@ -1,0 +1,15 @@
+<aura:component implements="force:hasRecordId,force:appHostable,flexipage:availableForAllPageTypes,forceCommunity:availableForAllPageTypes" access="global">
+    <aura:attribute name="hierarchy" type="String"  default='true'/>
+    <aura:attribute name="kisNumber" type="String" default="KisNumberNotAvailable"/>
+    <aura:attribute name="motherKisNumber" type="String" default="MotherKisNumberNotAvailable" />
+	<!--<aura:attribute name="recordId" type="string" default=''/>-->
+    
+    <lightning:tabset >
+	    <lightning:tab label="{!$Label.c.FAS_Open}" aura:id="lightningTab">
+	        <c:Dynamic_DataTable tabType="OPEN" hierarchy='{#v.hierarchy}' motherKisNumber='{!v.motherKisNumber}' kisNumber='{!v.kisNumber}' recordId='{!v.recordId}' />
+	    </lightning:tab>
+	    <lightning:tab label="{!$Label.c.FAS_Closed}">
+	       <c:Dynamic_DataTable tabType="CLOSED"  hierarchy='{#v.hierarchy}' motherKisNumber='{!v.motherKisNumber}' kisNumber='{!v.kisNumber}' recordId='{!v.recordId}' />
+	    </lightning:tab>
+	</lightning:tabset>
+</aura:component>

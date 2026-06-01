@@ -1,0 +1,10 @@
+<!--
+- Author : UUday Kumar Karekallu (Nudday)
+- Squad: Sales Fulfillment
+- Date :  November, 2019.
+- Purpose :  Component for show record on the tab   
+-->
+<aura:component implements="flexipage:availableForAllPageTypes,lightning:isUrlAddressable" access="global" >
+    <lightning:workspaceAPI aura:id="workspace" />
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+ </aura:component>

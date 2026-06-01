@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Provide_Agreement_information</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( ISPICKVAL( Service_Support_Required__c , &apos;Yes&apos;),OR(ISBLANK( Expected_First_Invoice_Date__c ), ISBLANK( Text( Service_Period_Years__c ) ), ISBLANK(  Invoicing_Frequency__c  ), ISBLANK( Service_Start_Date__c ) ,  ISBLANK( Service_Renegotiation_Date__c ) ,ISBLANK( Text(Terminate_After_Service_Contract_Expires__c) )   ),NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorMessage>Service &amp; Support Required is Yes,Service Period (Years) ,Service Start Date,Invoicing frequency, Service renegotiation date, Expected First Invoice Date and Terminate After Service Contract Expires must not be blank</errorMessage>
+</ValidationRule>

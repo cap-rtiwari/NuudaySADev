@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ProdTjeKey__c</fullName>
+    <description>ProdTjeKey</description>
+    <externalDeveloperName>ProdTjeKey</externalDeveloperName>
+    <isFilteringDisabled>false</isFilteringDisabled>
+    <isNameField>false</isNameField>
+    <isSortingDisabled>false</isSortingDisabled>
+    <label>ProdTjeKey</label>
+    <length>128</length>
+    <referenceTo>Prodtje_JOIN__x</referenceTo>
+    <relationshipLabel>Revenue2_LGrpbyMotherKIS</relationshipLabel>
+    <relationshipName>Revenue2_LGrpbyMotherKIS</relationshipName>
+    <type>ExternalLookup</type>
+</CustomField>

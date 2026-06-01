@@ -1,0 +1,13 @@
+<design:component label="NotificationBanner">
+    <design:attribute name="type" datasource="error,warning,info,other,success" description="The toast type, which can be 'error', 'warning', 'success', or 'info'. The default is 'other'"/>
+    <design:attribute name="mode" datasource="pester,sticky,dismissble" description="The toast mode, which controls how users can dismiss the toast. Valid values are 'pester' and 'sticky'. The default is 'dismissible', which displays the close button." />
+    <design:attribute name="title" required="false" description="Specifies the title for a message to display. The title is shown above the message in a slightly larger font. If you have '(NAME)' in the title it will be replaced with the Name of the record" />
+    <design:attribute name="message" required="true" description="The message to display in the toast.If you have '(NAME)' in the title it will be replaced with the Name of the record" />
+    <design:attribute name="duration" description="The duration of the toast in milliseconds. Default is 5000 = 5 seconds. Does not work for Sticky toasts"/>
+    <design:attribute name="FROM"   description="API name of sObject to check"/>
+    <design:attribute name="WHERE"  description="Where clause for SOQL query"/>
+    <design:attribute name="LookupFieldName"   description="API name of RecordId field used in Where clause. E.g. AccountId or OpportunityId depending on the object"/>
+    <design:attribute name="Operator" datasource="Greater Than,Equal,Less Than,"  description="" />
+    <design:attribute name="Count"   description="This variable will be compared with the return of the SOQL and will be compared with Operator  to fire the Notification Banner"/>
+    <design:attribute name="name" label="notUsed" description="Not used but Aura is weird in that this variable cannot be removed"/>
+</design:component>

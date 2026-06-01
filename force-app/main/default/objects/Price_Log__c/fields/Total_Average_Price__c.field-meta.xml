@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Average_Price__c</fullName>
+    <description>this field is use to calculate average price of number of sims multiply by price and divided by total number of sims</description>
+    <inlineHelpText>Sum (Number of Sims * price) / Total Number of Sims</inlineHelpText>
+    <label>Total Average Price</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

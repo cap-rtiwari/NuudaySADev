@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>AnnualUsageLowerLimit__c</columns>
+    <columns>AnnualUsageUpperLimit__c</columns>
+    <columns>Term__c</columns>
+    <columns>PriceAgreement__c</columns>
+    <columns>Discount__c</columns>
+    <columns>DiscountTierReference__c</columns>
+    <columns>UPDATEDBY_USER</columns>
+    <columns>Product_Group__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

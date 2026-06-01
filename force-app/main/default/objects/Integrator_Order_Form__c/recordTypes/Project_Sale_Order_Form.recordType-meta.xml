@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Project_Sale_Order_Form</fullName>
+    <active>true</active>
+    <description>Projektsalg (Nysalg HW/SW + basis support) og/eller konsulenttimer og/eller yderligere service og projektledelse</description>
+    <label>3. Project Sale</label>
+    <picklistValues>
+        <picklist>Billing_Method__c</picklist>
+        <values>
+            <fullName>Letter</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OIO%2FEAN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PDF%2FMail</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Delivery_Options__c</picklist>
+        <values>
+            <fullName>Delvis levering af HW%2FSW %28leveringstidspunkt %3D faktureringstidspunkt%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Komplet levering af alt HW%2FSW på én gang %28fakturering efter fuld levering%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Delivery_to_Solution_House__c</picklist>
+        <values>
+            <fullName>TDC NetDesign%3A Sletvej 30%2C 8310 Tranbjerg</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC NetDesign%3A Vestre Teglgade 11%2C 2450 København S%2C bygning L</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Find_Existing_Project__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Moderniseringsstyrelsen__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>More_Installation_Addresses_on_Service_A__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Order_Currency__c</picklist>
+        <values>
+            <fullName>DKK</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>EUR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SEK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>USD</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Project_Type__c</picklist>
+        <values>
+            <fullName>IGV project</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ordinary project</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Replace_On_All_Old_Agreement__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Replace_Other_Agreement__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SKI_Agreement__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SKI_Sales_Channel__c</picklist>
+        <values>
+            <fullName>SKI - Direkte tildeling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI - Miniudbud 1 %28Mængde over kr%2E 1 mio%2E%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI - Miniudbud 2 %28Komponentkøb med løsningsbeskrivelse%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI - Miniudbud 3 %28Kun timer - Løsningskøb med leverandøransvar%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI - Miniudbud 4 %28Kompetence-%2FLøsningskøb med resultatansvar%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SKI - Miniudbud 5 %28Kombinationskøb%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Select_reason_if_Service_is_not_required__c</picklist>
+        <values>
+            <fullName>Customer has actively said no to service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer like to use another serviceprovider</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The equipment cannot be serviced</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_Period_Years__c</picklist>
+        <values>
+            <fullName>1 year</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2 years</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3 years</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4 years</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>5 years</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_Support_Required__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Service_on_Existing_Agreement__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Terminate_After_Service_Contract_Expires__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Used_discount_code_Deal_id_DSA_Code__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Vendor__c</picklist>
+        <values>
+            <fullName>Arbor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Aruba %2FHP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Avaya</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Check Point</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cisco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Citrix</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Genesys</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Symantec</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>f5</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Why_is_discount_code_Deal_id_not_used1__c</picklist>
+        <values>
+            <fullName>Customer %2F vendor item numbers are not available for deal registration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Deal registration by another dealer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other reason</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

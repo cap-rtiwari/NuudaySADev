@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>X34_Operator__c</fullName>
+    <description>Defines Operator
+30th September: It should be on Health check tool /new analytics. Can be deleted later.
+
+Shravan-11/28/2019- As per Mette Park, this field will be deleted later.</description>
+    <externalId>false</externalId>
+    <label>§34 Operator</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>GDPR_Audit_Logs_cant_be_created_Static</fullName>
+    <active>true</active>
+    <errorConditionFormula>is_Static_Object__c  &amp;&amp;  Create_GDPR_Audit_Log__c</errorConditionFormula>
+    <errorDisplayField>Create_GDPR_Audit_Log__c</errorDisplayField>
+    <errorMessage>GDPR Audit Logs can&apos;t be created for Static Object</errorMessage>
+</ValidationRule>

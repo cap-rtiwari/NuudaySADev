@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Logo_sf__c</fullName>
+    <description>This field displays the logo of the account stemming from the account record. It uses the value of ‘Logo_URL’ in it’s formula.</description>
+    <externalId>false</externalId>
+    <formula>if(Parent_Account__r.Logo_URL__c !=&apos;&apos;,Parent_Account__r.Logo_URL__c,&apos;&apos;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Logo_sf</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

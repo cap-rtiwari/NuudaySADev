@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Select_reason_if_Service_is_not_required__c</fullName>
+    <label>Select reason if Service is not required</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Customer has actively said no to service</fullName>
+                <default>false</default>
+                <label>Customer has actively said no to service</label>
+            </value>
+            <value>
+                <fullName>The equipment cannot be serviced</fullName>
+                <default>false</default>
+                <label>The equipment cannot be serviced</label>
+            </value>
+            <value>
+                <fullName>Customer like to use another serviceprovider</fullName>
+                <default>false</default>
+                <label>Customer like to use another serviceprovider</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

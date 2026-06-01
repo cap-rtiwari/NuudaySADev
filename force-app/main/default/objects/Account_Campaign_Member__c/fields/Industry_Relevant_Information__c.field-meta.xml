@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Industry_Relevant_Information__c</fullName>
+    <description>Release: Marketing Automation Drop 2
+This component helps the caller be  more Industry specific in their conversations
+30th September: It will not be so relevant as we do not process industry as much anymore (info can be put into message to the customer instead). Can be deleted later.
+
+Shravan-11/28/2019- As per Mette Park, this field will be deleted later.</description>
+    <label>Industry Relevant Information</label>
+    <length>131072</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

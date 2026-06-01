@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This object stores the configuration per object for the GDPR Stamping mechanism. Each object specified in the 	&apos;GDPR Batch Config&apos; custom metadata type should have a corresponding record in this custom metadata type to inform the stamping job how to calculate the retention period for this object.</description>
+    <label>GDPR Stamping</label>
+    <pluralLabel>GDPR Stamping Data</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

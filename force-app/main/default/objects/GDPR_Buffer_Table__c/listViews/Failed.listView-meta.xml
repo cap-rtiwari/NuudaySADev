@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Failed</fullName>
+    <columns>NAME</columns>
+    <columns>Record_Id__c</columns>
+    <columns>OBJECT_ID</columns>
+    <columns>Object_Name__c</columns>
+    <columns>Operation_Type__c</columns>
+    <columns>Calculation_Attempts__c</columns>
+    <columns>Status__c</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>LAST_UPDATE</columns>
+    <columns>CREATEDBY_USER</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Failed</value>
+    </filters>
+    <label>Failed</label>
+</ListView>

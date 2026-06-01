@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Enable_GDPR_Batch_Execution__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>If true, will allow the GDPR Batch logic(Deletion and Anonymization) to execute. Else, won&apos;t be executed.</description>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <inlineHelpText>If true, will allow the GDPR Batch logic(Deletion and Anonymization) to execute. Else, won&apos;t be executed.</inlineHelpText>
+    <label>Enable GDPR Batch Execution</label>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Go_No_Go_Decision__c</fullName>
+    <label>Go/No-Go Decision</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Go</fullName>
+                <default>false</default>
+                <label>Go</label>
+            </value>
+            <value>
+                <fullName>No-Go</fullName>
+                <default>false</default>
+                <label>No-Go</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

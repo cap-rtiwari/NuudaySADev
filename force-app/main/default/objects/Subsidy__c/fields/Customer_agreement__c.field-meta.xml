@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_agreement__c</fullName>
+    <description>Request#: SFT-144 
+CreatedBy: Frederik Kastrup Nissen
+Build Team: Agile Squad# 1 
+Purpose: Used show/hide button for document generation for subsidy requests enterprise solutions</description>
+    <externalId>false</externalId>
+    <formula>IF((ISPICKVAL( Status__c, &quot;Approved&quot;) || ISPICKVAL( Status__c, &quot;Fulfilled&quot;)),HYPERLINK(&quot;/apex/APXTConga4__Conga_Composer?SolMgr=1&amp;serverUrl=API.Partner_Server_URL_370&amp;Id=&quot;+Id+&quot;&amp;QueryId=0Q_342UAY075174?ParentId=&quot;+Id+&quot;&amp;DS7=13&amp;UF0=1&amp;MFTS0=Status__c&amp;MFTSValue0=Awaiting customer signature&amp;AC0=1&amp;Culture=da-DK&amp;QMode=Chatter&amp;OFN=&quot;+Account__c+&quot;+-+Aftaleudskrift+til+kunde+og+CM&amp;TemplateId=0T_240UAY689418&quot;, IMAGE(&quot;/resource/1527083828000/Aftaleudskrift&quot;, &quot;Aftaleudskrift&quot;, 31, 99)), Image(&quot;/resource/1527083828000/Aftaleudskrift_greyed_out&quot;, &quot;Aftaleudskrift&quot;, 31, 99))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Document can only be generated once subsidy request is approved</inlineHelpText>
+    <label>Customer agreement</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

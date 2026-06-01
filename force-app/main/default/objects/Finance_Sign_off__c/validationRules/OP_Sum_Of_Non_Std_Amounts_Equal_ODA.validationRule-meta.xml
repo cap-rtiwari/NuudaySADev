@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OP_Sum_Of_Non_Std_Amounts_Equal_ODA</fullName>
+    <active>true</active>
+    <description>Release: Wave 2</description>
+    <errorConditionFormula>AND(
+	
+	RecordType.DeveloperName = &apos;Payment_Plan_Approval&apos;,
+	OR(
+		(BLANKVALUE(DK_Agreement_Is_Signed_Off__c,0)&lt;&gt;0),
+		(BLANKVALUE(Customer_Approved_Design_DKK__c,0)&lt;&gt;0),
+		(BLANKVALUE(DDK_Equipment_Delivery__c,0)&lt;&gt;0),
+		(BLANKVALUE(DKK_Operational_delivery__c,0)&lt;&gt;0),
+		(BLANKVALUE(DKK_Customer_Approves_Deliv__c,0)&lt;&gt;0),
+		(BLANKVALUE(Non_Standard_DKK_Other_1__c,0)&lt;&gt;0)
+	),
+	(
+		((BLANKVALUE(DK_Agreement_Is_Signed_Off__c,0)) +
+		(BLANKVALUE(Customer_Approved_Design_DKK__c,0)) +
+		(BLANKVALUE(DDK_Equipment_Delivery__c,0)) +
+		(BLANKVALUE(DKK_Operational_delivery__c,0)) +
+		(BLANKVALUE(DKK_Customer_Approves_Deliv__c,0)) +
+		(BLANKVALUE(Non_Standard_DKK_Other_1__c,0))) &lt;&gt; BLANKVALUE(Opportunity_Delivery_Amount__c,0)
+	),NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorMessage>Sum of Non - Standard Operator Amounts (if filled) should equal Opportunity Delivery Amount</errorMessage>
+</ValidationRule>

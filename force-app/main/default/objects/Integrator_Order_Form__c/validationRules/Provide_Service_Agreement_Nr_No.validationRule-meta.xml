@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Provide_Service_Agreement_Nr_No</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL( Service_on_Existing_Agreement__c , &apos;No&apos;) , NOT(ISBLANK( Service_Agreement_Nr__c ) ),NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorDisplayField>Service_Agreement_Nr__c</errorDisplayField>
+    <errorMessage>No need to enter Service Agreement Nr.</errorMessage>
+</ValidationRule>

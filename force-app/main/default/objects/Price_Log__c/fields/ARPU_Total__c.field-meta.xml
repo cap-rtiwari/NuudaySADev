@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ARPU_Total__c</fullName>
+    <description>SFT-2076</description>
+    <formula>Subscription_Price__c+DK_Voice_Price__c+DK_SMS_Price__c+DK_MMS_Price__c+DK_Data_Price__c+DK_to_EU_Voice_Price__c+DK_to_EU_ROW_Voice_Price__c+DK_to_EU_ROW_SMS_Price__c+EU_Data_Price__c+USA_Voice_Price__c+USA_Data_Price__c+SMS_USA_Price__c+MMS_USA_Price__c+ROW_Voice_Price__c+ROW_Data_Price__c+SMS_ROW_Price__c+MMS_ROW_Price__c+National_Voice_Data_Price__c+DK_to_International_Voice_Data_Price__c+EU_roaming_Voice_Data_Price__c+ROW_Roaming_Voice_Data_Price__c+Voucher_price_per_Sim__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Combination of all price fields</inlineHelpText>
+    <label>ARPU Total</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

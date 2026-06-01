@@ -1,0 +1,33 @@
+<aura:component implements="flexipage:availableForAllPageTypes,force:hasRecordId" controller="ABSProductController">
+    <aura:attribute name="headerText" type="String"/>
+    <aura:attribute name="fieldsToDisplay" type="String"/>
+    <aura:attribute name="fieldsToDisplayList" type="List"/>
+    <aura:attribute name="fieldsToLookUpToDisplay" type="List"/>    
+    <c:LEXBase aura:id="LEXBase" />    
+
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/> 
+    <aura:if isTrue="{!not(empty(v.fieldsToDisplayList))}">
+        <div class="slds-size_1-of-1">
+            <div class="slds-box">
+                <lightning:recordViewForm recordId="{!v.recordId}" objectApiName="ABSplan_Product__c">
+                    <!-- Header displaying the designer attribute v.headerText-->         
+                    <div class="slds-page-header" role="banner">
+                        <p>{!v.headerText}</p>
+                    </div>
+                    <!-- Details section displaying the fields that have a value-->
+                    <lightning:layout horizontalAlign="space" verticalAlign="center" multipleRows="true">
+                        <aura:iteration items="{!v.fieldsToDisplayList}" var="field">
+                            <lightning:layoutItem flexibility="auto" size="12" smallDeviceSize="12" mediumDeviceSize="6" largeDeviceSize="6" padding="horizontal-medium">
+                                <lightning:outputField fieldName="{!field}"/>
+                            </lightning:layoutItem>
+                        </aura:iteration>
+                        <aura:if isTrue="{!v.fieldsToDisplayList.length % 2 ==1}">
+                                <lightning:layoutItem flexibility="auto" size="12" smallDeviceSize="12" mediumDeviceSize="6" largeDeviceSize="6" padding="horizontal-medium"></lightning:layoutItem>
+                        </aura:if> 
+                        
+                    </lightning:layout>
+                </lightning:recordViewForm>
+            </div>
+        </div>
+    </aura:if>
+</aura:component>

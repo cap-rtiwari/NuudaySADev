@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Message_to_the_customer_1__c</fullName>
+    <description>This is where the exact message to the customer about the campaign is put in - it might be on parent/campaign/acm level
+30th September: Change to TextArea(Long) with 500 characters once MA_CreateOpportunity process is shut down.</description>
+    <externalId>false</externalId>
+    <label>Message to the customer 1</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

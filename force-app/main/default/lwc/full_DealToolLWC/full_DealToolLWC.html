@@ -1,0 +1,21 @@
+<template>
+    <span class={cssDisplay} >
+            <lightning-spinner alternative-text="Loading..."></lightning-spinner>
+        </span>
+    <template if:true={hasRecords}>
+        <lightning-card  title="Data">
+            <p class="slds-p-horizontal_small">
+                Når Deal Tool Excel filen er åben, kan aktive LID'er fra de underliggende accounts importeres ind i Excel filen ved at klikke på ikonet (Hent underliggende accounts):<br/><br/>
+                <img src={accountsBelowImage} style="height:8em"><br/><br/>
+            </p>
+            <div class="slds-p-horizontal_small">
+                <lightning-datatable
+                    key-field="id"
+                    data={AcctsNLidswrapperList}
+                    columns={accountColumns}
+                    hide-checkbox-column="true" >
+                </lightning-datatable>
+            </div>
+        </lightning-card><br/>
+    </template>
+</template>

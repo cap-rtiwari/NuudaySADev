@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status__c</fullName>
+    <description>R-056449 
+Today, we &quot;only&quot; have the option to create a &apos;konkurrent kontrakt&apos;, but when we win the account it is not possible to delete, set as won etc. It provides a challenge in regards to &quot;not&quot; WB potential Accounts as they remain on the list of &apos;konkurrent kontrakter&apos; which effects planning negatively.</description>
+    <label>Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Active</fullName>
+                <default>true</default>
+                <label>Active</label>
+            </value>
+            <value>
+                <fullName>In-active</fullName>
+                <default>false</default>
+                <label>In-active</label>
+            </value>
+            <value>
+                <fullName>Auto-expired</fullName>
+                <default>false</default>
+                <label>Auto-expired</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

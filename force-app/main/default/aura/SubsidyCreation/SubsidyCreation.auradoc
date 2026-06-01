@@ -1,0 +1,7 @@
+<aura:documentation>
+	<aura:description>Subsidy Record Creation</aura:description>
+	<aura:example name="SubsidyCreation" ref="c:SubsidyCreation" label="Label">
+		<h5>This component fetches the record id of the opportunity along with the Head Segment and Segment Type of the account.</h5>
+        <p>On clicking the New Subsidy quick action on opportunity, it will open up the subsidy creation page depending on head segment and segment type of the customer.</p>
+	</aura:example>
+</aura:documentation>

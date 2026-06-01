@@ -1,0 +1,82 @@
+<!--
+- Author : Srinath Vallab (Accenture), Uday Kumar Karekallu (Nudday)
+- Squad: Sales Fulfillment
+- Date :  November, 2019.
+- Purpose : Component that show all the relevant information on the customer agreement 
+-->
+
+<aura:component controller="Full_ProductOverviewMainCmpCtrl" implements="flexipage:availableForAllPageTypes,force:hasRecordId,lightning:isUrlAddressable" >
+   <c:LEXBase aura:id="LEXBase" />
+   <aura:attribute name="id" type="String"></aura:attribute>
+   <aura:attribute name="absPlanId" type="String"></aura:attribute>
+   <aura:attribute name="accountId" type="String"></aura:attribute>
+   <aura:attribute name="tokenId" type="String"></aura:attribute>
+   <aura:attribute name="sections" type="object"></aura:attribute>
+   <aura:attribute name="absRecord" type="Object"/>
+   <aura:attribute name="recordLoadError" type="String"/>
+   <aura:attribute name="isRecordAvailable" type="boolean" default = "false"/>
+   <lightning:workspaceAPI aura:id="workspace" />
+   <aura:handler name="change" value="{!v.pageReference}" action="{!c.reInit}" />
+
+   <force:recordData aura:id="absRecordLoader"
+      recordId="{!v.absPlanId}"
+      fields="Name,Account__r.Name,RecordType.Name"
+      targetFields="{!v.absRecord}"
+      targetError="{!v.recordLoadError}"
+   />
+
+   <aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+   <aura:if isTrue="{!v.isRecordAvailable}">
+   <div class="slds-page-header slds-scrollable_none">
+      <div class="slds-page-header__row">
+         <div class="slds-page-header__col-title">
+            <div class="slds-media">
+               <div class="slds-media__figure">
+                  <span class="slds-icon_container" title='{!$Label.c.Customer_Agreement_Products}'>
+                     <lightning:icon iconName="custom:custom32"/>
+                     <span class="slds-assistive-text">{!$Label.c.Customer_Agreement_Products}</span>
+                  </span>
+               </div>
+               <div class="slds-media__body">
+                  <div class="slds-page-header__name">
+                     <div class="slds-page-header__name-title">
+                        <aura:if isTrue="{!v.absRecord.RecordType.Name!=null}">
+                        <h1>
+                           <span class="slds-page-header__title slds-truncate" >{!v.absRecord.Name} ({!v.absRecord.RecordType.Name})</span>
+                        </h1>
+                     </aura:if>
+                     </div>
+                  </div>
+                  <p class="slds-page-header__name-meta">{!v.absRecord.Account__r.Name}</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <div class="slds-box whitebackground">
+         <aura:if isTrue="{!v.tokenId !=null}">
+               <div>
+                     <c:Full_TokenOnProductOverview tokenId='{!v.tokenId}' />
+               </div>
+            </aura:if>
+      <aura:if isTrue="{!v.accountId !=null}">
+         <div>
+            <c:full_NSTOnProductOverview accountId='{!v.accountId}' absPlanId ='{!v.absPlanId}' />
+         </div>
+      </aura:if>
+         <div class="slds-align_absolute-left slds-text-heading_medium slds-p-top_small"  > {!$Label.c.Product_Information} </div>
+         <aura:iteration items="{!v.sections}" var="section">
+            <c:ABSPlan_ProductOverview recordId='{!v.absPlanId}'
+            headerText='{!section.sectionName}'
+            fieldsToDisplay='{!section.fieldsToDisplay}'
+            />
+         </aura:iteration>
+         <c:Full_FilesRelatedListCmp absPlanId='{!v.absPlanId}'/>
+
+         <div class="slds-align_absolute-left slds-text-heading_medium slds-p-top_small" > {!$Label.c.Accounts_Association} </div>
+         <c:full_AssociatedAccountsOnABS absPlanId='{!v.absPlanId}' headerText='Associated Accounts'/>
+         
+      
+   </div>
+</aura:if>
+</aura:component>

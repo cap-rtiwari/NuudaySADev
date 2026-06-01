@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stamping_Condition__c</fullName>
+    <description>This field holds a condition of when the APEX class should populate the current record. A null value in this field indicates that this object would be populated without condition when the APEX class has been triggered to run for this record.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>e.g. IsInactive__c=true</inlineHelpText>
+    <label>Stamping Condition</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

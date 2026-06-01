@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Logo_URL_sf__c</fullName>
+    <description>This fields holds the URL of this Accounts logo. The logo is then displayed on the layout via a formula field. The value of this field is needed if the logo needs to be merged into the conga composer template.</description>
+    <externalId>false</externalId>
+    <label>Logo URL_sf</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

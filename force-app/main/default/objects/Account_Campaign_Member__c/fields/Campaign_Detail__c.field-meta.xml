@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Campaign_Detail__c</fullName>
+    <description>This field is created for BS reporting purpose only as per the Request - R-052268. Not to be displayed on the page layout.
+30th September: Formula is changed so display the campaign name instead of parent campaign. This was the change suggested by Michael Andersen (ANDMIC@tdc.dk), Christina Langthjem Andersen (CLAN@tdc,dk) and Daniel Vilstrup Christensen (DVC@tdc.dk). Do not add to pagelayout now as the standard Campaign field can be used in place of this.</description>
+    <externalId>false</externalId>
+    <formula>Campaign__r.Name</formula>
+    <label>Campaign Detail</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

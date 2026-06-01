@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Contains the relationship names of the child records to consider when deactivating Contact records in the Apex batch lass ServiceContactDeactivationBatch. 
+Make sure to name the records in this Metadata with the (child) relationship plural name - otherwise the query for getting the child relations for the Contact will fail.
+Check existing records for help - and try to do this query in advance: &apos;SELECT Id, (SELECT Id FROM &lt;NEW CHILD RELATIONSHIP NAME&gt;) FROM Contact&apos;
+When you make changes to these records, always run all test methods in ServiceContactDeactivationBatchTest to ensure the batch job still works.
+SFT-1172</description>
+    <label>Contact deactivation relation</label>
+    <pluralLabel>Contact deactivation relations</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

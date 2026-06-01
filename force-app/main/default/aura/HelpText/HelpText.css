@@ -1,0 +1,24 @@
+/*toggleCss.css*/
+ .THIS.toggle {
+   display: none;
+ }
+.THIS.leftLargeStyle{
+    top:-2.8em;
+    right:-27.7em;
+}
+.THIS.leftMediumStyle{
+    top:-2.8em;
+    right:-21.6em;
+}
+.THIS.leftSmallStyle{
+    top:-2.8em;
+    right:-15.4em;
+}
+.THIS.rightStyle{
+    top:-2.8em;
+    right:-0.6em;
+}
+.THIS.commentStyle{
+    top: -3.8em;
+    left: 5.15em;
+}

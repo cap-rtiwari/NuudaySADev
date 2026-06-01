@@ -1,0 +1,61 @@
+<!--
+        * Author: Neelesh Bhargava
+		* Date: 04-01-2022
+		* Description: This componet will be used for defaulting the standard terms, campaigns on the quote in the first column. 
+        * User Story :SFT-5824
+		*
+-->
+<template>
+    <lightning-card>
+        <div class="slds-card">
+            <div class="slds-card__header slds-grid">
+                <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                    <div class="slds-media__figure">
+                        <lightning-icon icon-name="custom:custom109" title="Campaign"></lightning-icon> 
+                    </div>
+                    <div class="slds-media__body">
+                        <h2 class="slds-card__header-title">
+                            <a href="#" class="slds-card__header-link slds-truncate">
+                                <span>{label.subTitle}: {campaignValue}</span>
+                            </a>
+                        </h2>
+                    </div>
+                </header>
+            </div>
+        </div>
+            <lightning-combobox name="subscriptionTerm" 
+                            label={label.subscriptionTerm} 
+                            placeholder={label.selectSubscriptionTerm} 
+                            value={subscriptionTermValue} 
+                            options={subScriptionTermOptions}
+                            disabled
+                            class="slds-p-left_x-small slds-p-right_x-small slds-p-bottom_x-small">
+            </lightning-combobox>
+            <lightning-input type="checkbox" 
+                         label={label.standardDiscount} 
+                         checked={standardCheckbox} 
+                         disabled
+                         class="slds-p-left_x-small slds-p-right_x-small slds-p-bottom_x-small">
+            </lightning-input> 
+            <lightning-combobox name="progress" 
+                            label={label.chooseCampaign} 
+                            value={campaignValue} 
+                            placeholder={label.selectCampaign} 
+                            options={campaignOptions} 
+                            disabled
+                            class="slds-p-left_x-small slds-p-right_x-small slds-p-bottom_x-small">
+            </lightning-combobox>
+            <template if:true={showResultFlag}>
+                <div class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+                    <lightning-datatable 
+                        key-field="id" 
+                        columns={displayColumns} 
+                        data={displayResult} 
+                        hide-checkbox-column
+                        column-widths-mode="auto"
+                        class="slds-p-left_x-small slds-p-right_x-small slds-p-bottom_x-small">
+                    </lightning-datatable> 
+                </div>
+            </template>    
+    </lightning-card>
+</template>

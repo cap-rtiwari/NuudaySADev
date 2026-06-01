@@ -1,0 +1,30 @@
+<!--
+- Authors	:Robbert Dekker//Shravan Kumar Rachapalli	
+- Date		:26 November, 2018
+- Purpose	:Lightning component that can convert leads,  Which can also be added as lightning action. This Component will do a Quick lead conversion with just a single button click.    
+      		- Converts lead to Account, Contact and Opportunity.
+			- Does not send an email to lead Owner.
+-->
+<aura:component implements="force:appHostable,flexipage:availableForAllPageTypes,force:lightningQuickActionWithoutHeader,force:hasRecordId" controller="QuickLeadConvert">
+    <aura:attribute name="recordId" type="String" />
+    
+    <c:LEXBase aura:id="LEXBase" />
+    
+    <div class ="container" style="position:relative">
+    <div aura:id="spinner" class="slds-hide" >   
+            <lightning:spinner variant="brand" size="large"  /> 
+        </div>
+        <header class="slds-modal__header" >
+               <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">Lead Conversion</h2>
+      </header>
+          <div class="slds-modal__content slds-p-around_medium" >
+	            <p>{!$Label.c.Lead_Conversion_Warning_Message}</p>
+              	<p></p>
+          </div>
+
+          <footer class="slds-modal__footer">
+          <lightning:button variant="neutral" label="{!$Label.c.Cancel}" onclick="{!c.onCancel}"/>		
+          <lightning:button disabled="false" variant="brand" label="{!$Label.c.Convert}" onclick="{!c.onSubmit}"/>
+          </footer>
+        </div>
+      </aura:component>

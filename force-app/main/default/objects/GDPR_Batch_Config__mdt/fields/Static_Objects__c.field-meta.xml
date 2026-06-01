@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Static_Objects__c</fullName>
+    <description>Text field holding objects seperated by comma.
+Has Order of Execution of objects to run Deletion Batch for Static objects</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <inlineHelpText>Text field holding objects seperated by comma.
+Has Order of Execution of objects to run Deletion Batch for Static objects</inlineHelpText>
+    <label>Static Objects</label>
+    <length>32768</length>
+    <type>LongTextArea</type>
+    <visibleLines>10</visibleLines>
+</CustomField>

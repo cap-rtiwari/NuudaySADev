@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Discount_Prisaftale_Mobile_CU</fullName>
+    <active>true</active>
+    <description>Discount: If &quot;Prisaftale&quot; - Then Price Agreement Number is required</description>
+    <errorConditionFormula>AND(RecordType.DeveloperName =&quot;Mobile_CU&quot;,
+ISPICKVAL( Discount_Scale_mobil__c , &quot;Prisaftale&quot;),
+ ISBLANK( Priceagreement_number__c  ),
+ 
+NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorDisplayField>Priceagreement_number__c</errorDisplayField>
+    <errorMessage>Price agreement number is required if &apos;Prisaftale&apos; is selected</errorMessage>
+</ValidationRule>

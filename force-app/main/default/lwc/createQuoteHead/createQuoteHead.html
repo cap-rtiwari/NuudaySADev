@@ -1,0 +1,34 @@
+<template>
+    <div if:true={isLoading} style="height: 200px; position:relative">
+      <lightning-spinner variant="base" size="medium"></lightning-spinner>
+    </div>
+    <lightning-quick-action-panel header={label.newQuote}>
+        <div class="slds-is-relative">
+            <div if:true={spinnerSave}>
+                <lightning-spinner variant="brand" size="medium"> 
+                </lightning-spinner>    
+            </div>
+            <lightning-record-edit-form object-api-name='SBQQ__Quote__c' onsuccess={handleSuccess} onerror={handleError} onchange={handleChange}>
+                <div class="slds-grid">
+                    <div class="slds-col slds-size_1-of-2">
+                        <lightning-input-field field-name="SBQQ__Primary__c" value={primary} required="true" > </lightning-input-field>
+                        <lightning-input-field field-name="SBQQ__Account__c" value={accountId}> </lightning-input-field>
+                        <lightning-input-field field-name="SBQQ__Opportunity2__c" value={opportunityId}> </lightning-input-field>
+                        <lightning-input-field field-name="Primary_Contact__c" value={primaryContact} disabled=true> </lightning-input-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-2">
+                        <lightning-input-field field-name="SBQQ__StartDate__c" value={startDate}> </lightning-input-field>
+                        <lightning-input-field field-name="SBQQ__SubscriptionTerm__c" required="true" value={duration} > </lightning-input-field>
+                        <lightning-input-field field-name="ApplyStandardDiscount__c"> </lightning-input-field>
+                        <lightning-input-field field-name="Contract_Startdate__c" > </lightning-input-field>
+                    </div>
+                </div>
+                        <div class="slds-m-top_large slds-grid slds-grid_align-center slds-align–absolute-center">
+                            <lightning-button variant="Normal"  type="cancel" label={label.cancel} onclick={handleCancel}></lightning-button>
+                            &nbsp;&nbsp; 
+                            <lightning-button variant="brand"  type="submit" label={label.save} disabled={disabled} onclick={handleSubmit}></lightning-button>
+                        </div>
+            </lightning-record-edit-form>
+        </div>
+    </lightning-quick-action-panel>
+</template>

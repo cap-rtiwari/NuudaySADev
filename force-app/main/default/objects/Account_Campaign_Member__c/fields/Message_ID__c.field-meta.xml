@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Message_ID__c</fullName>
+    <description>Marketing Automation project - used for email campaigns to relate UBX Email Activities.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Marketing Automation project - used for email campaigns to relate UBX Email Activities.</inlineHelpText>
+    <label>Message ID</label>
+    <length>20</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

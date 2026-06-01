@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CannotcreateSubsidiesonEnterpriseAccount</fullName>
+    <active>false</active>
+    <description>Request#: SFT-144 
+CreatedBy: Shravan Kumar Rachapalli 
+Purpose: Validation to force users to create a Subsidy Request through a Bid Intelligence Case for Enterprise Solutions</description>
+    <errorConditionFormula>ISNEW() &amp;&amp; Account_Name__r.Segment_Level2__c = &apos;KA&apos; &amp;&amp;  isEnterprise__c  = FALSE</errorConditionFormula>
+    <errorMessage>You can create subsidies on enterprise customers only from bid intelligence cases.</errorMessage>
+</ValidationRule>

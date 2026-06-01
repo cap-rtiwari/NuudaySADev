@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CannotCreateLineItemsforApprovedSubsidy</fullName>
+    <active>true</active>
+    <description>Request#: SFT-142/SFT-143 
+CreatedBy: Shravan Kumar Rachapalli 
+Purpose: Validation to restrict the users entering line items for approved/fulfilled subsidies.</description>
+    <errorConditionFormula>AND(ISPICKVAL( Terminaltilskud__r.Status__c , &quot;Approved&quot;), RecordType.DeveloperName != &apos;Subsidy_Line_Item_Fulfillment&apos; ,RecordType.DeveloperName != &apos;Subsidy_Line_Item_SMB&apos;)|| ISPICKVAL( Terminaltilskud__r.Status__c , &quot;Fulfilled&quot;)</errorConditionFormula>
+    <errorMessage>You cannot create subsidy line items for approved subsidies</errorMessage>
+</ValidationRule>

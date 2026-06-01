@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Price_Agreement__c</fullName>
+    <description>Price agreement applicable for accounts</description>
+    <label>Price Agreement</label>
+    <referenceTo>Price_Agreement__c</referenceTo>
+    <relationshipLabel>Account_PriceAgreements</relationshipLabel>
+    <relationshipName>Account_PriceAgreements</relationshipName>
+    <relationshipOrder>1</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

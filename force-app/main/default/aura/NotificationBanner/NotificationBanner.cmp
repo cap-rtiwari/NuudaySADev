@@ -1,0 +1,49 @@
+<!--
+- Author	:Frederik Kastrup Nissen
+- Date		:21 Jan, 2019
+- Purpose	:Component used to display toast messages on different objects. 
+    Is able to query DB for specific conditions to trigger a toast.
+    Drag component onto Lightning Page and set Design Attributes
+
+- Last Modified By			:Manas Kumar Behera
+- Last Modified Date		:Need to mentioned the Release date
+- Modification Purpose		:No need to call server side controller if we dont want construct a query.
+       						:Introduce the Count comparision functionality
+
+- Version                   :2024-06-28
+- Modified By               :David Wiklund
+- Modification purpose      :Changed toast callout to not use lex since that doesn't use duration
+-->
+
+<aura:component controller ="NotificationBanner" implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId"  access="global" >
+    <aura:attribute name="record" type="Object"/>
+    <aura:attribute name="simpleRecord" type="Object"/>
+    <aura:attribute name="recordError" type="String"/>
+
+
+    <aura:attribute name ="type" type="String"/>
+    <aura:attribute name ="mode" type="String"/>
+    <aura:attribute name ="title" type="String"/>
+    <aura:attribute name ="message" type="String"/>
+    <aura:attribute name ="duration" type="Integer"/>
+    <aura:attribute name ="name" type="String"/>
+    <aura:attribute name ="Operator" type="String"/>
+    <aura:attribute name ="FROM" type="String"/>
+    <aura:attribute name ="WHERE" type="String"/>
+    <aura:attribute name ="LookupFieldName" type="String"/>
+    <aura:attribute name ="Count" type="String" default="0"/>
+
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+
+    <force:recordData aura:id="recordLoader"
+                      fields="Name"
+                      recordId="{!v.recordId}"
+                      targetFields="{!v.simpleRecord}"
+                      targetError="{!v.recordError}"
+                      recordUpdated="{!c.handleRecordUpdated}"
+    />
+
+
+
+ 	<c:LEXBase aura:id="LEXBase" />
+</aura:component>

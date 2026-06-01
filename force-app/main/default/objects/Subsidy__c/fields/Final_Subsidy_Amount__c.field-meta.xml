@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Final_Subsidy_Amount__c</fullName>
+    <description>Final Subsidy amount entered. If Standard it is Auto approved. Else has to be sent for approval.</description>
+    <inlineHelpText>This field should NOT be filled out yet - only once you have created the subsidy. It&apos;s only shown because we were not able to remove the field from this layout.</inlineHelpText>
+    <label>Final Subsidy Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

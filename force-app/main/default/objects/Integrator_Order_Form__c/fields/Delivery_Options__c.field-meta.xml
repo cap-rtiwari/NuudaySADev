@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Delivery_Options__c</fullName>
+    <label>Delivery Options</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Delvis levering af HW/SW (leveringstidspunkt = faktureringstidspunkt)</fullName>
+                <default>false</default>
+                <label>Delvis levering af HW/SW (leveringstidspunkt = faktureringstidspunkt)</label>
+            </value>
+            <value>
+                <fullName>Komplet levering af alt HW/SW på én gang (fakturering efter fuld levering)</fullName>
+                <default>false</default>
+                <label>Komplet levering af alt HW/SW på én gang (fakturering efter fuld levering)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

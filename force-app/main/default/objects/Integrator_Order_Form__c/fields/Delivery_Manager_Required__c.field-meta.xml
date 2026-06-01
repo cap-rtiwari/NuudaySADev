@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Delivery_Manager_Required__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Delivery Manager koordinerer dit salg og sikrer, at TDC lever op til kundens specifikke krav. Kun tilgængelig på store løsningssalg. Husk, at ressourcen koster penge og skal sælges til kunden</inlineHelpText>
+    <label>Delivery Manager Required</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

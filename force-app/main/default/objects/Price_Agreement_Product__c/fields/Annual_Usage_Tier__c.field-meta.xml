@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Annual_Usage_Tier__c</fullName>
+    <description>Let&apos;s the User set the annual usage bracket this particular promotion targets. Read by formula fields to set values and used in the PromotionKey to prevent overlapping/duplicate records.</description>
+    <inlineHelpText>Please set the Annual Usage Tier this promotion applies to.</inlineHelpText>
+    <label>Annual Usage</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>0-39999</fullName>
+                <default>false</default>
+                <label>step 1 (0-39999)</label>
+            </value>
+            <value>
+                <fullName>40000-79999</fullName>
+                <default>false</default>
+                <label>step 2 (40000-79999)</label>
+            </value>
+            <value>
+                <fullName>80000-179999</fullName>
+                <default>false</default>
+                <label>step 3 (80000-179999)</label>
+            </value>
+            <value>
+                <fullName>180000-349999</fullName>
+                <default>false</default>
+                <label>step 4 (180000-349999)</label>
+            </value>
+            <value>
+                <fullName>350000-699999</fullName>
+                <default>false</default>
+                <label>step 5 (350000-699999)</label>
+            </value>
+            <value>
+                <fullName>700000+</fullName>
+                <default>false</default>
+                <label>step 6 (700000+)</label>
+            </value>
+            <value>
+                <fullName>0-90000000</fullName>
+                <default>false</default>
+                <label>step 7 (0-90000000)</label>
+            </value>
+            <value>
+                <fullName>090000000</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>0-90000000</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

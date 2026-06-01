@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Non_Standard_Subsidy_Amount_Entered__c</fullName>
+    <formula>IF(Non_Standard_Subsidy_Allowed__c &amp;&amp; Final_Subsidy_Amount__c &gt; Standard_Subsidy_Limit__c ,true,false)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Non Standard Subsidy Amount Entered?</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

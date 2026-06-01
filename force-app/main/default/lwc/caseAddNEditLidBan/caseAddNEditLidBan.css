@@ -1,0 +1,15 @@
+.lid-help-text {
+    position: absolute;
+    top: 0.4rem;
+    left: 3.4rem; 
+}
+.lid-help-textarea {
+    position: absolute;
+    top: 10.4rem;
+    left: 3.4rem; 
+}
+.ban-help-text {
+    position: absolute;
+    top: 0.4rem;
+    left: 12.8rem; 
+}

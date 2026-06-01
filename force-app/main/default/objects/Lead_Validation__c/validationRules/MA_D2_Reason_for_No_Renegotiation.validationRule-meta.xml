@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MA_D2_Reason_for_No_Renegotiation</fullName>
+    <active>true</active>
+    <description>Release: Marketing Automation Drop 2.
+For No renegotiation: When Renegotiate or not is set to &quot;No renegotiation&quot; the field &quot;Reason not to renegotiate&quot; has to be set as well</description>
+    <errorConditionFormula>AND( ISPICKVAL( Renegotiate_or_not__c , &quot;Ej genforhandles&quot;), 
+(ISBLANK( TEXT(Reason_not_to_renegotiate__c))),NOT($Permission.Circumvent_Validation_rules))</errorConditionFormula>
+    <errorMessage>For No renegotiation, &quot;Reason not to renegotiate&quot; is mandatory</errorMessage>
+</ValidationRule>

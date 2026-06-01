@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fulfillment_Status__c</fullName>
+    <description>Request#: SFT-142
+CreatedBy: Shravan Kumar Rachapalli 
+Build Team: Agile Squad# 1 
+Purpose: This field stores the status of the fulfillment for Medium Customer&apos;s Subsidy Request.</description>
+    <externalId>false</externalId>
+    <formula>IF( RecordTypeId = &quot;0124E0000009g53&quot; &amp;&amp; ISPICKVAL(Status__c,&quot;Approved&quot;), &quot;Sendt til udførsel&quot;,  IF(RecordTypeId = &quot;0124E0000009g53&quot; &amp;&amp; ISPICKVAL(Status__c,&quot;Fulfilled&quot;), &quot;Udført i Navision&quot;, &quot;&quot;) )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Fulfillment Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

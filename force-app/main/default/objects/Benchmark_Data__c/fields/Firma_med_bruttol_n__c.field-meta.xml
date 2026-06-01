@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Firma_med_bruttol_n__c</fullName>
+    <description>Andel af firmaer der ikke anvender bruttoløn i benchmark</description>
+    <label>Firma_med_bruttoløn</label>
+    <precision>5</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Percent</type>
+</CustomField>

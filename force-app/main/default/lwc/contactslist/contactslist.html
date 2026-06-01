@@ -1,0 +1,20 @@
+<template>
+    <lightning-card  variant="Narrow"  title={lightningCardTitle} icon-name='standard:contact'>
+        <template if:true={primaryContactAvailable}>
+            <lightning-layout horizontal-align="center">
+                <img src={primaryContactImage} width="15" height="1"> &nbsp; &nbsp; <b> {label.Primary}  : {primaryContact} </b>
+            </lightning-layout>
+        </template>
+        <template if:false={primaryContactAvailable}>
+            <lightning-layout horizontal-align="center" 
+            style="font-weight:bold;">
+                <b> {label.NoPrimaryContactLinkedAccount} </b>
+            </lightning-layout>
+       </template>  
+        <lightning-button variant="Neutral" label={label.NewButton} title={label.NewButton} onclick={handleNewButtonStandard} slot="actions" class="slds-m-left_x-small slds-float--right "></lightning-button>
+        <lightning-button-icon icon-name="utility:refresh" onclick={refreshTable} alternative-text="Refresh" title={label.RefreshHelpText} slot="actions"></lightning-button-icon>
+    </lightning-card>
+    <!-- Child datatable to display table with values-->
+    <c-datatablelwc config={config} onrowaction={handleRowAction} ontotalrecords={totalRecordsCount}>
+    </c-datatablelwc>
+</template>

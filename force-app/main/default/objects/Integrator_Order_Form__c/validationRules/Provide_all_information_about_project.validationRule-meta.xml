@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Provide_all_information_about_project</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL( Find_Existing_Project__c , &apos;No&apos;), OR( ISBLANK(Project_Name__c),
+ ISBLANK(Project_Contract_Value__c ),
+ ISBLANK(Project_Start_Date__c ),
+ ISBLANK(Project_End_Date__c), 
+ ISBLANK(Text(Project_Type__c)),
+ ISBLANK(Project_Product_Sale_Value__c ),
+ISBLANK(Project_Service_Hours_Value__c ),
+ ISBLANK(Platform_Aastra_Cisco_Avaya_etc__c ),
+ ISBLANK(Core_Product_Groups__c ),
+ ISBLANK(Expected_Cost_of_Sales__c ),
+ ISBLANK(Cost_of_External_Consultants__c ),
+ ISBLANK(Total_of_Sold_Service_Hours__c ),
+ ISBLANK(Sold_Hours_of_Cabling__c ),
+ ISBLANK(Sold_Hours_of_Project_Management__c   )
+ ),NOT($Permission.Circumvent_Validation_rules) )</errorConditionFormula>
+    <errorMessage>Provide value for all the fields in New Project Information Section.</errorMessage>
+</ValidationRule>

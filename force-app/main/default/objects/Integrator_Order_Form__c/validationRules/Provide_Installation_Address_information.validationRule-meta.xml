@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Provide_Installation_Address_information</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( Installation_Address_Same_as_Billing__c =False ,OR( ISBLANK( Installation_Address__c ) , ISBLANK( Installation_City__c ), ISBLANK( Installation_Country__c ) , ISBLANK( Installation_Customer_Name__c )  , ISBLANK( Installation_Postal_Code__c ) 
+),NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorDisplayField>Installation_Address_Same_as_Billing__c</errorDisplayField>
+    <errorMessage>Please either provide Installation Address Same as Delivery or Installation Address and Installation City and Installation Country and Installation Customer Name and Installation Postal Code</errorMessage>
+</ValidationRule>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Subsidy_Line_Amount__c</fullName>
+    <description>Request#: SFT-143 
+CreatedBy: Shravan Kumar Rachapalli 
+Build Team: Agile Squad# 1 
+Purpose: This field stores the total subsidy line amount for each line item.</description>
+    <formula>Nr_of_Subscriptions__c *  Subsidy_Amount__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total Subsidy Line Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

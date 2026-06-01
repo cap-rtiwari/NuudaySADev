@@ -1,0 +1,17 @@
+<!-- c/confirmPriceBookChange.html
+  @description       : The component implements a lightning modal that can be called from other components
+                       to alert the user about the consequences of changing the price book and elicit their acceptance.
+  @author            : rasmus.josefsen@accenture.com
+  @group             : 
+  @last modified on  : 24-04-2023
+  @last modified by  : rasmus.josefsen@accenture.com
+-->
+
+<template>
+    <lightning-modal-header label="Bekæft ændring af prisliste"></lightning-modal-header>
+    <lightning-modal-body>For at kunne lave et tilbud skal prislisten ændres. Denne handling sletter alle produkter fra salgsmuligheden permanent. Vil du fortsætte?</lightning-modal-body>
+    <lightning-modal-footer>
+        <lightning-button label="Cancel and Close" onclick={cancelAction}></lightning-button>
+        <lightning-button label="Save" onclick={approvePricebookChange}></lightning-button>
+    </lightning-modal-footer>
+</template>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Conga_Composer_Aftaleudskrift_til_kunde_og_CM</fullName>
+    <availability>online</availability>
+    <description>Originally created by Conga Solution Manager. Date of last use of Update Button from Conga Solution record: https://tdcerhverv--agiledev1--apxtconga4.cs85.visual.force.com/a4S6E000000A5VrUAK
+02-May-2018 05:26:37 PM</description>
+    <displayType>button</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <height>660</height>
+    <linkType>url</linkType>
+    <masterLabel>Aftaleudskrift til kunde og CM</masterLabel>
+    <openType>noSidebar</openType>
+    <protected>false</protected>
+    <url>/apex/APXTConga4__Conga_Composer?SolMgr=1 
+&amp;serverUrl={!API.Partner_Server_URL_370} 
+&amp;Id={!Subsidy__c.Id} 
+&amp;QueryId=a4M4E0000009AN6?ParentId={!Subsidy__c.Id}
+&amp;DefaultPDF=1
+&amp;DS7=0
+&amp;Culture=en-GB
+&amp;OFN={!Subsidy__c.Account_Name__c}+-+Terminaltilskud+{!Today}   
+&amp;TemplateId=a4M4E0000009AN6</url>
+</WebLink>

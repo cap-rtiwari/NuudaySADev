@@ -1,0 +1,13 @@
+<aura:component implements="lightning:availableForFlowScreens" access="global">
+    <aura:attribute name="textToCopy" type="String" access="global" />
+    <aura:attribute name="buttonLabel" type="String" default="Copy Text" access="global" />
+
+    <div class="slds-p-around_small">
+        <lightning:button 
+            variant="brand" 
+            label="{!v.buttonLabel}" 
+            onclick="{!c.handleCopy}" 
+            iconName="utility:copy_to_clipboard" 
+            iconPosition="left"/>
+    </div>
+</aura:component>

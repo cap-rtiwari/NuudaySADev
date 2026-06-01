@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MSC_Required_based_on_Contract_Term</fullName>
+    <active>true</active>
+    <description>Enter the MSC values based in the contract term.</description>
+    <errorConditionFormula>AND(OR(AND(ISBLANK(MSC_Year1__c)), AND(ISBLANK(MSC_Year2__c),Contract__r.ContractTerm &gt; 12,Contract__r.ContractTerm &lt;= 24),AND(ISBLANK(MSC_Year3__c),Contract__r.ContractTerm &gt; 24)),NOT(Contract__r.MSC_Excluded__c))</errorConditionFormula>
+    <errorMessage>Enter the Minimum spend commitment values for Product groups based the Contract term.</errorMessage>
+</ValidationRule>

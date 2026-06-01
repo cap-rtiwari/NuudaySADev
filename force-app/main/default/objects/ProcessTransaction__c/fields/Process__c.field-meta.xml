@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Process__c</fullName>
+    <description>Release:Wave 1</description>
+    <label>Process</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Salesforce TM Integration</fullName>
+                <default>false</default>
+                <label>Salesforce TM Integration</label>
+            </value>
+            <value>
+                <fullName>Salesforce FAS</fullName>
+                <default>false</default>
+                <label>Salesforce FAS</label>
+            </value>
+            <value>
+                <fullName>Salesforce Online Orders</fullName>
+                <default>false</default>
+                <label>Salesforce Online Orders</label>
+            </value>
+            <value>
+                <fullName>Salesforce GDPR</fullName>
+                <default>false</default>
+                <label>Salesforce GDPR</label>
+            </value>
+            <value>
+                <fullName>Update Expired Contracts</fullName>
+                <default>false</default>
+                <label>Update Expired Contracts</label>
+            </value>
+            <value>
+                <fullName>Salesforce Marketing Automation</fullName>
+                <default>false</default>
+                <label>Salesforce Marketing Automation</label>
+            </value>
+            <value>
+                <fullName>ORDERFORM - Conga http Callout</fullName>
+                <default>false</default>
+                <label>ORDERFORM - Conga http Callout</label>
+            </value>
+            <value>
+                <fullName>BCM Case Creation</fullName>
+                <default>false</default>
+                <label>BCM Case Creation</label>
+            </value>
+            <value>
+                <fullName>Offboarding Contract update 30 days</fullName>
+                <default>false</default>
+                <label>Offboarding Contract update 30 days</label>
+            </value>
+            <value>
+                <fullName>GDPR Buffer Table Create/Update Flow Error</fullName>
+                <default>false</default>
+                <label>GDPR Buffer Table Create/Update Flow Error</label>
+            </value>
+            <value>
+                <fullName>Docusign User deactivation</fullName>
+                <default>false</default>
+                <label>Docusign User deactivation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>SFT-2501</description>
+    <label>Case</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>$Source.Opportunity__c</field>
+            <operation>equals</operation>
+            <valueField>$Source.Opportunity__c</valueField>
+        </filterItems>
+        <filterItems>
+            <field>Case.RecordType.Name</field>
+            <operation>equals</operation>
+            <value>Bid Intelligence Handling</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Case</referenceTo>
+    <relationshipLabel>Price Log</relationshipLabel>
+    <relationshipName>Price_Log</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,14 @@
+<aura:component implements="force:lightningQuickActionWithoutHeader,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId">
+<!--lightning:recordEditForm aura:id="recordCreateForm" objectApiName="Subsidy__c" recordTypeId="0121p000000LUxi"-->
+    
+    <c:LEXBase aura:id="lexbase" />
+    	<aura:attribute name="Record_ID" type="String"/>
+    <aura:handler name="change" value="{!v.simpleRecord}" action="{!c.subsidyCreation}"/>
+    <aura:attribute name="simpleRecord" type="Object"/>
+    <force:recordData aura:id="recordHandler"
+                      recordId="{!v.recordId}"
+                      targetFields="{!v.simpleRecord}"
+                      fields="Current_Segment_Type__c" 
+                      layoutType="FULL" />
+           
+</aura:component>

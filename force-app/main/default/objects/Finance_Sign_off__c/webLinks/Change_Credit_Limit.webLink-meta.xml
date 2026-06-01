@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Change_Credit_Limit</fullName>
+    <availability>online</availability>
+    <description>Creates Credit limit approval type of record under Finance Sign-Off related list.</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>Change Credit Limit</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <requireRowSelection>true</requireRowSelection>
+    <url>/a0g/e?RecordType=012240000002Jgs&amp;CF00N2400000GWzVf={!Account.Name}&amp;CF00N2400000GWzVf_lkid={!Account.Id}&amp;retURL=%2F{!Account.Id}&amp;save_new_url=%2Fa0g%2Fe%3FCF00N2400000GWzVa={!Account.Name}</url>
+</WebLink>

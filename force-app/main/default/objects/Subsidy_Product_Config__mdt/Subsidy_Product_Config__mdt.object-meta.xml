@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>To store all the products that are qualified for Subsidy in SMB and also the configs related to the product to calculate the final subsidy.</description>
+    <label>Subsidy Product Config</label>
+    <pluralLabel>Subsidy Product Configs</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

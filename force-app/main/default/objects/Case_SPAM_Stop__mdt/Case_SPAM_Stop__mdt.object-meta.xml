@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>The Case SPAM stop logic timely resolution of Stop Creation of SPAM Cases. When Customer/Contact or any unknown person sends an email to Shared Mailbox with SPAM criteria which are in either Subject or Description or Supplied Email</description>
+    <label>Case SPAM Stop</label>
+    <pluralLabel>Case SPAM Stops</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

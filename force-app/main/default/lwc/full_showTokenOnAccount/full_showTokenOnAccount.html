@@ -1,0 +1,24 @@
+<!--
+  @File Name          : full_showTokenOnAccount
+  @Description        : SFT-2613: Component for showing the Order Entitlement Token in the Account record page
+  @Author             : Mads Dupont Heidemann 
+  @Group              : Squad Sales Fulfillment
+  @Last Modified By   : ChangeMeIn@UserSettingsUnder.SFDoc
+  @Last Modified On   : 18.12.2019 14.43.55
+  @Modification Log   : 
+  Ver       Date            Author      		    Modification
+  1.0    18.12.2019   Mads Dupont Heidemann     Initial Version
+-->
+
+<template>
+    <div class="related_list_themed_border_top slds-box whiteBackground"> 
+        <lightning-record-view-form
+            record-id={recordId}
+            object-api-name="Account">
+            <div class="slds-box">
+        <lightning-output-field field-name="Order_Entitlement_Token__c">
+        </lightning-output-field>
+            </div>
+        </lightning-record-view-form>
+    </div>
+</template>

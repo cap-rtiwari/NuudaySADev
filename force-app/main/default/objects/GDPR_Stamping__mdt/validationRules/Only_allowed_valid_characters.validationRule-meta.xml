@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Only_allowed_valid_characters</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR( 
+AND( 
+(NOT(REGEX( Base_Stamping_Date_Field_Deletion__c ,&quot;[a-zA-Z_,]+&quot;))), 
+NOT(ISBLANK( Base_Stamping_Date_Field_Deletion__c)) 
+), 
+AND( 
+(NOT(REGEX( Base_Stamping_Date_Field_Anonymize__c ,&quot;[a-zA-Z_,]+&quot;))), 
+NOT(ISBLANK( Base_Stamping_Date_Field_Anonymize__c )) 
+), 
+AND( 
+(NOT(REGEX(Child_Objects_To_Consider_Deletion__c,&quot;[a-zA-Z_:,]+&quot;))), 
+NOT(ISBLANK(Child_Objects_To_Consider_Deletion__c)) 
+),
+AND( 
+(NOT(REGEX(Child_Objects_To_Consider_Anonymize__c,&quot;[a-zA-Z_:,]+&quot;))), 
+NOT(ISBLANK(Child_Objects_To_Consider_Anonymize__c)) 
+), 
+AND( 
+(NOT(REGEX(Related_Child_records_to_stamp_Deletion__c,&quot;[a-zA-Z_:,]+&quot;))), 
+NOT(ISBLANK(Related_Child_records_to_stamp_Deletion__c)) 
+),
+AND( 
+(NOT(REGEX(Related_Child_records_to_stamp_Anonymize__c,&quot;[a-zA-Z_:,]+&quot;))), 
+NOT(ISBLANK(Related_Child_records_to_stamp_Anonymize__c)) 
+) 
+ 
+)</errorConditionFormula>
+    <errorMessage>It appears you used an un-allowed character in your configuration please validate that you have only used A-Z and underscores (&quot;_&quot;) or colon (&quot;:&quot;) in your field values.</errorMessage>
+</ValidationRule>

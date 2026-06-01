@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opportunity_Delivery_Amount__c</fullName>
+    <description>This is the amount of the opportunity (sales), which is releveant for delivery and payment plans</description>
+    <inlineHelpText>Write sum in DKK of one-time deliveries or annual contract value</inlineHelpText>
+    <label>Opportunity Delivery Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

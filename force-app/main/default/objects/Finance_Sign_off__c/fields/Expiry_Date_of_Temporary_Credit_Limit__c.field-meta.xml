@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Expiry_Date_of_Temporary_Credit_Limit__c</fullName>
+    <inlineHelpText>Expiration date of increased credit limit. Select a period to cover the end of the order processing.</inlineHelpText>
+    <label>Expiry Date of Temporary Credit Limit</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,20 @@
+.THIS .popoverclass{
+    width: auto;
+    max-width: 20rem;
+    background: rgb(22, 50, 92);
+    border: 0;
+    
+    position: relative;
+    border-radius: .25rem;
+    min-height: 2rem;
+    z-index: 6000;
+    display: inline-block;
+    box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.16);
+}
+.THIS .spinnerClass{
+    margin-top:-25%;
+}
+.THIS.errorMessageClass{
+    font-size: 1.125rem !important;
+    font-family: 'Salesforce Sans',Arial,sans-serif !important;
+}

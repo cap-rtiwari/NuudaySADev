@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>GDPR_Errors_All</fullName>
+    <columns>NAME</columns>
+    <columns>Request_Details__c</columns>
+    <columns>Response_Details__c</columns>
+    <columns>Error_Message__c</columns>
+    <columns>IsSuccessTransaction__c</columns>
+    <columns>Record_Id__c</columns>
+    <columns>Status_Code__c</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Process__c</field>
+        <operation>equals</operation>
+        <value>Salesforce GDPR</value>
+    </filters>
+    <filters>
+        <field>Status_Code__c</field>
+        <operation>notEqual</operation>
+        <value>UNABLE_TO_LOCK_ROW</value>
+    </filters>
+    <filters>
+        <field>CREATED_DATE</field>
+        <operation>greaterThan</operation>
+        <value>9/20/2020 12:00 AM</value>
+    </filters>
+    <filters>
+        <field>Status_Code__c</field>
+        <operation>notEqual</operation>
+        <value>DELETE_FAILED</value>
+    </filters>
+    <label>GDPR Errors (not record Lock)</label>
+</ListView>

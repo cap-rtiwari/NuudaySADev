@@ -1,0 +1,58 @@
+<!--
+  @File Name          : full_NonStandardTermsForAccount.html
+  @Description        : 
+  @Author             : Srinath Vallab
+  @Group              : 
+  @Last Modified By   : Srinath Vallab
+  @Last Modified On   : 12/13/2019, 10:31:13 AM
+  @Modification Log   : 
+  Ver       Date            Author      		    Modification
+  1.0    12/13/2019   Srinath Vallab     Added Other Non Standard Terms column to the lightning data table.
+-->
+<template>
+    <div class="related_list_themed_border_top slds-box">
+    <div class="slds-card__header">
+        <!-- Header displaying the designer attribute v.headerText-->         
+            <article>
+                    <p><span class="slds-form-element right-align" >  
+                    <label class="slds-checkbox_toggle slds-grid">
+
+                            <span class="slds-media__figure">
+                                    <span class="slds-icon_container slds-icon-standard-account" title={label.Non_Standard_Terms}>
+                                        <lightning-icon class="blue-background" icon-name="standard:account" alternative-text={label.Non_Standard_Terms} variant="inverse" size="small"></lightning-icon>
+                                      <span class="slds-assistive-text">{label.Non_Standard_Terms}</span>
+                                    </span>
+                                </span>
+
+
+                     <span class="slds-card__header-title slds-truncate slds-m-right--xx-small"><b>{label.Non_Standard_Terms} ({totalRecords}) </b></span>
+                    
+                      <input  type="checkbox" name="checkbox-toggle-16" checked={isCheck}
+                       value="checkbox-toggle-16" aria-describedby="checkbox-toggle-16"  onclick={handleToggleClick}/> 
+                      <span id="checkbox-toggle-16" class="slds-checkbox_faux_container" aria-live="assertive">
+                        <span class="slds-checkbox_faux"></span>
+                        <span class="slds-checkbox_off">{label.All}</span>
+                        <span class="slds-checkbox_on">{label.Active}</span>
+                      </span>
+                    </label> 
+                </span>  </p>
+                 
+            </article>
+        <template  if:true={termRecords}>
+            <div style="height: 200px;" >
+                <lightning-datatable
+                    key-field="id"
+                    data={termRecords}
+                    columns={termColumns}
+                    hide-checkbox-column="true"
+                    onrowaction={handleRowActions}
+                     >
+                </lightning-datatable>
+            </div>    
+        </template>
+        <template if:true={error}>
+               There are no records.
+            </template>
+    </div>
+</div>
+</template>

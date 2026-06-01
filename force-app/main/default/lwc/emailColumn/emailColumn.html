@@ -1,0 +1,13 @@
+<template>
+    <template if:true={hasEmailBounced}>
+        <div style="position:relative; top:+3px;">
+            <span style="position:relative; top:-4px;">
+                <lightning-helptext content={label.emailBounced} icon-name="utility:warning"></lightning-helptext>
+            </span>
+            <span>{emailAddress}</span>
+        </div>
+    </template>
+    <template if:false={hasEmailBounced}>
+        <lightning-formatted-email value={emailAddress}></lightning-formatted-email>
+    </template>
+</template>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Not_allowed_Fulfillment_items_creation</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(Terminaltilskud__r.Status__c, &apos;Fulfilled&apos;), NOT(  OR(Terminaltilskud__r.Opportunity_Stage__c= &apos;Close Won&apos;,Terminaltilskud__r.Opportunity_Stage__c= &apos;Order Processed&apos;) ))</errorConditionFormula>
+    <errorMessage>You cannot change Status to Fulfilled without any Subsidy Line Items for Fulfillment.</errorMessage>
+</ValidationRule>

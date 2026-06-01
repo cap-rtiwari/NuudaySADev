@@ -1,0 +1,30 @@
+<!--
+  @File Name          : Full_ShowMessageOnOpp_NonStdCmp.cmp
+  @Description        : 
+  @Author             : ChangeMeIn@UserSettingsUnder.SFDoc
+  @Group              : 
+  @Last Modified By   : Srinath Vallab
+  @Last Modified On   : 11/20/2019, 11:04:14 AM
+  @Modification Log   : 
+  Ver       Date            Author      		    Modification
+  1.0    11/18/2019   ChangeMeIn@UserSettingsUnder.SFDoc     Initial Version
+-->
+<aura:component controller="Full_ShowMessageOnOpp_NonStdCtrl" implements="flexipage:availableForAllPageTypes,force:hasRecordId,lightning:isUrlAddressable">
+	<c:LEXBase aura:id="LEXBase" />
+	<aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+	<aura:attribute name="showMessage" type="boolean" default = "false"/>
+    <aura:attribute name="ContractId" type="String"/>
+    
+	<aura:if isTrue='{!v.showMessage}'> 
+         
+			<div class="slds-box slds-box_x-small slds-theme_warning slds-text-heading_small" Style="display: inline-block;vertical-align: middle;" >
+               
+                
+           <div style="width:80%;Text-align:center;float:left;">{!$Label.c.Full_Has_Approved_Terms}</div>
+           <div style="Text-align:right;Width:20%;float:right;color:blue;cursor: pointer;" onclick="{!c.gotoURL}"> <b>Click Here</b></div>
+
+				
+            </div>
+				
+		</aura:if> 
+</aura:component>

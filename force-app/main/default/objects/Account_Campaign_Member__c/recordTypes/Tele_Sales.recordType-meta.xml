@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tele_Sales</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>Telemarketing</compactLayoutAssignment>
+    <description>Created for CTI 2.0 development</description>
+    <label>Tele Sales</label>
+    <picklistValues>
+        <picklist>CampaignType__c</picklist>
+        <values>
+            <fullName>Boost</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CleanUp</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Competitor Contract</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fiber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Health check</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Manual</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Meeting booking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Onboarding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other solutions sales cases</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renegotiation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sales</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trigger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Winback</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Channel__c</picklist>
+        <values>
+            <fullName>DM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TM</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lead_Execution_Code__c</picklist>
+        <values>
+            <fullName>Create</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Withdraw</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>NoInterestReasonDetail__c</picklist>
+        <values>
+            <fullName>Buys security from external IT partner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Centrally managed IT Security</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer will soon be subject to liquidation %2F sales</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fiber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Framework agreement or central agreement under other CVR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Is subject to SKI agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Price</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product does not cover customer needs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product does not live up to expectations %2F product fails</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renegotiation needed to maintain price%2C but do not wish to renegotiate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renegotiation not needed to keep current price</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Technical set-up does not support Smart Security sales</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>UC</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>NoInterestReason__c</picklist>
+        <values>
+            <fullName>Buys under framework agreement or central agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contract with competitor or another company in the TDC group</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Does not wish to speak with TDC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No sales %2F Customer not interested in dialogue at this time</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product does not cover customer needs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renegotiation lost - customer has chosen another provider</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renegotiation not wished for%2C but customer continues with TDC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Smart Security sales currently not possible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Termination - BCC Decom Team</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Not_Processed_Reason__c</picklist>
+        <values>
+            <fullName>Cannot reach customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contract cannot be %2F is already renegotiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fiber info on ACM is not correct%E2%80%8B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In dialog with another TDC employee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The company is under liquidation %2F bankruptcy</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Not_able_to_process_detailed_reason__c</picklist>
+        <values>
+            <fullName>Existing fiber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Missing contract is now uploaded %2F Old contract is now terminated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No answer %2F voicemail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No contact or wrong number</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No fiber validation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product is already terminated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product is transferred to other CVR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrong info on address or zone</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>POM_Withdrawn_Status__c</picklist>
+        <values>
+            <fullName>Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Success</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Partner_commission__c</picklist>
+        <values>
+            <fullName>Maximum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Minimum</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority__c</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Urgent</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Segmentation_error_detail__c</picklist>
+        <values>
+            <fullName>Should be Grow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Should be Newbizz</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Should be SKI</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Source__c</picklist>
+        <values>
+            <fullName>Manual</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unica</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>StageName__c</picklist>
+        <values>
+            <fullName>Lead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proposal Creation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Qualification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quote Sent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Test</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status__c</picklist>
+        <values>
+            <fullName>Interested</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Not Interested</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not processed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planned</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Required Assistance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rescheduled</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Success_Reason__c</picklist>
+        <values>
+            <fullName>Contract renegotiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dialog ended via email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead sent to LK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead sent to partner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other up-sale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scaleonboarding%3A Both Web and Invoice training booked for the customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scaleonboarding%3A Only Invoice training booked for the customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scaleonboarding%3A Only Web training booked for the customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Up-sales on Access</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Up-sales on MV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Up-sales on MV and Access</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Up-sales on UC</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>System_Code__c</picklist>
+        <values>
+            <fullName>POM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SF_DM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SF_EM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SF_LV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SF_OPPORTUNITY</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WOW_Categorizarion__c</picklist>
+        <values>
+            <fullName>Non-standard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

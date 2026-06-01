@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Arbitrary_Soc__c</fullName>
+    <inlineHelpText>Select an arbitrary reduction</inlineHelpText>
+    <label>Arbitrary Soc</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>AAMBBP120</fullName>
+                <default>false</default>
+                <label>AAMBBP120</label>
+            </value>
+            <value>
+                <fullName>AAMBBP180</fullName>
+                <default>false</default>
+                <label>AAMBBP180</label>
+            </value>
+            <value>
+                <fullName>AAMBBP210</fullName>
+                <default>false</default>
+                <label>AAMBBP210</label>
+            </value>
+            <value>
+                <fullName>AAMBBP240</fullName>
+                <default>false</default>
+                <label>AAMBBP240</label>
+            </value>
+            <value>
+                <fullName>AAMBBP300</fullName>
+                <default>false</default>
+                <label>AAMBBP300</label>
+            </value>
+            <value>
+                <fullName>AAMBBPPRO</fullName>
+                <default>false</default>
+                <label>AAMBBPPRO</label>
+            </value>
+            <value>
+                <fullName>AAMBBPPRO5</fullName>
+                <default>false</default>
+                <label>AAMBBPPRO5</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

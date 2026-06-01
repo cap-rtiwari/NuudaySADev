@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MA_D2_Reason_Renegotiation</fullName>
+    <active>true</active>
+    <description>Release: Marketing Automation Drop 2.
+For Renegotiation: You cannot set  &apos; Explanation&apos;  and  &apos;Reason not to renegotiate &apos;</description>
+    <errorConditionFormula>AND(
+   ISPICKVAL(Renegotiate_or_not__c , &quot;Genforhandles&quot;),
+   NOT(ISBLANK(Explanation__c)),
+   NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorMessage>You cannot set Explanation .</errorMessage>
+</ValidationRule>

@@ -1,0 +1,71 @@
+<!--
+- Author : Srinath Vallab (Accenture) 
+- Squad: Sales Fulfillment
+- Date :  November, 2019.
+- Change: April, 2021 
+- Purpose :  Owner Component for the Excel Tool page  
+-->
+<aura:component controller="Full_DealToolLightningCtrl" implements="flexipage:availableForAllPageTypes,force:hasRecordId,lightning:isUrlAddressable,force:appHostable,flexipage:availableForRecordHome,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction">
+    <c:LEXBase aura:id="LEXBase" />
+    <aura:attribute name="accountId" type="String" access="global" />
+    <aura:attribute name="accRecord" type="Object"/>
+    <aura:attribute name="recordLoadError" type="String"/>
+    <aura:attribute name="pageReference" type="Object" /> 
+    <aura:attribute name="recordId" type="String" />  
+
+    <aura:attribute name="kit1" type="String" default="{!$Label.c.Kit_Label1}" />
+    <aura:attribute name="kit2" type="String" default="{!$Label.c.Kit_Label2}" />
+    <aura:attribute name="kit3" type="String" default="{!$Label.c.Kit_Label3}" />
+    <aura:attribute name="kit5" type="String" default="{!$Label.c.Kit_Label5}" />
+    <aura:attribute name="kit6" type="String" default="{!$Label.c.Kit_Label6}" />
+   
+    <aura:handler name="change" value="{!v.pageReference}" action="{!c.doInit}" /> 
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+
+    <force:recordData aura:id="accRecordLoader"
+      recordId="{!v.recordId}"
+      fields="Name"
+      targetFields="{!v.accRecord}"
+      targetError="{!v.recordLoadError}"
+   />
+   <div class="slds-box slds-list_horizontal slds-theme--shade">
+    <lightning:icon iconName="standard:account" alternativeText="Account" title="Account" />
+        <div class="slds-p-horizontal_small slds-text-heading_medium">{!v.accRecord.Name}</div>   
+   </div><br/>
+   <div class="slds-box whitebackground">    
+        <lightning:card  title="Konverteringskit One +">
+            <p class="slds-p-horizontal_small">
+                Kit til anbefalinger af One + konverteringer.<br/><br/>
+            <lightning:button aura:id="conversionKitButton" variant="brand" label="Åben Kit" disabled="false"  onclick="{! c.openConversionKit }"/><br/><br/>
+            </p>
+        </lightning:card><br/>
+    </div>
+<!--   
+<br/>
+    <div class="slds-box whitebackground">
+    <lightning:card  title="Enterprise Fiber+">
+        <p class="slds-p-horizontal_small">
+            Kit til Fiber+ konfigurationer.<br/><br/>
+            <lightning:button aura:id="fiberButton" variant="brand" label="Åben Fiber+" disabled="false"  onclick="{! c.openFiberKit }"/><br/><br/>
+        </p>
+    </lightning:card><br/>
+    </div><br/>
+    <div class="slds-box whitebackground">
+        <lightning:card  title="Deal Tool">
+            <p class="slds-p-horizontal_small">
+                Kit til at simulere ændringer i kundens mobile portefølje.<br/><br/>
+                <lightning:button aura:id="dealToolButton" variant="brand" label="Åben Deal Tool" disabled="false" onclick="{! c.openDealTool }"/><br/><br/>            </p>
+        </lightning:card><br/>
+      <c:full_DealToolLWC accountId='{!v.accountId}'/>   Commented this line becuause fo the performance issue for some accounts contain large data
+    </div><br/>-->
+    <div class="slds-box whitebackground">
+        <lightning:card  title="Support">
+            <p class="slds-p-horizontal_small">
+                {!$Label.c.Kit_Label1}<br/><br/>
+                <b>{!$Label.c.Kit_Label2}</b>&nbsp;
+                {!$Label.c.Kit_Label3}<br/><br/>
+                <b>{!$Label.c.Kit_Label5}</b>&nbsp;{!$Label.c.Kit_Label6}
+            </p>
+        </lightning:card>
+    </div>
+</aura:component>

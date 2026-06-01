@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FED_number</fullName>
+    <active>true</active>
+    <description>FED&lt;Year&gt;-&lt;Case number&gt;</description>
+    <errorConditionFormula>AND(
+    NOT( ISBLANK( FED_Number__c )),
+    NOT( REGEX( FED_Number__c , &quot;[FED]{3}[0-9]{4}-[0-9]{8}&quot;)),
+				NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorDisplayField>FED_Number__c</errorDisplayField>
+    <errorMessage>Please enter FED number in the correct format FED&lt;Year&gt;-&lt;Case number&gt;</errorMessage>
+</ValidationRule>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Surveillance_Price_required</fullName>
+    <active>true</active>
+    <description>SFT-2076: &quot;Surveillance Price&quot; is required if &quot; Surveillance&quot; is Yes</description>
+    <errorConditionFormula>AND(NOT($Permission.Circumvent_Validation_rules ),
+ RecordType.DeveloperName =&apos;Access_Price_Log&apos;,
+ OR(
+   AND(ISPICKVAL(Surveillance__c ,&apos;Yes&apos;),
+     ISBLANK(Surveillance_Price__c )
+   ),
+   AND(ISPICKVAL(Surveillance__c ,&apos;No&apos;),
+     NOT(ISBLANK(Surveillance_Price__c ))
+   )
+ )
+)</errorConditionFormula>
+    <errorDisplayField>Surveillance_Price__c</errorDisplayField>
+    <errorMessage>&quot;Surveillance Price&quot; is required if &quot;Surveillance&quot; is Yes, and not otherwise</errorMessage>
+</ValidationRule>

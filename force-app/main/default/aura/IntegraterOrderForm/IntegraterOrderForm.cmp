@@ -1,0 +1,54 @@
+<aura:component implements="force:lightningQuickActionWithoutHeader,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+    
+    <c:LEXBase aura:id="lexbase" /> 
+    <aura:attribute name="lstOfRecordType" type="String[]" />
+    <aura:attribute name="mapOfRecordType" type="Map" />
+    <aura:handler name="init" value="{!this}" action="{!c.fetchListOfRecordTypes}"/>
+    <aura:attribute name="simpleRecord" type="Object"/>
+    <force:recordData aura:id="recordHandler"
+                      recordId="{!v.recordId}"
+                      targetFields="{!v.simpleRecord}"
+                      fields="Current_Segment_Type__c" 
+                      layoutType="FULL" />
+    
+    <div class ="container" style="position:relative">    
+        <div aura:id="spinner" >   
+            <lightning:spinner variant="brand" size="large"  /> 
+        </div>
+        <lightning:layout multipleRows="true" horizontalAlign="center">
+            <lightning:layoutItem flexibility="auto" padding="around-small"
+                                  size="12"
+                                  largeDeviceSize="12"
+                                  mediumDeviceSize="12"
+                                  smallDeviceSize="12">
+                <lightning:formattedText value="{!$Label.c.CustomComponent_SelectNetdesignRecordType_Label}" />
+            </lightning:layoutItem>
+            <lightning:layoutItem flexibility="auto" padding="around-small"
+                                  size="12"
+                                  largeDeviceSize="12"
+                                  mediumDeviceSize="12"
+                                  smallDeviceSize="12">
+                <lightning:select aura:id="recordTypePickList" name="selectRecordType" label="{!$Label.c.CustomComponent_SelectRecordType_Label}">
+                    <option value="" text="{!$Label.c.CustomComponent_SelectRecordType_Label}"/>
+                    <aura:iteration items="{!v.lstOfRecordType}" var="item">
+                        <option value="{!item}" text="{!item}"/>
+                    </aura:iteration>
+                </lightning:select>
+            </lightning:layoutItem>
+            <lightning:layoutItem flexibility="auto" padding="around-small"
+                                  size="3"
+                                  largeDeviceSize="3"
+                                  mediumDeviceSize="3"
+                                  smallDeviceSize="6">
+                <lightning:button variant="brand" label="{!$Label.c.CustomComponent_Next_Button}" onclick="{!c.createRecord}"/>
+            </lightning:layoutItem>
+            <lightning:layoutItem flexibility="auto" padding="around-small"
+                                  size="3"
+                                  largeDeviceSize="3"
+                                  mediumDeviceSize="3"
+                                  smallDeviceSize="6">
+                <lightning:button variant="neutral" label="{!$Label.c.CustomComponent_Cancel_Button}" onclick="{!c.closeModal}" />
+            </lightning:layoutItem>
+        </lightning:layout>
+    </div>
+</aura:component>

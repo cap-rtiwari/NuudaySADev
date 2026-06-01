@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Record_Id_18_digits__c</fullName>
+    <description>This is a formula field to convert record id to 18 digit Id</description>
+    <externalId>false</externalId>
+    <formula>CASESAFEID(Record_Id__c)</formula>
+    <label>Record Id 18 digits</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

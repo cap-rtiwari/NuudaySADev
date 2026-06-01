@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SKI_Sales_Channel__c</fullName>
+    <label>SKI Sales Channel</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>SKI_Agreement__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SKI - Direkte tildeling</fullName>
+                <default>false</default>
+                <label>SKI - Direkte tildeling</label>
+            </value>
+            <value>
+                <fullName>SKI - Miniudbud 1 (Mængde over kr. 1 mio.)</fullName>
+                <default>false</default>
+                <label>SKI - Miniudbud 1 (Mængde over kr. 1 mio.)</label>
+            </value>
+            <value>
+                <fullName>SKI - Miniudbud 2 (Komponentkøb med løsningsbeskrivelse)</fullName>
+                <default>false</default>
+                <label>SKI - Miniudbud 2 (Komponentkøb med løsningsbeskrivelse)</label>
+            </value>
+            <value>
+                <fullName>SKI - Miniudbud 3 (Kun timer - Løsningskøb med leverandøransvar)</fullName>
+                <default>false</default>
+                <label>SKI - Miniudbud 3 (Kun timer - Løsningskøb med leverandøransvar)</label>
+            </value>
+            <value>
+                <fullName>SKI - Miniudbud 4 (Kompetence-/Løsningskøb med resultatansvar)</fullName>
+                <default>false</default>
+                <label>SKI - Miniudbud 4 (Kompetence-/Løsningskøb med resultatansvar)</label>
+            </value>
+            <value>
+                <fullName>SKI - Miniudbud 5 (Kombinationskøb)</fullName>
+                <default>false</default>
+                <label>SKI - Miniudbud 5 (Kombinationskøb)</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Yes</controllingFieldValue>
+            <valueName>SKI - Direkte tildeling</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Yes</controllingFieldValue>
+            <valueName>SKI - Miniudbud 1 (Mængde over kr. 1 mio.)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Yes</controllingFieldValue>
+            <valueName>SKI - Miniudbud 2 (Komponentkøb med løsningsbeskrivelse)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Yes</controllingFieldValue>
+            <valueName>SKI - Miniudbud 3 (Kun timer - Løsningskøb med leverandøransvar)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Yes</controllingFieldValue>
+            <valueName>SKI - Miniudbud 4 (Kompetence-/Løsningskøb med resultatansvar)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Yes</controllingFieldValue>
+            <valueName>SKI - Miniudbud 5 (Kombinationskøb)</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

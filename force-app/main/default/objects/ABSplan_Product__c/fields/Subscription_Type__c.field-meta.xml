@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subscription_Type__c</fullName>
+    <inlineHelpText>Provide Subscription type</inlineHelpText>
+    <label>Subscription Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SMUL</fullName>
+                <default>false</default>
+                <label>SMUL</label>
+            </value>
+            <value>
+                <fullName>Scale</fullName>
+                <default>false</default>
+                <label>Scale</label>
+            </value>
+            <value>
+                <fullName>TDC Omstillings Pakker</fullName>
+                <default>false</default>
+                <label>TDC Omstillings Pakker</label>
+            </value>
+            <value>
+                <fullName>TDC Erhverv Works</fullName>
+                <default>false</default>
+                <label>TDC Erhverv Works</label>
+            </value>
+            <value>
+                <fullName>SKI 50.48</fullName>
+                <default>false</default>
+                <label>SKI 50.48</label>
+            </value>
+            <value>
+                <fullName>SKI 50.48 Stat og Beredskab</fullName>
+                <default>false</default>
+                <label>SKI 50.48 Stat og Beredskab</label>
+            </value>
+            <value>
+                <fullName>ESKI</fullName>
+                <default>false</default>
+                <label>ESKI</label>
+            </value>
+            <value>
+                <fullName>SKI 02.08 Kampagne</fullName>
+                <default>false</default>
+                <label>SKI 02.08 Kampagne</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

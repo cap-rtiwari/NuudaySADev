@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Only_allowed_valid_characters</fullName>
+    <active>true</active>
+    <description>Only allow letters as well as comma and underscore in the field values.</description>
+    <errorConditionFormula>OR(
+(NOT(REGEX(Dynamic_Objects__c, &quot;[a-zA-Z_,]+&quot;))),
+(NOT(REGEX(Static_Objects__c, &quot;[a-zA-Z_,]+&quot;))) 
+)</errorConditionFormula>
+    <errorMessage>It appears you used an un-allowed character in your configuration please validate that you have only used A-Z, comma&apos;s (&quot;,&quot;) and underscores (&quot;_&quot;)in your values.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Chipper_only_for_System_Admins__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Used to prevent users from creating tickets to Chipper before go live.</description>
+    <inlineHelpText>When set to true only users with System Administrator profile can create tickets to Chipper</inlineHelpText>
+    <label>Chipper only for System Admins</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

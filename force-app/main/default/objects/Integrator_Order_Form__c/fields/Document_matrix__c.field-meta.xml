@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Document_matrix__c</fullName>
+    <externalId>false</externalId>
+    <formula>IMAGE(&apos;/servlet/servlet.FileDownload?file=01524000000Sefj&apos;, &apos;&apos; , 24, 24)+HYPERLINK(&apos;/servlet/servlet.FileDownload?file=0152400000313HT&apos;, &apos; Liste over vedhæftninger til de enkelte salgstyper&apos;, &apos;_blank&apos;)</formula>
+    <inlineHelpText>Her kan du se, hvilke dokumenter der skal vedhæftes til en given salgstype</inlineHelpText>
+    <label>Document matrix</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

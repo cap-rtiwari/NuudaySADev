@@ -1,0 +1,58 @@
+<!--
+- Author	:Frederik Kastrup Nissen/Shravan Kumar Rachapalli
+- Date		:24 July, 2018
+- Purpose	:Service component that can be implemented into other components to provide API methods
+             for: 
+				- Calling server side controller
+				- Showing notifications/toasts, 
+				- Showing/hiding spinners
+-->
+<aura:component controller ='LEXBase'>
+    
+    <lightning:notificationsLibrary aura:id="notifLib"/>
+    
+    <aura:method name="showSpinner" >
+        <aura:attribute name="component" type="Aura.Component" description="reference to the calling component"/>
+    </aura:method>
+    
+    <aura:method name="hideSpinner" action="{!c.onHideSpinner}">
+    	<aura:attribute name="component" type="Aura.Component" description="reference to the calling component"/>
+    </aura:method>
+    
+    <aura:method access = "global" name="callServer" action="{!c.onCallServer}" description="Calls a server-side action">
+        <aura:attribute name="component" type="Aura.Component" description="reference to the calling component" />
+        <aura:attribute name="controllerMethod" type="String" description="server side method to be invoked" />
+        <aura:attribute name="actionParameters" type="Object" description="parameters to be sent to server side method" />
+        <aura:attribute name="successCallback" type="Object" description="reference to function to execute once server side action returns "/>
+        <aura:attribute name="setStorable" type="Object" description ="determines if response should be cached on client side" />
+        <aura:attribute name="errorCallback" type="Function" description="Optional callback for handling server errors"/>
+        <aura:attribute name="disableErrorNotification" type="Boolean" description="Optional flag that allows to disable built-in error notifications. False by default."/>
+        <aura:attribute name="isBackground" type="Boolean" description="Optional flag that specifies whether the server-side action executes in background. False by default."/>
+        <aura:attribute name="isAbortable" type="Boolean" description="Optional flag that specifies whether the server-side action is abortable. False by default."/>       
+    </aura:method>
+    
+    <aura:method access="global" name="callServerPromise" action="{!c.oncallServerPromise}" description="Calls a server-side action with a promise">
+        <aura:attribute name="component" type="Aura.Component" description="reference to the calling component" />
+        <aura:attribute name="controllerMethod" type="String" description="server side method to be invoked" />
+        <aura:attribute name="actionParameters" type="Object" description="parameters to be sent to server side method" />
+        <aura:attribute name="setStorable" type="Object" description ="determines if response should be cached on client side" />
+        <aura:attribute name="disableErrorNotification" type="Boolean" description="Optional flag that allows to disable built-in error notifications. False by default."/>
+        <aura:attribute name="isBackground" type="Boolean" description="Optional flag that specifies whether the server-side action executes in background. False by default."/>
+        <aura:attribute name="isAbortable" type="Boolean" description="Optional flag that specifies whether the server-side action is abortable. False by default."/>
+    </aura:method> 
+   
+    <aura:method name="fireToast" action="{!c.onFireToast}">
+        <aura:attribute name="title" type="String" description ="title of the toast, keep it short" />
+        <aura:attribute name="message" type="String" description ="Toast message, smaller font, more descriptive message to the end user" />
+        <aura:attribute name="variant" type="String" description ="Toast variant, can be either info, success, warning or error"/>
+        <aura:attribute name="mode" type="String" description ="Toast mode, can be either dismissible, pester or sticky"/>
+    </aura:method>
+    
+    <aura:method name="fireNotice" action="{!c.onFireNotice}">
+        <aura:attribute name="title" type="String" description ="Title of the notice, keep it short"/>
+        <aura:attribute name="header" type="String" description ="Notice header, displayed at the top of the notice"/>
+        <aura:attribute name="message" type="String" description ="Notice message, smaller font, more descriptive message to the end user"/>
+        <aura:attribute name="variant" type="String" description ="Notice variant, can be either info, warning or error"/>
+        <aura:attribute name="closeCallback" type="Object" description ="A callback that’s called when the notice is closed"/>
+    </aura:method>
+</aura:component>

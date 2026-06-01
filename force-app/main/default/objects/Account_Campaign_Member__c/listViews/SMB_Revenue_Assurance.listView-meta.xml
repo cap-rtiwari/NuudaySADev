@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SMB_Revenue_Assurance</fullName>
+    <columns>NAME</columns>
+    <columns>f_OwnerFullName__c</columns>
+    <columns>Account_name__c</columns>
+    <columns>CloseDate__c</columns>
+    <columns>Opportunity__c</columns>
+    <columns>Status__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Campaign__c</field>
+        <operation>contains</operation>
+        <value>Revenue Ass</value>
+    </filters>
+    <label>SMB Revenue Assurance</label>
+</ListView>

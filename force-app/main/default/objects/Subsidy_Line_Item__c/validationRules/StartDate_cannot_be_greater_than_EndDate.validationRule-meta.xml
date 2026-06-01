@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>StartDate_cannot_be_greater_than_EndDate</fullName>
+    <active>true</active>
+    <description>Request#: SFT-142 
+CreatedBy: Shravan Kumar Rachapalli 
+Purpose: Subsidy Start Date cannot be greater than End Date for Medium Customers.</description>
+    <errorConditionFormula>Start_Date__c  &gt;  End_Date__c</errorConditionFormula>
+    <errorMessage>Start Date cannot be greater than End Date</errorMessage>
+</ValidationRule>

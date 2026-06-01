@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Provide_Billing_Address_Information</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(Billing_Address_Same_as_Account__c = False,OR( ISBLANK(Billing_Address__c ), ISBLANK( Billing_City__c ) , ISBLANK(Billing_Country__c  ), ISBLANK(Billing_Customer_Name__c   ) , ISBLANK( Billing_Postal_Code__c )  ),NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorDisplayField>Billing_Address_Same_as_Account__c</errorDisplayField>
+    <errorMessage>Please either provide Billing Address Same as Account or 	
+Billing Address and Billing City and Billing Country and Billing Customer Name and Billing Postal Code</errorMessage>
+</ValidationRule>

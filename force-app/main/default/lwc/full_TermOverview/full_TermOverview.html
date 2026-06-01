@@ -1,0 +1,139 @@
+<!--
+  @File Name          : full_TermOverview.html
+  @Description        : 
+  @Author             : ChangeMeIn@UserSettingsUnder.SFDoc
+  @Group              : 
+  @Last Modified By   : ChangeMeIn@UserSettingsUnder.SFDoc
+  @Last Modified On   : 16.3.2020 10.50.44
+  @Modification Log   : 
+  Ver       Date            Author      		    Modification
+  1.0    12.3.2020   ChangeMeIn@UserSettingsUnder.SFDoc     Initial Version
+-->
+
+<template>
+    <div class="slds-page-header slds-scrollable_none">
+        <div class="slds-page-header__row">
+           <div class="slds-page-header__col-title">
+              <div class="slds-media">
+                 <div class="slds-media__figure">
+                    <span class="slds-icon_container" title='Terms'>
+                       <span class="slds-assistive-text"></span>
+                    </span>
+                 </div>
+                 <div class="slds-media__body">
+                    <div class="slds-page-header__name">
+                       <div class="slds-page-header__name-title">
+                          <h1>
+                             <span class="slds-page-header__title slds-truncate">{label.Non_Standard_Terms}</span>
+                          </h1>
+                       </div>
+                    </div>
+                    
+                   <p class="slds-page-header__name-meta">{AccountName} - {productGroup}</p> 
+                 </div>
+              </div>
+           </div>
+        </div>
+     </div>
+     <div class="slds-box whiteBackground">
+        <!-- Information section -->  
+        <template if:true={InformationSection}>   
+            <div>
+                <div class="slds-align_absolute-left slds-text-heading_medium slds-p-top_small" >{label.Term_Information}</div>
+                <div class="slds-size_1-of-1">
+                        <div class="slds-box">                    
+                                <div class="slds-page-header" role="banner">
+                                    <p>{label.Information}</p>
+                                </div>
+                                <template for:each={termsInfo} for:item="mapKey">
+                                    <div class="slds-form-element slds-form-element_horizontal slds-form-element_1-col" key={mapKey.key}>
+                                        <label class="pad slds-form-element__label">{mapKey.key}</label>
+                                        <div class="pad slds-form-element__control">
+                                                <lightning-formatted-text value={mapKey.value} ></lightning-formatted-text>
+                                        </div> 
+                                    </div>
+                                </template>
+                                <template for:each={activeBoolean} for:item="mapKey">
+                                    <div class="slds-form-element slds-form-element_horizontal slds-form-element_1-col" key={mapKey.key}>
+                                        <label class="pad slds-form-element__label">{mapKey.key}</label>
+                                        <div class="pad slds-form-element__control">
+                                            <lightning-input type="checkbox" disabled checked={mapKey.value} ></lightning-input>
+                                        </div> 
+                                    </div>
+                                </template>
+                        </div>
+                </div>
+        </div></template>
+        <!-- Pricing section -->
+        <template if:true={pricingSection}> 
+            <div>
+                <div class="slds-align_absolute-left slds-text-heading_medium slds-p-top_small">{label.Pricing_Information}</div>
+                <div class="slds-size_1-of-1">
+                        <div class="slds-box">                     
+                                <div class="slds-page-header" role="banner">
+                                    <p>{label.Pricing_Terms}</p>
+                                </div>
+                                <template for:each={pricingInfo} for:item="mapKey">
+                                    <div class="slds-form-element slds-form-element_horizontal slds-form-element_1-col" key={mapKey.key}>
+                                        <label class="pad slds-form-element__label">{mapKey.key}</label>
+                                        <div class="pad slds-form-element__control">
+                                                <lightning-formatted-text value={mapKey.value} ></lightning-formatted-text>
+                                        </div> 
+                                    </div>
+                                </template>
+                        </div>
+                </div>
+            </div>
+        </template>
+        <!-- Finans section -->
+        <template if:true={finansSection}> 
+            <div>
+                <div class="slds-align_absolute-left slds-text-heading_medium slds-p-top_small" >{label.Finans_Information}</div>
+                <div class="slds-size_1-of-1">
+                        <div class="slds-box">                     
+                            <div class="slds-page-header" role="banner">
+                                <p>{label.Finans_Terms}</p>
+                            </div>
+                            <template for:each={financeInfo} for:item="mapKey">
+                                <div class="slds-form-element slds-form-element_horizontal slds-form-element_1-col" key={mapKey.key}>
+                                    <label class="pad slds-form-element__label">{mapKey.key}</label>
+                                    <div class="pad slds-form-element__control">
+                                            <lightning-formatted-text value={mapKey.value} ></lightning-formatted-text>
+                                    </div> 
+                                </div>
+                            </template>
+                        </div>
+                </div>
+        </div></template>
+        <!-- Customer First section -->
+        <template if:true={customerfirstSection}> 
+            <div>
+                <div class="slds-align_absolute-left slds-text-heading_medium slds-p-top_small" >{label.Customer_First_Information}</div>
+                <div class="slds-size_1-of-1">
+                        <div class="slds-box">                     
+                            <div class="slds-page-header" role="banner">
+                                <p>{label.Customer_First_Approvals}</p>
+                            </div>
+                                <template for:each={customerFirstInfo} for:item="mapKey">
+                                    <div class="slds-form-element slds-form-element_horizontal slds-form-element_1-col" key={mapKey.key}>
+                                        <label class="pad slds-form-element__label">{mapKey.key}</label>
+                                        <div class="pad slds-form-element__control">
+                                            <lightning-input type="checkbox" disabled checked={mapKey.value} ></lightning-input>
+                                        </div> 
+                                    </div>
+                                </template>
+                                <template for:each={customerFirstInfoString} for:item="mapKey">
+                                    <div class="slds-form-element slds-form-element_horizontal slds-form-element_1-col" key={mapKey.key}>
+                                        <label class="pad slds-form-element__label">{mapKey.key}</label>
+                                        <div class="pad slds-form-element__control">
+                                                <lightning-formatted-text value={mapKey.value}  ></lightning-formatted-text>
+                                        </div> 
+                                    </div>
+                                </template>
+                                <br><br>
+                                
+                            </div>    
+                        </div>
+        </div></template>
+    </div> 
+</template>

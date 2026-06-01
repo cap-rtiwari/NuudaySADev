@@ -1,0 +1,5 @@
+<design:component label="Auto Focus Log a Call on ACM">
+    <sfdc:objects>
+        <sfdc:object>Account_Campaign_Member__c</sfdc:object>
+    </sfdc:objects>
+</design:component>

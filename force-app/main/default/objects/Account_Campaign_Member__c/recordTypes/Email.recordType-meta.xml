@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email</fullName>
+    <active>true</active>
+    <description>Email campaign member from Unica</description>
+    <label>Email</label>
+    <picklistValues>
+        <picklist>CampaignType__c</picklist>
+        <values>
+            <fullName>Boost</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Meeting booking</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other solutions sales cases</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renegotiation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trigger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Winback</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Channel__c</picklist>
+        <values>
+            <fullName>DM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TM</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Lead_Execution_Code__c</picklist>
+        <values>
+            <fullName>Create</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Withdraw</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>NoInterestReasonDetail__c</picklist>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Not_Processed_Reason__c</picklist>
+        <values>
+            <fullName>Cannot reach customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Not_able_to_process_detailed_reason__c</picklist>
+        <values>
+            <fullName>Existing fiber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Missing contract is now uploaded %2F Old contract is now terminated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No answer %2F voicemail</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No contact or wrong number</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No fiber validation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product is already terminated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Product is transferred to other CVR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wrong info on address or zone</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>POM_Withdrawn_Status__c</picklist>
+        <values>
+            <fullName>Failure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Success</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Partner_commission__c</picklist>
+        <values>
+            <fullName>Maximum</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Minimum</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority__c</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Segmentation_error_detail__c</picklist>
+        <values>
+            <fullName>Should be Grow</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Should be Newbizz</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Should be SKI</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Source__c</picklist>
+        <values>
+            <fullName>Manual</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unica</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>StageName__c</picklist>
+        <values>
+            <fullName>Lead</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proposal Creation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Qualification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quote Sent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Test</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status__c</picklist>
+        <values>
+            <fullName>Interested</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Not Interested</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planned</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rescheduled</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Success_Reason__c</picklist>
+        <values>
+            <fullName>Contract renegotiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dialog ended via email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead sent to LK</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lead sent to partner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other up-sale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scaleonboarding%3A Both Web and Invoice training booked for the customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scaleonboarding%3A Only Invoice training booked for the customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Scaleonboarding%3A Only Web training booked for the customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Up-sales on Access</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Up-sales on MV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Up-sales on MV and Access</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Up-sales on UC</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>System_Code__c</picklist>
+        <values>
+            <fullName>POM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SF_EM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SF_LV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SF_OPPORTUNITY</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WOW_Categorizarion__c</picklist>
+        <values>
+            <fullName>Non-standard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

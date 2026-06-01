@@ -1,0 +1,74 @@
+<!--
+        * Author: Manas Kumar Behera
+		* Date: 01-10-2021
+		* Description: This componet will be used for comparing the same quote different discount and campaign attribute. 
+        * User Story :SFT-5523
+		*
+-->
+<template>
+    <lightning-card>
+        <div class="slds-card">
+            <div class="slds-card__header slds-grid">
+                <header class="slds-media slds-media_center slds-has-flexi-truncate">
+                    <div class="slds-media__figure">
+                        <lightning-icon icon-name="custom:custom109" title="Campaign"></lightning-icon> 
+                    </div>
+                    <div class="slds-media__body">
+                        <h2 class="slds-card__header-title">
+                            <a href="#" class="slds-card__header-link slds-truncate">
+                                <span>{label.subTitle}: {campaignValue}</span>
+                            </a>
+                        </h2>
+                    </div>
+                </header>
+            </div>
+        </div>
+    <lightning-combobox 
+        name="subscriptionTerm" 
+        label={label.subscriptionTerm} 
+        data-id={label.subscriptionTerm} 
+        placeholder={label.selectSubscriptionTerm} 
+        value={subscriptionTermValue} 
+        options={subScriptionTermOptions} 
+        onchange={handleSubscriptionTermChange}
+        class="slds-p-left_x-small slds-p-right_x-small slds-p-bottom_x-small">
+    </lightning-combobox>
+    <template if:true={showStandardDiscountFlag}>
+        <lightning-input 
+            type="checkbox" 
+            data-id="standardDiscount" 
+            label={label.standardDiscount} 
+            onchange={handleInputChange}
+            disabled={disableStandardDiscount}
+            checked={standardDiscountChecked}
+            class="slds-p-left_x-small slds-p-right_x-small slds-p-bottom_x-small">
+        </lightning-input> 
+    </template> 
+    <template if:true={showCampaignFlag}>
+        <lightning-combobox 
+            name="progress" 
+            data-id="promotionCampaign" 
+            label={label.chooseCampaign} 
+            value={value} 
+            placeholder={label.selectCampaign} 
+            options={campaignOptions} 
+            onkeypress={handleInputChange} 
+            onclick={handleInputChange} 
+            onchange={handleInputChange}
+            class="slds-p-left_x-small slds-p-right_x-small slds-p-bottom_x-small">
+        </lightning-combobox>
+    </template>
+    <template if:true={showResultFlag}>
+        <div class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+            <lightning-datatable 
+                key-field="id"
+                columns={displayColumns}
+                data={displayResult} 
+                hide-checkbox-column
+                column-widths-mode="auto"
+                class="slds-p-left_x-small slds-p-right_x-small slds-p-bottom_x-small">
+            </lightning-datatable> 
+        </div>
+    </template>
+    </lightning-card>
+</template>

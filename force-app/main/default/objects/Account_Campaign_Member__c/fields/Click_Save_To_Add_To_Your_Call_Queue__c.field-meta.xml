@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Click_Save_To_Add_To_Your_Call_Queue__c</fullName>
+    <description>This Field is only used for the &quot;Add To My Call Queue&quot; Quick Action because of a Salesforce limitation.</description>
+    <externalId>false</externalId>
+    <formula>&quot; &quot;</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Click Save To Add To Your Call Queue</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

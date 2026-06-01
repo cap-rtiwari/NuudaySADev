@@ -1,0 +1,28 @@
+<!--
+- Author : Mads Dupont Heidemann (Nuuday)
+- Squad: Sales Fulfillment
+- Date :  November, 2019.
+- Purpose : Component that show the Order Entitlement on the product overview 
+-->
+<aura:component implements="flexipage:availableForAllPageTypes,force:hasRecordId" >
+        <aura:attribute name="tokenId" type="String"></aura:attribute>
+        <div class="slds-align_absolute-left slds-text-heading_medium slds-p-top_small"  >{!$Label.c.Order_Entitlement}</div>
+        <div class="slds-size_1-of-1">
+                <div class="slds-box">                   
+                        <!-- Header displaying the designer attribute v.headerText-->         
+                        <div class="slds-page-header" role="banner">
+                            <p>{!$Label.c.Order_Entitlement_Token}</p>
+                        </div>
+
+                        <div class="slds-form-element slds-form-element_horizontal slds-form-element_1-col">
+                                <label class="pad slds-form-element__label" for="id-01">{!$Label.c.Token}</label>
+                                <div class="slds-form-element__control">
+                                    <lightning:formattedText id="id-01" value="{!v.tokenId}" />
+                                </div>
+                        </div>
+
+
+                </div>
+            </div>
+
+</aura:component>

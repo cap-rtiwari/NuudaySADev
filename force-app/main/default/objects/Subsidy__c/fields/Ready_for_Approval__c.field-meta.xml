@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ready_for_Approval__c</fullName>
+    <description>Request#: SFT-143 
+CreatedBy: Shravan Kumar Rachapalli 
+Build Team: Agile Squad# 1 
+Purpose: This checkbox makes sure that a subsidy request can be sent for approval only if Min Start Date and Contract start date are matching as well as Max End Date never exceeds Contract End Date</description>
+    <formula>(MAX_End_Date__c  &lt;=  Contract_End_Date__c) &amp;&amp;  (MIN_Start_Date__c  =  Contract_Start_Date__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>For at kunne indsende til godkendelse skal startdatoen og slutdatoen for din(e) perioder tilsvare kontraktlængden. F.eks. hvis kontraktlængden er 3 år og startdatoen er 12-10-2016, så skal slutdatoen være 09-10-2019.</inlineHelpText>
+    <label>Ready for Approval</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

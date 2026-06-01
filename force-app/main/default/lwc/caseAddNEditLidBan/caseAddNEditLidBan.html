@@ -1,0 +1,83 @@
+<template>
+    <div class="slds-grid slds-gutters">
+        <div class="slds-col" style="padding-left: 20px;">
+            <template if:false={editExistingLids}>
+                <lightning-textarea field-level-help={label.LIDTextHelp}  label={label.AddLIDs} value={newlid} onfocus={onFocusInputField} name="LIDText"></lightning-textarea>
+                <div class="slds-form-element ">
+                    <label class="slds-form-element__label" >
+                        <span class="slds-m-right_small">{label.AllLIDs}</span>
+                        <lightning-helptext content={label.AllLIDHelp}>
+                        </lightning-helptext>
+                    </label>
+                    <br/>
+                    <div class="slds-form-element__control">
+                        <textarea class="slds-textarea" rows="5" readonly onfocus={onFocusInputField}  name="LIDtextareaRO">{lidvalues}</textarea>
+                    </div>
+                </div>
+            </template>
+
+            <template if:true={editExistingLids}>
+                <lightning-textarea field-level-help={label.LIDTextHelp} disabled label={label.AddLIDs} value={newlid} onfocus={onFocusInputField}></lightning-textarea>
+                <div class="slds-form-element ">
+                    <label class="slds-form-element__label" >
+                        <span class="slds-m-right_small">{label.AllLIDs}</span>
+                        <lightning-helptext content={label.AllLIDHelp}>
+                        </lightning-helptext>
+                    </label>
+                    <br/>
+                    <div class="slds-form-element__control">
+                        <textarea class="slds-textarea" rows="5" onfocus={onFocusInputField} name="LIDtextarea" >{lidvalues}</textarea>
+                    </div>
+                </div>
+            </template>
+
+            <lightning-input field-level-help={label.EditLIDHelp} type="checkbox" label={label.EditLIDs} name="EditLIDCheckbox" checked={editExistingLids} onclick={oncheckboxchecked}>
+            </lightning-input><br/>
+            <template if:true={showsavebutton}>
+                <lightning-button variant="brand" icon-position=left label={label.Save} title="SaveLID" onclick= {updateLIDOrBAN} class="slds-m-left_x-small"></lightning-button>
+            </template>
+        </div>
+        <div class="slds-col">
+            <template if:false={editExistingBillingAcc}>
+                <lightning-textarea field-level-help={label.BANTextHelp} label={label.AddBANs} value={newBillingAccount} onfocus={onFocusInputField} name="BANText" ></lightning-textarea>
+                <div class="slds-form-element">
+                    <label class="slds-form-element__label" >
+                        <span class="slds-m-right_small">{label.AllBANs}</span>
+                        <lightning-helptext content={label.AllBANHelp}>
+                        </lightning-helptext>
+                    </label>
+                    <br/>
+                    <div class="slds-form-element__control">
+                        <textarea class="slds-textarea" rows="5" readonly onfocus={onFocusInputField} name="BANtextareaRO">{accountIdvalues}</textarea>
+                    </div>
+                </div>
+            </template>
+            <template if:true={editExistingBillingAcc}>
+                <lightning-textarea field-level-help={label.BANTextHelp} disabled label={label.AddBANs} onfocus={onFocusInputField}></lightning-textarea>
+                <div class="slds-form-element">
+                    <label class="slds-form-element__label" >
+                        <span class="slds-m-right_small">{label.AllBANs}</span>
+                        <lightning-helptext content={label.AllBANHelp}>
+                        </lightning-helptext>
+                    </label>
+                    <br/>
+                    <div class="slds-form-element__control">
+                        <textarea class="slds-textarea" rows="5" onfocus={onFocusInputField} name="BANtextarea">{accountIdvalues}</textarea>
+                    </div>
+                </div>
+            </template>
+            <lightning-input field-level-help={label.EditBANHelp} type="checkbox" label={label.EditBANs} name="EditAccIdCheckbox" checked={editExistingBillingAcc} onclick={oncheckboxchecked}>
+            </lightning-input><br/>
+            <template if:true={showsavebutton}>
+                <lightning-button  variant="brand" label={label.Save} title="SaveBAN" onclick= {updateLIDOrBAN} class="slds-m-left_x-small"></lightning-button>
+        </template>
+        </div>
+    </div>
+
+    <template if:true={saveSpinner}>
+        <lightning-spinner
+        alternative-text="Saving..." variant="brand">
+        </lightning-spinner>
+    </template>
+    <hr>
+</template>

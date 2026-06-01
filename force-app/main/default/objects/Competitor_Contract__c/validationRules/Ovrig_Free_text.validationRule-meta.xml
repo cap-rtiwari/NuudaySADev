@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ovrig_Free_text</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( INCLUDES( Contract_Type__c , &quot;Andet (Noter i kommentar)&quot;), ISBLANK( Comments__c ),NOT($Permission.Circumvent_Validation_rules) )</errorConditionFormula>
+    <errorDisplayField>Comments__c</errorDisplayField>
+    <errorMessage>Please Enter the Other Contract Type in Comments</errorMessage>
+</ValidationRule>

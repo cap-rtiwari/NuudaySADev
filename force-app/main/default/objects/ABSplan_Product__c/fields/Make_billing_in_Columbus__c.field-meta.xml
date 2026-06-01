@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Make_billing_in_Columbus__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Choose if the customer have billing in CU</description>
+    <inlineHelpText>Choose if the customer have billing in CU</inlineHelpText>
+    <label>Make billing in Columbus</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

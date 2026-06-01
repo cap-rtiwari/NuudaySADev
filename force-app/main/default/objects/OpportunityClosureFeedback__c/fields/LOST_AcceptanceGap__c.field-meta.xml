@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LOST_AcceptanceGap__c</fullName>
+    <label>LOST_AcceptanceGap</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Mere end 50%</fullName>
+                <default>false</default>
+                <label>Mere end 50%</label>
+            </value>
+            <value>
+                <fullName>40-50%</fullName>
+                <default>false</default>
+                <label>40-50%</label>
+            </value>
+            <value>
+                <fullName>30-40%</fullName>
+                <default>false</default>
+                <label>30-40%</label>
+            </value>
+            <value>
+                <fullName>20-30%</fullName>
+                <default>false</default>
+                <label>20-30%</label>
+            </value>
+            <value>
+                <fullName>10-20%</fullName>
+                <default>false</default>
+                <label>10-20%</label>
+            </value>
+            <value>
+                <fullName>0-10 %</fullName>
+                <default>false</default>
+                <label>0-10 %</label>
+            </value>
+            <value>
+                <fullName>Prisen havde ingen betydning for kundens fravalg af TDC</fullName>
+                <default>false</default>
+                <label>Prisen havde ingen betydning for kundens fravalg af TDC</label>
+            </value>
+            <value>
+                <fullName>Ved ikke</fullName>
+                <default>false</default>
+                <label>Ved ikke</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

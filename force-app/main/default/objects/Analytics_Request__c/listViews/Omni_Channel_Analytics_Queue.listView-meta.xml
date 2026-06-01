@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Omni_Channel_Analytics_Queue</fullName>
+    <columns>NAME</columns>
+    <columns>Request_Title__c</columns>
+    <columns>Deadline__c</columns>
+    <columns>Requestor__c</columns>
+    <columns>Owner__c</columns>
+    <columns>Status__c</columns>
+    <filterScope>Queue</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>notEqual</operation>
+        <value>Rejected,Closed</value>
+    </filters>
+    <label>Omni-Channel Analytics Queue</label>
+    <queue>Omni_Channel_Analytics_Queue</queue>
+</ListView>

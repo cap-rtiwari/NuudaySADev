@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Number_vs_New_Account_Number</fullName>
+    <active>true</active>
+    <description>Not possible to enter data in Account Number and select New Account Number at the same time</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Account_Number__c )), New_Account_Number__c  = True ,
+NOT($Permission.Circumvent_Validation_rules)
+)</errorConditionFormula>
+    <errorDisplayField>Account_Number__c</errorDisplayField>
+    <errorMessage>Not possible to enter data in Account Number and select New Account Number at the same time</errorMessage>
+</ValidationRule>

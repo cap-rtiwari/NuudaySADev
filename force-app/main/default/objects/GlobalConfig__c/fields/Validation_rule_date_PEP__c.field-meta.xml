@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validation_rule_date_PEP__c</fullName>
+    <description>Validation to ensure all rules created in PEP fires after PEP deployment date. 
+This one is specifically for PEP project Drop 2</description>
+    <label>Validation rule date PEP</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

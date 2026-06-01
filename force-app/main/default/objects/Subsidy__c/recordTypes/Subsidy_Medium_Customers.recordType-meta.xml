@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subsidy_Medium_Customers</fullName>
+    <active>true</active>
+    <label>Subsidy Medium Customers</label>
+    <picklistValues>
+        <picklist>Contract_duration__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Partner__c</picklist>
+        <values>
+            <fullName>TDC Erhvervscenter Aalborg SV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Aarhus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Bagsværd</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Esbjerg</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Herning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Holbæk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Kolding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Køge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Odense</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Roskilde</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Erhvervscenter Rødekro</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fulfilled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Pending Approval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rejected</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Subsidy_Type__c</picklist>
+        <values>
+            <fullName>Pure payout</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Subsidy with payout option</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Subsidy without payout option</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_contract__c</picklist>
+        <values>
+            <fullName>Genforhandling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Skype for Business %2F Teams</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Omstilling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC One</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC One%2B med løsning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC One%2B uden løsning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TDC Works</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

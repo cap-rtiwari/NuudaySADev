@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>MasterLabel</columns>
+    <columns>DeveloperName</columns>
+    <columns>DK_filename__c</columns>
+    <columns>EN_filename__c</columns>
+    <columns>FrontPageNonstandardDK__c</columns>
+    <columns>FrontPageNonstandardEN__c</columns>
+    <columns>Product_Portfolio__c</columns>
+    <columns>Template10_DK__c</columns>
+    <columns>Template10_EN__c</columns>
+    <columns>Template_40_DK__c</columns>
+    <columns>Template_40_EN__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+    <language>en_US</language>
+</ListView>

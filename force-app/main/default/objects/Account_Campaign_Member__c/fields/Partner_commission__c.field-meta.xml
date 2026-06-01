@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Partner_commission__c</fullName>
+    <description>Partner commission
+30th September: It will be in new analytics but has to be visible by end of november</description>
+    <label>Partner commission</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Minimum</fullName>
+                <default>false</default>
+                <label>Minimum</label>
+            </value>
+            <value>
+                <fullName>Medium</fullName>
+                <default>false</default>
+                <label>Medium</label>
+            </value>
+            <value>
+                <fullName>Maximum</fullName>
+                <default>false</default>
+                <label>Maximum</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

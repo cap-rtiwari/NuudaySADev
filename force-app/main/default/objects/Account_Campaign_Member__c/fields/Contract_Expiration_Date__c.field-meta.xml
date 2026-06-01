@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Expiration_Date__c</fullName>
+    <description>Contract Expiration Date
+30th September - This field is used for lead validation flow but has never been used. Can be deleted later.
+
+Shravan-11/28/2019- As per Mette Park, this field will be deleted later.</description>
+    <label>Contract Expiration Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,35 @@
+<aura:component implements="flexipage:availableForAllPageTypes,lightning:actionOverride,lightning:isUrlAddressable" access="global">
+    <aura:attribute name="recordId" type="String"/>
+    <c:LEXBase aura:id="LEXBase" />
+    <lightning:navigation aura:id="navService"/> 
+
+    <lightning:card iconName="standard:account" 
+                    title="{! (v.recordId == null ? $Label.c.LeadCreation_New : $Label.c.LeadCreation_Edit) + ' ' + $Label.c.LeadCreation_Lead }">
+          
+          
+        <lightning:recordEditForm aura:id="form"
+                                  recordId="{!v.recordId}"
+                                  objectApiName="Lead"     
+                                  onload="{!c.handleOnload}"
+                                  onsubmit="{!c.handleOnSubmit}"
+                                  onsuccess="{!c.handleOnSuccess}"
+                                  onerror="{!c.handleOnError}"
+                                  class="slds-card__body_inner"> 
+            <lightning:messages/>
+            <lightning:inputField fieldName="Contact__c" aura:id="contactLookup"/>
+            <lightning:inputField fieldName="Account_name__c" aura:id="accountLookup" />
+            <lightning:inputField fieldName="Description" aura:id="descriptionField"/>
+            <lightning:inputField fieldName="LeadSource" aura:id="leadSourceField"/>
+            <lightning:inputField fieldName="Rating" aura:id="leadRatingField"/>
+            <lightning:inputField fieldName="Lead_Type__c" aura:id="leadTypeField"/>
+            <lightning:inputField fieldName="Product_of_Interest__c" aura:id="leadProductofInterestField"/> 
+            <lightning:inputField fieldName="Assign_using_active_assignment_rule__c" aura:id="leadAssignmentField"/> 
+            
+            <div class="slds-m-top_medium">
+            <lightning:button variant="brand" label="{!$Label.c.LeadCreation_Submit}" type="submit" />
+            </div>
+        </lightning:recordEditForm>
+
+    </lightning:card>
+
+</aura:component>

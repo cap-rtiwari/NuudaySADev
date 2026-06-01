@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_add_Final_Subsidy_Amt_on_Insert</fullName>
+    <active>true</active>
+    <description>Cannot add the Final Subsidy Amount value for the Subsidy on insert of the new Subsidy</description>
+    <errorConditionFormula>ISNEW() &amp;&amp; NOT(ISBLANK(Final_Subsidy_Amount__c))&amp;&amp;  ISBLANK(Opportunity__r.SBQQ__PrimaryQuote__c)</errorConditionFormula>
+    <errorDisplayField>Final_Subsidy_Amount__c</errorDisplayField>
+    <errorMessage>This field should NOT be filled out yet - only once you have created the subsidy. It&apos;s only shown because we were not able to remove the field from this layout.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BS_BC_Subsidies_for_Fulfillment</fullName>
+    <columns>NAME</columns>
+    <columns>Type_of_contract__c</columns>
+    <columns>Status__c</columns>
+    <columns>Account_Name__c</columns>
+    <columns>Account_Head_Segment__c</columns>
+    <columns>Account_Segment_Type__c</columns>
+    <columns>CVR__c</columns>
+    <columns>Total_Subsidy_BC__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Approved</value>
+    </filters>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Subsidy__c.Subsidy_Small_Customers</value>
+    </filters>
+    <filters>
+        <field>Opportunity_Stage__c</field>
+        <operation>equals</operation>
+        <value>Closed Won,Order Processed</value>
+    </filters>
+    <label>BS BC Subsidies for Fulfillment</label>
+    <language>en_US</language>
+    <sharedTo>
+        <group>BC_Subsidy_Fulfillment_Group</group>
+    </sharedTo>
+</ListView>
